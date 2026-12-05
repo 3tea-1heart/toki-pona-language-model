@@ -1,0 +1,106 @@
+{
+  "tok": {
+    "gate_ordering_support_vs_no_support": {
+      "higher": 21,
+      "ties": 0,
+      "comparisons": 35
+    },
+    "median_gate_margin_supported": -6.544751167297363,
+    "median_gate_margin_unsupported": -6.690526962280273,
+    "correct_support_ranking": [
+      5,
+      8
+    ],
+    "read_answer_from_supplied_gold_line": [
+      7,
+      8
+    ],
+    "read_answer_from_ranked_line_before_gate": [
+      5,
+      8
+    ],
+    "gate_accepts_supported_line": [
+      0,
+      5
+    ],
+    "gate_accepts_unsupported_line": [
+      0,
+      7
+    ],
+    "end_to_end_grounded_on_known": [
+      0,
+      8
+    ],
+    "end_to_end_answerable_correct": [
+      0,
+      8
+    ],
+    "end_to_end_unknown_correct": [
+      4,
+      4
+    ],
+    "end_to_end_correct": [
+      4,
+      12
+    ],
+    "nominally_correct_answer_from_wrong_line": 0,
+    "gate_decision_counts": {
+      "reject": 12
+    },
+    "known_first_evidence_failure": 3,
+    "known_then_gate_failure": 5,
+    "known_then_read_failure": 0
+  },
+  "en": {
+    "gate_ordering_support_vs_no_support": {
+      "higher": 20,
+      "ties": 0,
+      "comparisons": 32
+    },
+    "median_gate_margin_supported": -4.380397319793701,
+    "median_gate_margin_unsupported": -4.579190254211426,
+    "correct_support_ranking": [
+      8,
+      8
+    ],
+    "read_answer_from_supplied_gold_line": [
+      8,
+      8
+    ],
+    "read_answer_from_ranked_line_before_gate": [
+      8,
+      8
+    ],
+    "gate_accepts_supported_line": [
+      0,
+      8
+    ],
+    "gate_accepts_unsupported_line": [
+      0,
+      4
+    ],
+    "end_to_end_grounded_on_known": [
+      0,
+      8
+    ],
+    "end_to_end_answerable_correct": [
+      0,
+      8
+    ],
+    "end_to_end_unknown_correct": [
+      4,
+      4
+    ],
+    "end_to_end_correct": [
+      4,
+      12
+    ],
+    "nominally_correct_answer_from_wrong_line": 0,
+    "gate_decision_counts": {
+      "reject": 12
+    },
+    "known_first_evidence_failure": 0,
+    "known_then_gate_failure": 8,
+    "known_then_read_failure": 0
+  }
+}
