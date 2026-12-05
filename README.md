@@ -19,6 +19,7 @@ python test_basics.py
 python model.py
 python train.py --mode fit --device cpu --steps 75 --out runs/lesson
 python train.py --mode fit --device cpu --steps 100 --resume --out runs/lesson
+python generate.py runs/lesson/last.pt "akesi li"
 python train.py --mode mix --device cpu --steps 100 --out runs/mix
 python benchmark.py runs/mix/last.pt --out runs/mix/benchmark.json
 ~~~
