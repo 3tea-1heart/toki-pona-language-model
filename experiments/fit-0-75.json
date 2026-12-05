@@ -1,0 +1,59 @@
+{
+  "mode": "fit",
+  "seed": 41,
+  "device": "cuda",
+  "torch": "2.0.0+cu118",
+  "parameters": 2982720,
+  "train_examples": 8,
+  "validation_examples": 24,
+  "cumulative_target_tokens": 20648,
+  "run_seconds": 3.0471739999999996,
+  "run_target_tokens_s": 6776.114524474153,
+  "start_step": 0,
+  "lr": 0.0008164965809277262,
+  "grad_norm": 0.19121113419532776,
+  "logs": [
+    {
+      "step": 0,
+      "train_nll": 6.365234402247838,
+      "held_author_nll": 6.408095766030825
+    },
+    {
+      "step": 25,
+      "train_nll": 1.9609191707202367,
+      "held_author_nll": 3.752201167895244
+    },
+    {
+      "step": 50,
+      "train_nll": 0.35717846325465613,
+      "held_author_nll": 4.150511882855342
+    },
+    {
+      "step": 75,
+      "train_nll": 0.14200826798166546,
+      "held_author_nll": 5.166155891235058
+    }
+  ],
+  "samples": [
+    {
+      "prompt": "akesi li",
+      "text": "   jo e mi.",
+      "tokens": 9,
+      "stop": "eos"
+    },
+    {
+      "prompt": "toki!",
+      "text": "jan Seli li jo e ilo. seme li jo e poki. poki. ",
+      "tokens": 32,
+      "stop": "length"
+    },
+    {
+      "prompt": "jan Seli li jo e ilo. jan Pona li jo e len. jan seme li jo e ilo?\n",
+      "text": "jan Pona.",
+      "tokens": 9,
+      "stop": "eos"
+    }
+  ],
+  "allocated_peak_MiB": 111.26171875,
+  "reserved_peak_MiB": 130.0
+}

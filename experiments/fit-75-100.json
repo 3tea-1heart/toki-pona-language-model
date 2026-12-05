@@ -1,0 +1,49 @@
+{
+  "mode": "fit",
+  "seed": 41,
+  "device": "cuda",
+  "torch": "2.0.0+cu118",
+  "parameters": 2982720,
+  "train_examples": 8,
+  "validation_examples": 24,
+  "cumulative_target_tokens": 27932,
+  "run_seconds": 1.0397764,
+  "run_target_tokens_s": 7005.352304591641,
+  "start_step": 75,
+  "lr": 0.0007071067811865475,
+  "grad_norm": 0.32704153656959534,
+  "logs": [
+    {
+      "step": 75,
+      "train_nll": 0.14200826329844338,
+      "held_author_nll": 5.166155973764567
+    },
+    {
+      "step": 100,
+      "train_nll": 0.08582657437239374,
+      "held_author_nll": 5.2765330974872295
+    }
+  ],
+  "samples": [
+    {
+      "prompt": "akesi li",
+      "text": " suwi tawa mi.",
+      "tokens": 7,
+      "stop": "eos"
+    },
+    {
+      "prompt": "toki!",
+      "text": "jan Seli li jo e ilo.",
+      "tokens": 17,
+      "stop": "eos"
+    },
+    {
+      "prompt": "jan Seli li jo e ilo. jan Pona li jo e len. jan seme li jo e ilo?\n",
+      "text": "jan Seli.",
+      "tokens": 9,
+      "stop": "eos"
+    }
+  ],
+  "allocated_peak_MiB": 145.4501953125,
+  "reserved_peak_MiB": 164.0
+}

@@ -1,0 +1,19 @@
+{
+  "linku": {
+    "url": "https://raw.githubusercontent.com/lipu-linku/sona/b1c75625c086757e79445c6b8d050eca05edd90b/api/src/raw/v2/words.json",
+    "sha256": "7110dfca5bf2e945b02e4ab8940f6604022eb91cfc617cdc8c8c944918382a28",
+    "bytes": 296503
+  },
+  "tatoeba_cc0": {
+    "url": "https://downloads.tatoeba.org/exports/per_language/tok/tok_sentences_CC0.tsv.bz2",
+    "sha256": "5f75eaf0d2ae374ce9839edec47f392db132c649b04389d28b847be6164f724a",
+    "bytes": 1746
+  },
+  "tatoeba_author_lookup": {
+    "url": "https://downloads.tatoeba.org/exports/per_language/tok/tok_sentences_detailed.tsv.bz2",
+    "sha256": "70cc0949e482b67636b60440569d6e18c5c0cb9ba8abf269f44b34145e0c4703",
+    "bytes": 1347208
+  },
+  "upstream_rows": 82,
+  "unique_sentences": 82
+}

@@ -1,0 +1,66 @@
+{
+  "mode": "mix",
+  "seed": 41,
+  "device": "cuda",
+  "torch": "2.0.0+cu118",
+  "parameters": 2982720,
+  "train_examples": 130,
+  "validation_examples": 24,
+  "cumulative_target_tokens": 33699,
+  "run_seconds": 4.3790621,
+  "run_target_tokens_s": 7695.483468937333,
+  "start_step": 0,
+  "lr": 0.0007071067811865475,
+  "grad_norm": 2.054076671600342,
+  "logs": [
+    {
+      "step": 0,
+      "train_nll": 6.383318710998377,
+      "held_author_nll": 6.408095766030825
+    },
+    {
+      "step": 25,
+      "train_nll": 2.2331553781710416,
+      "held_author_nll": 3.4990559752170856
+    },
+    {
+      "step": 50,
+      "train_nll": 0.9159689569146484,
+      "held_author_nll": 2.749387994179359
+    },
+    {
+      "step": 75,
+      "train_nll": 0.623563756676024,
+      "held_author_nll": 2.5735672075014846
+    },
+    {
+      "step": 100,
+      "train_nll": 0.5443446456193703,
+      "held_author_nll": 2.5619840177205893
+    }
+  ],
+  "samples": [
+    {
+      "prompt": "akesi li",
+      "text": " ken ken ni pona pona ni pona li ken pona pona pona li ken pona pona",
+      "tokens": 32,
+      "stop": "length"
+    },
+    {
+      "prompt": "toki!",
+      "text": " li ken ken ni pona ni ni li pona pona li ken pona li ken pona",
+      "tokens": 32,
+      "stop": "length"
+    },
+    {
+      "prompt": "jan Seli li jo e ilo. jan Pona li jo e len. jan seme li jo e ilo?\n",
+      "text": "jan Kili.",
+      "tokens": 9,
+      "stop": "eos"
+    }
+  ],
+  "allocated_peak_MiB": 112.16796875,
+  "reserved_peak_MiB": 130.0,
+  "wddm_dedicated_sample_peak_MiB": 222.6875,
+  "wddm_samples": 19
+}
