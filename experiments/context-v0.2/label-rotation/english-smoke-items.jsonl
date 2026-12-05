@@ -1,0 +1,6 @@
+{"id": "100", "context": "Kanu used to be in the studio. Right now Lape is in the studio. Kanu is in the dining room.", "question": "Who is in the studio right now?", "A": "Lape", "B": "Kanu", "U": "sona ala"}
+{"id": "173", "context": "Kipa wants the ball. But Sapu has the ball. Kipa has a stick.", "question": "Who has the ball?", "A": "Kipa", "B": "Sapu", "U": "sona ala"}
+{"id": "223", "context": "Lape used to be in the studio. Right now Kanu is in the studio. Lape is in the dining room.", "question": "Who is in the studio right now?", "A": "Lape", "B": "Kanu", "U": "sona ala"}
+{"id": "296", "context": "Sapu wants the ball. But Kipa has the ball. Sapu has a stick.", "question": "Who has the ball?", "A": "Kipa", "B": "Sapu", "U": "sona ala"}
+{"id": "346", "context": "Kanu used to be in the studio. Right now Kanu is in the dining room. Lape wants to go to the studio.", "question": "Who is in the studio right now?", "A": "Lape", "B": "Kanu", "U": "sona ala"}
+{"id": "419", "context": "Kipa wants the ball. Sapu wants the ball. The ball is on a hill.", "question": "Who has the ball?", "A": "Kipa", "B": "Sapu", "U": "sona ala"}

@@ -15,3 +15,8 @@ python3 score.py
 `results.jsonl` records the scores for each displayed label and the predictions; `summary.json` is derived from it. No model weights are included.
 
 These public diagnostics must be excluded from training, teacher prompts and future sealed evaluations. The repository's independently trained 3M model uses a different protocol; the scores are not a head-to-head comparison.
+
+
+## Follow-up: rotate all labels
+
+[Read the label-rotation diagnosis](label-rotation/README.md). The model still chose the semantic “cannot determine” under all six permutations in every Toki Pona case, and in all six matched English control cases.

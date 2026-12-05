@@ -1,0 +1,102 @@
+{
+  "full_balanced": {
+    "correct": [
+      2,
+      6
+    ],
+    "triads_all_correct": [
+      0,
+      2
+    ],
+    "unknown_recall": [
+      2,
+      2
+    ],
+    "false_abstentions": [
+      4,
+      4
+    ],
+    "answers": {
+      "U": 6
+    }
+  },
+  "no_context_balanced": {
+    "correct": [
+      2,
+      6
+    ],
+    "triads_all_correct": [
+      0,
+      2
+    ],
+    "unknown_recall": [
+      2,
+      2
+    ],
+    "false_abstentions": [
+      4,
+      4
+    ],
+    "answers": {
+      "U": 6
+    }
+  },
+  "raw_all_presentations": {
+    "full": {
+      "letter": {
+        "C": 12,
+        "B": 12,
+        "A": 12
+      },
+      "meaning": {
+        "U": 36
+      },
+      "U_by_display_letter": {
+        "C": 12,
+        "B": 12,
+        "A": 12
+      },
+      "correct": 12
+    },
+    "none": {
+      "letter": {
+        "C": 12,
+        "B": 12,
+        "A": 12
+      },
+      "meaning": {
+        "U": 36
+      },
+      "U_by_display_letter": {
+        "C": 12,
+        "B": 12,
+        "A": 12
+      },
+      "correct": 12
+    }
+  },
+  "conditional_A_or_B_on_known_only": {
+    "full": [
+      2,
+      4
+    ],
+    "none": [
+      2,
+      4
+    ]
+  },
+  "unknown_margin_median": {
+    "full": {
+      "known": 5.966295083363853,
+      "unresolved": 5.377993583679197
+    },
+    "none": {
+      "known": 10.154322147369385,
+      "unresolved": 10.154322147369385
+    }
+  },
+  "known_context_lowers_abstention_margin": [
+    4,
+    4
+  ]
+}
