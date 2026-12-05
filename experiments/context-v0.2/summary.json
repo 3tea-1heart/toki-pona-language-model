@@ -1,0 +1,65 @@
+{
+  "raw": {
+    "accuracy": [
+      8,
+      24
+    ],
+    "whole_triad_correct": [
+      0,
+      8
+    ],
+    "abstention_recall": [
+      8,
+      8
+    ],
+    "false_abstention": [
+      16,
+      16
+    ],
+    "letters": {
+      "U": 24
+    }
+  },
+  "no_context": {
+    "accuracy": [
+      8,
+      24
+    ],
+    "whole_triad_correct": [
+      0,
+      8
+    ],
+    "abstention_recall": [
+      8,
+      8
+    ],
+    "false_abstention": [
+      16,
+      16
+    ],
+    "letters": {
+      "U": 24
+    }
+  },
+  "corrected": {
+    "accuracy": [
+      8,
+      24
+    ],
+    "whole_triad_correct": [
+      0,
+      8
+    ],
+    "abstention_recall": [
+      8,
+      8
+    ],
+    "false_abstention": [
+      16,
+      16
+    ],
+    "letters": {
+      "U": 24
+    }
+  }
+}
