@@ -1,0 +1,32 @@
+{"id":"2184530a","context":"jan Seli li jo e waso. jan Kalo li jo e soweli.","question":"jan seme li jo e soweli?","A":"jan Kalo","B":"jan Seli"}
+{"id":"01f56697","context":"jan Lili li jo e leko. jan Toma li jo e ilo.","question":"jan seme li jo e ilo?","A":"jan Toma","B":"jan Lili"}
+{"id":"99c12a1c","context":"jan Muna li pana e mani tawa jan Sako. jan Muna li pana e leko tawa jan Peni.","question":"jan Muna li pana e leko tawa jan seme?","A":"jan Sako","B":"jan Peni"}
+{"id":"c53726e1","context":"jan Seli li jo e soweli. jan Kalo li jo e waso.","question":"jan seme li jo e soweli?","A":"jan Kalo","B":"jan Seli"}
+{"id":"95429376","context":"jan Ana li jo e poki. jan Mako li jo e lipu.","question":"jan seme li jo e poki?","A":"jan Ana","B":"jan Mako"}
+{"id":"96008cc0","context":"ilo li lon tomo pimeja. len li lon tomo walo.","question":"ilo li lon seme?","A":"tomo walo","B":"tomo pimeja"}
+{"id":"f19d7110","context":"ilo li lon sewi pi supa walo. len li lon anpa pi supa pimeja.","question":"ilo li lon seme?","A":"anpa pi supa pimeja","B":"sewi pi supa walo"}
+{"id":"e60e1ca7","context":"jan Keli li pana e ilo tawa jan Niko. jan Keli li pana e len tawa jan Meli.","question":"jan Keli li pana e ilo tawa jan seme?","A":"jan Niko","B":"jan Meli"}
+{"id":"8a4213f2","context":"waso li lon ma kiwen. soweli li lon ma kasi.","question":"soweli li lon seme?","A":"ma kasi","B":"ma kiwen"}
+{"id":"a79461de","context":"poki li lon tomo loje. lipu li lon tomo laso.","question":"poki li lon seme?","A":"tomo loje","B":"tomo laso"}
+{"id":"05b292cc","context":"jan Pali li jo e mani. jan Lina li jo e len.","question":"jan seme li jo e len?","A":"jan Pali","B":"jan Lina"}
+{"id":"d14a991f","context":"ilo li lon tomo walo. len li lon tomo pimeja.","question":"ilo li lon seme?","A":"tomo walo","B":"tomo pimeja"}
+{"id":"a656b3ed","context":"jan Loma li pana e poki tawa jan Simi. jan Loma li pana e lipu tawa jan Tona.","question":"jan Loma li pana e poki tawa jan seme?","A":"jan Tona","B":"jan Simi"}
+{"id":"89c7fd46","context":"jan Loma li pana e poki tawa jan Tona. jan Loma li pana e lipu tawa jan Simi.","question":"jan Loma li pana e poki tawa jan seme?","A":"jan Tona","B":"jan Simi"}
+{"id":"fd0c06c3","context":"leko li lon poki suli. mani li lon poki lili.","question":"mani li lon seme?","A":"poki lili","B":"poki suli"}
+{"id":"670a4bf4","context":"leko li lon poki lili. mani li lon poki suli.","question":"mani li lon seme?","A":"poki lili","B":"poki suli"}
+{"id":"9911ea18","context":"jan Lili li jo e ilo. jan Toma li jo e leko.","question":"jan seme li jo e ilo?","A":"jan Toma","B":"jan Lili"}
+{"id":"96bbcd44","context":"leko li lon sinpin pi tomo loje. mani li lon monsi pi tomo laso.","question":"mani li lon seme?","A":"sinpin pi tomo loje","B":"monsi pi tomo laso"}
+{"id":"c36577d3","context":"leko li lon monsi pi tomo laso. mani li lon sinpin pi tomo loje.","question":"mani li lon seme?","A":"sinpin pi tomo loje","B":"monsi pi tomo laso"}
+{"id":"1ec13ecb","context":"jan Muna li pana e mani tawa jan Peni. jan Muna li pana e leko tawa jan Sako.","question":"jan Muna li pana e leko tawa jan seme?","A":"jan Sako","B":"jan Peni"}
+{"id":"00db9135","context":"poki li lon sewi pi supa laso. lipu li lon anpa pi supa loje.","question":"poki li lon seme?","A":"anpa pi supa loje","B":"sewi pi supa laso"}
+{"id":"7e751771","context":"jan Sona li pana e pan tawa jan Lona. jan Sona li pana e kili tawa jan Jaki.","question":"jan Sona li pana e kili tawa jan seme?","A":"jan Lona","B":"jan Jaki"}
+{"id":"02e9afbb","context":"jan Pali li jo e len. jan Lina li jo e mani.","question":"jan seme li jo e len?","A":"jan Pali","B":"jan Lina"}
+{"id":"ccab8468","context":"jan Keli li pana e ilo tawa jan Meli. jan Keli li pana e len tawa jan Niko.","question":"jan Keli li pana e ilo tawa jan seme?","A":"jan Niko","B":"jan Meli"}
+{"id":"56dff1da","context":"jan Sona li pana e pan tawa jan Jaki. jan Sona li pana e kili tawa jan Lona.","question":"jan Sona li pana e kili tawa jan seme?","A":"jan Lona","B":"jan Jaki"}
+{"id":"be17745d","context":"jan Ana li jo e lipu. jan Mako li jo e poki.","question":"jan seme li jo e poki?","A":"jan Ana","B":"jan Mako"}
+{"id":"885e62a9","context":"waso li lon ma kasi. soweli li lon ma kiwen.","question":"soweli li lon seme?","A":"ma kasi","B":"ma kiwen"}
+{"id":"ed1705ae","context":"poki li lon anpa pi supa loje. lipu li lon sewi pi supa laso.","question":"poki li lon seme?","A":"anpa pi supa loje","B":"sewi pi supa laso"}
+{"id":"c66a6539","context":"waso li lon sinpin pi tomo suli. soweli li lon monsi pi tomo lili.","question":"soweli li lon seme?","A":"sinpin pi tomo suli","B":"monsi pi tomo lili"}
+{"id":"470a112f","context":"ilo li lon anpa pi supa pimeja. len li lon sewi pi supa walo.","question":"ilo li lon seme?","A":"anpa pi supa pimeja","B":"sewi pi supa walo"}
+{"id":"88618cc2","context":"waso li lon monsi pi tomo lili. soweli li lon sinpin pi tomo suli.","question":"soweli li lon seme?","A":"sinpin pi tomo suli","B":"monsi pi tomo lili"}
+{"id":"6ca45fa5","context":"poki li lon tomo laso. lipu li lon tomo loje.","question":"poki li lon seme?","A":"tomo loje","B":"tomo laso"}
