@@ -1,0 +1,32 @@
+{"id": "2184530a", "context": "Seli has the bird. Kalo has the animal.", "question": "Who has the animal?", "A": "Kalo", "B": "Seli"}
+{"id": "01f56697", "context": "Lili has the block. Toma has the tool.", "question": "Who has the tool?", "A": "Toma", "B": "Lili"}
+{"id": "99c12a1c", "context": "Muna gives the coin to Sako. Muna gives the block to Peni.", "question": "Who receives the block from Muna?", "A": "Sako", "B": "Peni"}
+{"id": "c53726e1", "context": "Seli has the animal. Kalo has the bird.", "question": "Who has the animal?", "A": "Kalo", "B": "Seli"}
+{"id": "95429376", "context": "Ana has the container. Mako has the sheet.", "question": "Who has the container?", "A": "Ana", "B": "Mako"}
+{"id": "96008cc0", "context": "The tool is in the dark room. The cloth is in the white room.", "question": "Where is the tool?", "A": "the white room", "B": "the dark room"}
+{"id": "f19d7110", "context": "The tool is above the white table. The cloth is under the black table.", "question": "Where is the tool?", "A": "under the black table", "B": "above the white table"}
+{"id": "e60e1ca7", "context": "Keli gives the tool to Niko. Keli gives the cloth to Meli.", "question": "Who receives the tool from Keli?", "A": "Niko", "B": "Meli"}
+{"id": "8a4213f2", "context": "The bird is in the rocky area. The animal is in the garden.", "question": "Where is the animal?", "A": "the garden", "B": "the rocky area"}
+{"id": "a79461de", "context": "The container is in the red room. The sheet is in the blue room.", "question": "Where is the container?", "A": "the red room", "B": "the blue room"}
+{"id": "05b292cc", "context": "Pali has the coin. Lina has the cloth.", "question": "Who has the cloth?", "A": "Pali", "B": "Lina"}
+{"id": "d14a991f", "context": "The tool is in the white room. The cloth is in the dark room.", "question": "Where is the tool?", "A": "the white room", "B": "the dark room"}
+{"id": "a656b3ed", "context": "Loma gives the container to Simi. Loma gives the sheet to Tona.", "question": "Who receives the container from Loma?", "A": "Tona", "B": "Simi"}
+{"id": "89c7fd46", "context": "Loma gives the container to Tona. Loma gives the sheet to Simi.", "question": "Who receives the container from Loma?", "A": "Tona", "B": "Simi"}
+{"id": "fd0c06c3", "context": "The block is in the large container. The coin is in the small container.", "question": "Where is the coin?", "A": "the small container", "B": "the large container"}
+{"id": "670a4bf4", "context": "The block is in the small container. The coin is in the large container.", "question": "Where is the coin?", "A": "the small container", "B": "the large container"}
+{"id": "9911ea18", "context": "Lili has the tool. Toma has the block.", "question": "Who has the tool?", "A": "Toma", "B": "Lili"}
+{"id": "96bbcd44", "context": "The block is in front of the red room. The coin is behind the blue room.", "question": "Where is the coin?", "A": "in front of the red room", "B": "behind the blue room"}
+{"id": "c36577d3", "context": "The block is behind the blue room. The coin is in front of the red room.", "question": "Where is the coin?", "A": "in front of the red room", "B": "behind the blue room"}
+{"id": "1ec13ecb", "context": "Muna gives the coin to Peni. Muna gives the block to Sako.", "question": "Who receives the block from Muna?", "A": "Sako", "B": "Peni"}
+{"id": "00db9135", "context": "The container is above the blue table. The sheet is under the red table.", "question": "Where is the container?", "A": "under the red table", "B": "above the blue table"}
+{"id": "7e751771", "context": "Sona gives the bread to Lona. Sona gives the fruit to Jaki.", "question": "Who receives the fruit from Sona?", "A": "Lona", "B": "Jaki"}
+{"id": "02e9afbb", "context": "Pali has the cloth. Lina has the coin.", "question": "Who has the cloth?", "A": "Pali", "B": "Lina"}
+{"id": "ccab8468", "context": "Keli gives the tool to Meli. Keli gives the cloth to Niko.", "question": "Who receives the tool from Keli?", "A": "Niko", "B": "Meli"}
+{"id": "56dff1da", "context": "Sona gives the bread to Jaki. Sona gives the fruit to Lona.", "question": "Who receives the fruit from Sona?", "A": "Lona", "B": "Jaki"}
+{"id": "be17745d", "context": "Ana has the sheet. Mako has the container.", "question": "Who has the container?", "A": "Ana", "B": "Mako"}
+{"id": "885e62a9", "context": "The bird is in the garden. The animal is in the rocky area.", "question": "Where is the animal?", "A": "the garden", "B": "the rocky area"}
+{"id": "ed1705ae", "context": "The container is under the red table. The sheet is above the blue table.", "question": "Where is the container?", "A": "under the red table", "B": "above the blue table"}
+{"id": "c66a6539", "context": "The bird is in front of the large room. The animal is behind the small room.", "question": "Where is the animal?", "A": "in front of the large room", "B": "behind the small room"}
+{"id": "470a112f", "context": "The tool is under the black table. The cloth is above the white table.", "question": "Where is the tool?", "A": "under the black table", "B": "above the white table"}
+{"id": "88618cc2", "context": "The bird is behind the small room. The animal is in front of the large room.", "question": "Where is the animal?", "A": "in front of the large room", "B": "behind the small room"}
+{"id": "6ca45fa5", "context": "The container is in the blue room. The sheet is in the red room.", "question": "Where is the container?", "A": "the red room", "B": "the blue room"}

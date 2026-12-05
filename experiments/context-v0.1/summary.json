@@ -1,0 +1,173 @@
+{
+  "full": {
+    "accuracy": [
+      16,
+      32
+    ],
+    "both_in_pair_correct": [
+      0,
+      16
+    ],
+    "missing_or_invalid": 0,
+    "by_family": {
+      "jo": [
+        4,
+        8
+      ],
+      "lon": [
+        4,
+        8
+      ],
+      "pana": [
+        4,
+        8
+      ],
+      "poka": [
+        4,
+        8
+      ]
+    }
+  },
+  "none": {
+    "accuracy": [
+      16,
+      32
+    ],
+    "both_in_pair_correct": [
+      0,
+      16
+    ],
+    "missing_or_invalid": 0,
+    "by_family": {
+      "jo": [
+        4,
+        8
+      ],
+      "lon": [
+        4,
+        8
+      ],
+      "pana": [
+        4,
+        8
+      ],
+      "poka": [
+        4,
+        8
+      ]
+    }
+  },
+  "flipped_choices": {
+    "accuracy": [
+      16,
+      32
+    ],
+    "both_in_pair_correct": [
+      0,
+      16
+    ],
+    "missing_or_invalid": 0,
+    "by_family": {
+      "jo": [
+        4,
+        8
+      ],
+      "lon": [
+        4,
+        8
+      ],
+      "pana": [
+        4,
+        8
+      ],
+      "poka": [
+        4,
+        8
+      ]
+    }
+  },
+  "diagnostics": {
+    "answers_change_inside_pair_with_context": [
+      0,
+      16
+    ],
+    "answers_change_inside_pair_without_context": [
+      0,
+      16
+    ],
+    "same_semantic_answer_after_choice_order_swap": [
+      0,
+      32
+    ],
+    "full_correct_and_no_context_wrong": 0,
+    "full_wrong_and_no_context_correct": 0,
+    "full_choice_frequency": {
+      "A": 32
+    },
+    "no_context_choice_frequency": {
+      "A": 32
+    },
+    "order_corrected_answer_changes_inside_pair": [
+      8,
+      16
+    ]
+  },
+  "english_control": {
+    "accuracy": [
+      25,
+      32
+    ],
+    "both_in_pair_correct": [
+      9,
+      16
+    ],
+    "missing_or_invalid": 0,
+    "by_family": {
+      "jo": [
+        8,
+        8
+      ],
+      "lon": [
+        6,
+        8
+      ],
+      "pana": [
+        5,
+        8
+      ],
+      "poka": [
+        6,
+        8
+      ]
+    }
+  },
+  "exploratory_order_corrected": {
+    "accuracy": [
+      22,
+      32
+    ],
+    "both_in_pair_correct": [
+      7,
+      16
+    ],
+    "missing_or_invalid": 0,
+    "by_family": {
+      "jo": [
+        6,
+        8
+      ],
+      "lon": [
+        6,
+        8
+      ],
+      "pana": [
+        5,
+        8
+      ],
+      "poka": [
+        5,
+        8
+      ]
+    }
+  }
+}
