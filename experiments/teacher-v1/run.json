@@ -1,0 +1,26 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+  "revision": "9217f5db79a29953eb74d5343926648285ec7e67",
+  "sha256": "ca59ca7f13d0e15a8cfa77bd17e65d24f6844b554a7b6c12e07a5f89ff76844e",
+  "runtime": "version: 1.1.1-dev (build 13032, commit 845648f8a)\nbuilt with Clang 22.1.8 for Windows x86_64",
+  "server_options": [
+    "--n-gpu-layers",
+    "0",
+    "--threads",
+    "6",
+    "--ctx-size",
+    "2048",
+    "--parallel",
+    "1"
+  ],
+  "decoding": {
+    "temperature": 0.0,
+    "seed": 4107,
+    "max_tokens": 224,
+    "stream": false,
+    "model": "jan-sona-q8"
+  },
+  "system": "You write teaching material in Toki Pona. The JSON facts are the source of truth. Keep the names and objects exactly as given. Write one natural short scene in Toki Pona, then a question about who has the object now, a short answer, and one sentence of evidence. When the recipient is unknown, preserve the uncertainty and ask for clarification. Return one JSON object with four string fields: text, question, answer, evidence. Write their values only in Toki Pona. Do not explain the task.",
+  "prompt_version": "jan-sona-transfer-1",
+  "case_seed": 4107
+}

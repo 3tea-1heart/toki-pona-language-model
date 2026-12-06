@@ -32,6 +32,8 @@ python benchmark.py runs/mix/last.pt --out runs/mix/benchmark.json
 
 第二轮已把 100 份真实社区材料整理成待审清单，其中 8 份按作者预留。正文与署名索引保存在本机，仓库提供筛选程序、统计和复核办法。[语料盲审与恢复说明](docs/corpus-review-v1.md)
 
+第三轮在 CPU 上测了千问教师。给它一个道本语示例后，32 份输出全有指定格式，只有 3 段叙述完整保留原事件。逐题资料可用于学习如何核查教师改写。[教师诊断与复现命令](docs/teacher-diagnostic.md)
+
 仓库还保留了一组独立的 Qwen3-0.6B CPU 对照。道本语强制二选一时，它在有前文和去掉前文两种条件下都得 16/32；选项位置偏好掩盖了对上下文的反应。这个实验的题目只供评测。详见[原实验首页](README.context-v0.1.md)与[原始记录和复现步骤](experiments/context-v0.1/README.md)。本项目的 3M 结果使用另一套自由回答题。
 
 | 想知道什么 | 打开 |
