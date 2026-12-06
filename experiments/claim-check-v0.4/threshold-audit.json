@@ -1,0 +1,27 @@
+{
+  "en": {
+    "strict_cutoff_no_unsupported_outputs": -3.921283721923828,
+    "retrospective": {
+      "grounded_correct": 2
+    },
+    "leave_one_triad_out": {
+      "grounded_correct": 3,
+      "false_on_unknown": 1
+    },
+    "best_grounded_margin": -3.727998733520508,
+    "other_language_unknowns_with_higher_margin": 0
+  },
+  "tok": {
+    "strict_cutoff_no_unsupported_outputs": -6.206230163574219,
+    "retrospective": {
+      "grounded_correct": 2
+    },
+    "leave_one_triad_out": {
+      "grounded_correct": 2,
+      "false_on_unknown": 1,
+      "wrong_evidence": 1
+    },
+    "best_grounded_margin": -5.843644142150879,
+    "other_language_unknowns_with_higher_margin": 4
+  }
+}

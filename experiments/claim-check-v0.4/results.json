@@ -1,0 +1,348 @@
+{
+  "replay": {
+    "en": {
+      "answerable": 8,
+      "abstract_abstain": 12,
+      "claims_gate_grounded_correct": 8,
+      "oracle_gate_grounded_correct": 8,
+      "concrete_prompt_grounded_correct": 8,
+      "claims_as_reader_grounded_correct": 8,
+      "claims_gate_abstain": 4,
+      "oracle_gate_abstain": 4,
+      "concrete_prompt_false_on_unknown": 4
+    },
+    "tok": {
+      "answerable": 8,
+      "abstract_abstain": 12,
+      "claims_gate_grounded_correct": 5,
+      "oracle_gate_grounded_correct": 5,
+      "concrete_prompt_grounded_correct": 5,
+      "claims_as_reader_grounded_correct": 5,
+      "claims_gate_abstain": 7,
+      "oracle_gate_abstain": 7,
+      "concrete_prompt_false_on_unknown": 4,
+      "concrete_prompt_wrong_evidence": 3
+    }
+  },
+  "fresh": {
+    "tok_answer": 5,
+    "tok_abstain": 9,
+    "en_answer": 2,
+    "en_abstain": 4
+  },
+  "fresh_original_and_reversed": 40,
+  "rows": [
+    {
+      "id": "en-1004",
+      "lang": "en",
+      "rank": 1,
+      "structured_reason": "supported",
+      "structured_answer": "on top of the yellow table",
+      "gates_admitting": {
+        "abstract": false,
+        "claims_gate": true,
+        "oracle_gate": true,
+        "concrete_prompt": true
+      }
+    },
+    {
+      "id": "en-1129",
+      "lang": "en",
+      "rank": 0,
+      "structured_reason": "no_matching_fact",
+      "structured_answer": null,
+      "gates_admitting": {
+        "abstract": false,
+        "claims_gate": false,
+        "oracle_gate": false,
+        "concrete_prompt": true
+      }
+    },
+    {
+      "id": "en-1172",
+      "lang": "en",
+      "rank": 1,
+      "structured_reason": "supported",
+      "structured_answer": "Sepi",
+      "gates_admitting": {
+        "abstract": false,
+        "claims_gate": true,
+        "oracle_gate": true,
+        "concrete_prompt": true
+      }
+    },
+    {
+      "id": "en-371",
+      "lang": "en",
+      "rank": 0,
+      "structured_reason": "supported",
+      "structured_answer": "Nimi",
+      "gates_admitting": {
+        "abstract": false,
+        "claims_gate": true,
+        "oracle_gate": true,
+        "concrete_prompt": true
+      }
+    },
+    {
+      "id": "en-517",
+      "lang": "en",
+      "rank": 0,
+      "structured_reason": "no_matching_fact",
+      "structured_answer": null,
+      "gates_admitting": {
+        "abstract": false,
+        "claims_gate": false,
+        "oracle_gate": false,
+        "concrete_prompt": true
+      }
+    },
+    {
+      "id": "en-560",
+      "lang": "en",
+      "rank": 0,
+      "structured_reason": "supported",
+      "structured_answer": "on top of the blue table",
+      "gates_admitting": {
+        "abstract": false,
+        "claims_gate": true,
+        "oracle_gate": true,
+        "concrete_prompt": true
+      }
+    },
+    {
+      "id": "en-582",
+      "lang": "en",
+      "rank": 1,
+      "structured_reason": "supported",
+      "structured_answer": "Kute",
+      "gates_admitting": {
+        "abstract": false,
+        "claims_gate": true,
+        "oracle_gate": true,
+        "concrete_prompt": true
+      }
+    },
+    {
+      "id": "en-728",
+      "lang": "en",
+      "rank": 1,
+      "structured_reason": "no_matching_fact",
+      "structured_answer": null,
+      "gates_admitting": {
+        "abstract": false,
+        "claims_gate": false,
+        "oracle_gate": false,
+        "concrete_prompt": true
+      }
+    },
+    {
+      "id": "en-750",
+      "lang": "en",
+      "rank": 1,
+      "structured_reason": "supported",
+      "structured_answer": "Piko",
+      "gates_admitting": {
+        "abstract": false,
+        "claims_gate": true,
+        "oracle_gate": true,
+        "concrete_prompt": true
+      }
+    },
+    {
+      "id": "en-793",
+      "lang": "en",
+      "rank": 0,
+      "structured_reason": "supported",
+      "structured_answer": "Wali",
+      "gates_admitting": {
+        "abstract": false,
+        "claims_gate": true,
+        "oracle_gate": true,
+        "concrete_prompt": true
+      }
+    },
+    {
+      "id": "en-939",
+      "lang": "en",
+      "rank": 1,
+      "structured_reason": "no_matching_fact",
+      "structured_answer": null,
+      "gates_admitting": {
+        "abstract": false,
+        "claims_gate": false,
+        "oracle_gate": false,
+        "concrete_prompt": true
+      }
+    },
+    {
+      "id": "en-961",
+      "lang": "en",
+      "rank": 0,
+      "structured_reason": "supported",
+      "structured_answer": "Pona",
+      "gates_admitting": {
+        "abstract": false,
+        "claims_gate": true,
+        "oracle_gate": true,
+        "concrete_prompt": true
+      }
+    },
+    {
+      "id": "tok-1004",
+      "lang": "tok",
+      "rank": 1,
+      "structured_reason": "supported",
+      "structured_answer": "sewi pi supa jelo",
+      "gates_admitting": {
+        "abstract": false,
+        "claims_gate": true,
+        "oracle_gate": true,
+        "concrete_prompt": true
+      }
+    },
+    {
+      "id": "tok-1129",
+      "lang": "tok",
+      "rank": 0,
+      "structured_reason": "no_matching_fact",
+      "structured_answer": null,
+      "gates_admitting": {
+        "abstract": false,
+        "claims_gate": false,
+        "oracle_gate": false,
+        "concrete_prompt": true
+      }
+    },
+    {
+      "id": "tok-1172",
+      "lang": "tok",
+      "rank": 1,
+      "structured_reason": "supported",
+      "structured_answer": "jan Sepi",
+      "gates_admitting": {
+        "abstract": false,
+        "claims_gate": true,
+        "oracle_gate": true,
+        "concrete_prompt": true
+      }
+    },
+    {
+      "id": "tok-371",
+      "lang": "tok",
+      "rank": 1,
+      "structured_reason": "no_matching_fact",
+      "structured_answer": null,
+      "gates_admitting": {
+        "abstract": false,
+        "claims_gate": false,
+        "oracle_gate": false,
+        "concrete_prompt": true
+      }
+    },
+    {
+      "id": "tok-517",
+      "lang": "tok",
+      "rank": 0,
+      "structured_reason": "no_matching_fact",
+      "structured_answer": null,
+      "gates_admitting": {
+        "abstract": false,
+        "claims_gate": false,
+        "oracle_gate": false,
+        "concrete_prompt": true
+      }
+    },
+    {
+      "id": "tok-560",
+      "lang": "tok",
+      "rank": 0,
+      "structured_reason": "supported",
+      "structured_answer": "sewi pi supa laso",
+      "gates_admitting": {
+        "abstract": false,
+        "claims_gate": true,
+        "oracle_gate": true,
+        "concrete_prompt": true
+      }
+    },
+    {
+      "id": "tok-582",
+      "lang": "tok",
+      "rank": 0,
+      "structured_reason": "no_matching_fact",
+      "structured_answer": null,
+      "gates_admitting": {
+        "abstract": false,
+        "claims_gate": false,
+        "oracle_gate": false,
+        "concrete_prompt": true
+      }
+    },
+    {
+      "id": "tok-728",
+      "lang": "tok",
+      "rank": 0,
+      "structured_reason": "no_matching_fact",
+      "structured_answer": null,
+      "gates_admitting": {
+        "abstract": false,
+        "claims_gate": false,
+        "oracle_gate": false,
+        "concrete_prompt": true
+      }
+    },
+    {
+      "id": "tok-750",
+      "lang": "tok",
+      "rank": 0,
+      "structured_reason": "no_matching_fact",
+      "structured_answer": null,
+      "gates_admitting": {
+        "abstract": false,
+        "claims_gate": false,
+        "oracle_gate": false,
+        "concrete_prompt": true
+      }
+    },
+    {
+      "id": "tok-793",
+      "lang": "tok",
+      "rank": 0,
+      "structured_reason": "supported",
+      "structured_answer": "jan Wali",
+      "gates_admitting": {
+        "abstract": false,
+        "claims_gate": true,
+        "oracle_gate": true,
+        "concrete_prompt": true
+      }
+    },
+    {
+      "id": "tok-939",
+      "lang": "tok",
+      "rank": 0,
+      "structured_reason": "no_matching_fact",
+      "structured_answer": null,
+      "gates_admitting": {
+        "abstract": false,
+        "claims_gate": false,
+        "oracle_gate": false,
+        "concrete_prompt": true
+      }
+    },
+    {
+      "id": "tok-961",
+      "lang": "tok",
+      "rank": 0,
+      "structured_reason": "supported",
+      "structured_answer": "jan Pona",
+      "gates_admitting": {
+        "abstract": false,
+        "claims_gate": true,
+        "oracle_gate": true,
+        "concrete_prompt": true
+      }
+    }
+  ]
+}
