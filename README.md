@@ -10,7 +10,9 @@
 
 ## 从一次小训练开始
 
-在仓库根目录使用已安装 **PyTorch 2.0+** 的 Python 环境。安装好依赖后，主实验可离线运行，不需要下载模型权重。
+**只想了解项目？** 先看[首轮实验和模型卡](docs/first-run.md)与[转手题的失败样例](docs/transfer-v2.md)，不需要下载权重或安装工具。
+
+**想自己跑？** 在仓库根目录使用有 **PyTorch 2.0+** 的 Python 环境，CPU 即可。已记录的首轮环境是 Windows 11、Python 3.9.13、PyTorch 2.0.0+cu118 和 RTX 3050 Laptop。装好依赖后，下面的主实验使用随仓库提供的快照，可离线运行，不需要下载权重。
 
 ```sh
 python test_basics.py
@@ -20,14 +22,35 @@ python train.py --mode fit --device cpu --steps 100 --resume --out runs/lesson
 python generate.py runs/lesson/last.pt "akesi li"
 ```
 
-想复现第一轮自由回答测试，再运行：
+第一条检查词元、语境与模型基础行为；第二条显示各配置的参数数目，并不等于训练了这些配置。第三条把小模型训到 75 步，第四条从原位置继续到**总共 100 步**；输出 `last.pt` 是检查点，`report-0-75.json` 和 `report-75-100.json` 保存各段的损失、训练量和生成样例。首轮参考输出曾把 `akesi li` 补成 `akesi li suwi tawa mi.`，不能用这个背过的句子衡量语境理解。[句例来源与作者](https://tatoeba.org/en/sentences/show/9146308)
+
+复现首轮自由回答对照：
 
 ```sh
 python train.py --mode mix --device cpu --steps 100 --out runs/mix
 python benchmark.py runs/mix/last.pt --out runs/mix/benchmark.json
 ```
 
-训练过同名目录时可另选输出目录。CUDA 配置、Windows 入口和可选的社区模型交流见[首轮实验记录](docs/first-run.md)。
+最后一个 JSON 保留原题、模型回答与结束原因；可对照[仓库中的首轮输出](experiments/mix-benchmark.json)。想复现较新的转手实验，按[转手对照的命令](docs/transfer-v2.md#如何复现)分别跑 `mix` 和 `transfer`，再用 [transfer_bench.py](transfer_bench.py) 评估。不要把公开开发题拿去做训练或提示词优化，再用同一题宣称泛化。
+
+- **已有同名目录：**另开目录，或用相同的数据、配置和种子加 `--resume`；续跑步数必须大于保存的步数。
+- **Windows 与显卡：**使用 CUDA 版 PyTorch 才能切到 `--device cuda`。嵌入式解释器可给 `JAN_LILI_PYTHON` 指定路径，再将命令的 `python` 换成 `.\run_local.ps1`，见[本地启动脚本](run_local.ps1)。公开显存是细分口径和短跑采样结果，不是所有设备的承诺。
+- **可选本机双模型接话：**安装 NumPy 和 ONNX Runtime 后，运行 `python peer.py runs/lesson/last.pt`。首次会联网取固定版本的社区模型，之后只做一次往返；这不是多轮聊天。只加载自己信任的本地检查点。
+
+## 项目架构
+
+主流程是 **快照与程序教材 → 文本编码 → 小模型训练或生成 → 本地评测与报告**。模型权重放在本地运行目录，不随 Git 分发。
+
+| 部分 | 入口 | 做什么 |
+| --- | --- | --- |
+| 数据 | [prepare.py](prepare.py)、[data/sources.json](data/sources.json)、[数据卡](DATA_LICENSES.md) | 记录 Linku 词表投影与 Tatoeba CC0 样本的来源、版本和指纹。只有重新抓取源快照才需要联网。 |
+| 编码 | [tokenizer.py](tokenizer.py) | 词表中的词使用固定编号，其他字符可由 UTF-8 字节表示；可选把一段文本里显式介绍的人名绑到局部编号，再还原成原名。编号不跨故事共享。 |
+| 模型 | [model.py](model.py)、[configs.json](configs.json) | 从左到右预测下一个词元的 Transformer，包含 RMSNorm、旋转位置编码、分组查询注意力与 SwiGLU，输入和输出共享词嵌入。实际训练是 2,982,720 参数、训练上下文 128；较大档当前只做参数计数。 |
+| 训练与生成 | [train.py](train.py)、[generate.py](generate.py) | 小样本拟合（`fit`）、混合数据（`mix`）或转手教材（`transfer`）；保存优化器、步数和训练身份信息。生成脚本从检查点续写提示词。 |
+| 题目与评测 | [worlds.py](worlds.py)、[benchmark.py](benchmark.py)、[transfer_bench.py](transfer_bench.py) | 先在程序里计算谁最后拿到物品，再生成题目和答案；分开统计逐题正确率和交换交付方向后两题都对的比率，并保留失败输出。 |
+| 外部对照 | [peer.py](peer.py)、[教师诊断](docs/teacher-diagnostic.md)、[Qwen3 证据对照](https://github.com/3tea-1heart/toki-pona-language-model/tree/research/qwen-context-holdout-v02/experiments/claim-check-v0.4) | 社区模型只做单轮接话；教师改写和证据核对各有独立协议，不把它们的输出当作原生小模型的成绩。 |
+
+`prepare.py` 是重新抓取和核对公开数据的入口，不是日常启动步骤；上游导出可能更新，重建前先看[数据来源与许可](DATA_LICENSES.md)。
 
 ## 实验沿革
 
@@ -37,6 +60,8 @@ python benchmark.py runs/mix/last.pt --out runs/mix/benchmark.json
 | [社区语料](docs/corpus-review-v1.md)与[教师测试](docs/teacher-diagnostic.md) | 整理了 100 份待审材料；一次带示例的教师对照中，32 个输出都符合格式，但只有 3 段完整保留了原事件。 |
 | [名字绑定](docs/entity-experiment.md)与[转手对照](docs/transfer-v2.md) | 转手实验的三个种子在 64 道平衡题上都达到 32 道正确，但每个模型都只报一个名字，32 对题没有一对全答对。 |
 | [独立 Qwen3 对照](experiments/context-v0.1/README.md) | 用现成模型检查选项偏差；[研究分支](https://github.com/3tea-1heart/toki-pona-language-model/tree/research/qwen-context-holdout-v02/experiments/claim-check-v0.4)另有选句与证据核对实验。 |
+
+为什么同时报告「逐题」和「成对」？例如问 `jan seme li jo e len?`（谁拿着衣物），把一句话从「Meli 把衣物交给 Telo」改成「Telo 把衣物交给 Meli」，答案也应该反过来。一个始终答 Telo 的模型也能在平衡题上拿一半，但同一对从不会全对。转手实验里，「只答最后一次交接的收件人」这一简单规则得到 48/64、16/32 对，比现有自由回答还高；这给下一轮留下了可核验的门槛。
 
 先验证模型能否跟住一个从没见过的名字和一次物品转手，再考虑扩大模型。道本语聊天、象形文字（sitelen pona）、可选中日英翻译和 DeepSeek Harness 接入是[后续规划](docs/project-plan.md)，不是当前功能。
 
