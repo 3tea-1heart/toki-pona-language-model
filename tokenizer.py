@@ -12,6 +12,12 @@ assert WORD_BASE + len(WORDS) <= VOCAB
 PIECES = re.compile(r"[A-Za-z]+|[^A-Za-z]+")
 
 
+def person_names(prompt):
+    """Stable slots for up to 16 people explicitly introduced by 'jan Name'."""
+    names = dict.fromkeys(re.findall(r"\bjan\s+([A-Z][a-z]*)\b", prompt))
+    return sorted(list(names)[:16])
+
+
 def encode(text, entities=None):
     if not isinstance(text, str):
         raise TypeError("expected Unicode text")

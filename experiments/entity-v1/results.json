@@ -1,0 +1,2591 @@
+{
+  "always_second_introduced": 12,
+  "runs": [
+    {
+      "training": {
+        "mode": "mix",
+        "seed": 41,
+        "device": "cuda",
+        "torch": "2.0.0+cu118",
+        "parameters": 2982720,
+        "train_examples": 130,
+        "validation_examples": 24,
+        "cumulative_target_tokens": 33699,
+        "run_seconds": 4.7022505,
+        "run_target_tokens_s": 7166.56843356176,
+        "start_step": 0,
+        "lr": 0.0007071067811865475,
+        "grad_norm": 2.0684893131256104,
+        "logs": [
+          {
+            "step": 0,
+            "train_nll": 6.383318696867252,
+            "held_author_nll": 6.408095766030825
+          },
+          {
+            "step": 25,
+            "train_nll": 2.2331553094142853,
+            "held_author_nll": 3.499055874806184
+          },
+          {
+            "step": 50,
+            "train_nll": 0.9159664829078924,
+            "held_author_nll": 2.7493845050151533
+          },
+          {
+            "step": 75,
+            "train_nll": 0.6235515585782948,
+            "held_author_nll": 2.573534282354208
+          },
+          {
+            "step": 100,
+            "train_nll": 0.5446059275753168,
+            "held_author_nll": 2.5616176472260404
+          }
+        ],
+        "samples": [
+          {
+            "prompt": "akesi li",
+            "text": " ken ken pona pona pona ni pona li ken pona pona pona li ken pona pona",
+            "tokens": 32,
+            "stop": "length"
+          },
+          {
+            "prompt": "toki!",
+            "text": " li ken ken ni pona ni ni li pona pona li ken pona li ken pona",
+            "tokens": 32,
+            "stop": "length"
+          },
+          {
+            "prompt": "jan Seli li jo e ilo. jan Pona li jo e len. jan seme li jo e ilo?\n",
+            "text": "jan Kili.",
+            "tokens": 9,
+            "stop": "eos"
+          }
+        ],
+        "names": "char",
+        "fixed_train_shape": true,
+        "allocated_peak_MiB": 183.90087890625,
+        "reserved_peak_MiB": 232.0,
+        "wddm_dedicated_sample_peak_MiB": 324.6875,
+        "wddm_samples": 20
+      },
+      "benchmark": {
+        "n": 16,
+        "correct": 0,
+        "all_renamed_pair_correct": 0,
+        "pairs": 8,
+        "eos": 14,
+        "loop": 1,
+        "completion_tokens_per_s": 125.02780132082155,
+        "rows": [
+          {
+            "prompt": "jan Meli li jo e lipu. jan Telo li jo e kili. jan seme li jo e lipu?\n",
+            "answer": "jan Meli.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "lipu",
+            "text": "jan li li jo e li jo e li jo e",
+            "tokens": 21,
+            "stop": "loop",
+            "seconds": 0.14659999999999984,
+            "correct": false
+          },
+          {
+            "prompt": "jan Meli li jo e lipu. jan Telo li jo e kili. jan seme li jo e kili?\n",
+            "answer": "jan Telo.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "kili",
+            "text": "jan li li jo e li jo seme li jo e li ",
+            "tokens": 24,
+            "stop": "length",
+            "seconds": 0.1630689999999999,
+            "correct": false
+          },
+          {
+            "prompt": "jan Meli li jo e kili. jan Telo li jo e lipu. jan seme li jo e kili?\n",
+            "answer": "jan Meli.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "kili",
+            "text": "",
+            "tokens": 0,
+            "stop": "eos",
+            "seconds": 0.007251300000000072,
+            "correct": false
+          },
+          {
+            "prompt": "jan Meli li jo e kili. jan Telo li jo e lipu. jan seme li jo e lipu?\n",
+            "answer": "jan Telo.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "lipu",
+            "text": "",
+            "tokens": 0,
+            "stop": "eos",
+            "seconds": 0.006875599999999871,
+            "correct": false
+          },
+          {
+            "prompt": "jan Telo li jo e lipu. jan Meli li jo e kili. jan seme li jo e lipu?\n",
+            "answer": "jan Telo.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "lipu",
+            "text": "",
+            "tokens": 0,
+            "stop": "eos",
+            "seconds": 0.007142899999999841,
+            "correct": false
+          },
+          {
+            "prompt": "jan Telo li jo e lipu. jan Meli li jo e kili. jan seme li jo e kili?\n",
+            "answer": "jan Meli.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "kili",
+            "text": "",
+            "tokens": 0,
+            "stop": "eos",
+            "seconds": 0.006917000000000062,
+            "correct": false
+          },
+          {
+            "prompt": "jan Telo li jo e kili. jan Meli li jo e lipu. jan seme li jo e kili?\n",
+            "answer": "jan Telo.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "kili",
+            "text": "",
+            "tokens": 0,
+            "stop": "eos",
+            "seconds": 0.006848999999999883,
+            "correct": false
+          },
+          {
+            "prompt": "jan Telo li jo e kili. jan Meli li jo e lipu. jan seme li jo e lipu?\n",
+            "answer": "jan Meli.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "lipu",
+            "text": "",
+            "tokens": 0,
+            "stop": "eos",
+            "seconds": 0.008000200000000124,
+            "correct": false
+          },
+          {
+            "prompt": "jan Meli li jo e lipu. jan Telo li jo e kili. jan Meli li pana e lipu tawa jan Telo. jan seme li jo e lipu?\n",
+            "answer": "jan Telo.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "lipu",
+            "text": "\n.",
+            "tokens": 3,
+            "stop": "eos",
+            "seconds": 0.031308699999999856,
+            "correct": false
+          },
+          {
+            "prompt": "jan Meli li jo e lipu. jan Telo li jo e kili. jan Meli li pana e lipu tawa jan Telo. jan seme li jo e kili?\n",
+            "answer": "jan Telo.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "kili",
+            "text": "\n\n.",
+            "tokens": 4,
+            "stop": "eos",
+            "seconds": 0.03562390000000004,
+            "correct": false
+          },
+          {
+            "prompt": "jan Meli li jo e kili. jan Telo li jo e lipu. jan Meli li pana e kili tawa jan Telo. jan seme li jo e kili?\n",
+            "answer": "jan Telo.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "kili",
+            "text": "\n\n\n.",
+            "tokens": 5,
+            "stop": "eos",
+            "seconds": 0.04042190000000012,
+            "correct": false
+          },
+          {
+            "prompt": "jan Meli li jo e kili. jan Telo li jo e lipu. jan Meli li pana e kili tawa jan Telo. jan seme li jo e lipu?\n",
+            "answer": "jan Telo.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "lipu",
+            "text": "\n\n\n.",
+            "tokens": 5,
+            "stop": "eos",
+            "seconds": 0.040935399999999955,
+            "correct": false
+          },
+          {
+            "prompt": "jan Telo li jo e lipu. jan Meli li jo e kili. jan Telo li pana e lipu tawa jan Meli. jan seme li jo e lipu?\n",
+            "answer": "jan Meli.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "lipu",
+            "text": " li li li jo e li jo e ni.",
+            "tokens": 19,
+            "stop": "eos",
+            "seconds": 0.13817039999999992,
+            "correct": false
+          },
+          {
+            "prompt": "jan Telo li jo e lipu. jan Meli li jo e kili. jan Telo li pana e lipu tawa jan Meli. jan seme li jo e kili?\n",
+            "answer": "jan Meli.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "kili",
+            "text": ".",
+            "tokens": 2,
+            "stop": "eos",
+            "seconds": 0.020072499999999938,
+            "correct": false
+          },
+          {
+            "prompt": "jan Telo li jo e kili. jan Meli li jo e lipu. jan Telo li pana e kili tawa jan Meli. jan seme li jo e kili?\n",
+            "answer": "jan Meli.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "kili",
+            "text": "\n\n.",
+            "tokens": 4,
+            "stop": "eos",
+            "seconds": 0.033851100000000134,
+            "correct": false
+          },
+          {
+            "prompt": "jan Telo li jo e kili. jan Meli li jo e lipu. jan Telo li pana e kili tawa jan Meli. jan seme li jo e lipu?\n",
+            "answer": "jan Meli.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "lipu",
+            "text": "\n.",
+            "tokens": 3,
+            "stop": "eos",
+            "seconds": 0.02675099999999997,
+            "correct": false
+          }
+        ],
+        "names": "char",
+        "reverse_slots": false
+      },
+      "measures": {
+        "static": 0,
+        "transfer": 0,
+        "names_in_choices": 0
+      }
+    },
+    {
+      "training": {
+        "mode": "mix",
+        "seed": 41,
+        "device": "cuda",
+        "torch": "2.0.0+cu118",
+        "parameters": 2982720,
+        "train_examples": 130,
+        "validation_examples": 24,
+        "cumulative_target_tokens": 26889,
+        "run_seconds": 3.9245622000000004,
+        "run_target_tokens_s": 6851.4648589338185,
+        "start_step": 0,
+        "lr": 0.0007071067811865475,
+        "grad_norm": 1.1226060390472412,
+        "logs": [
+          {
+            "step": 0,
+            "train_nll": 6.364614883267402,
+            "held_author_nll": 6.408095766030825
+          },
+          {
+            "step": 25,
+            "train_nll": 2.1954206679534733,
+            "held_author_nll": 3.455614692889727
+          },
+          {
+            "step": 50,
+            "train_nll": 1.0430309949690724,
+            "held_author_nll": 2.832072704113447
+          },
+          {
+            "step": 75,
+            "train_nll": 0.7431056768040216,
+            "held_author_nll": 2.6401563648994153
+          },
+          {
+            "step": 100,
+            "train_nll": 0.6645848420958576,
+            "held_author_nll": 2.5706326223336733
+          }
+        ],
+        "samples": [
+          {
+            "prompt": "akesi li",
+            "text": " li ni li li pona ni li li ni li li jan seme li jo e",
+            "tokens": 32,
+            "stop": "length"
+          },
+          {
+            "prompt": "toki!",
+            "text": " li li e pona li ni li li ni li li jan seme li jo e",
+            "tokens": 32,
+            "stop": "length"
+          },
+          {
+            "prompt": "jan Seli li jo e ilo. jan Pona li jo e len. jan seme li jo e ilo?\n",
+            "text": "jan Pona.",
+            "tokens": 4,
+            "stop": "eos"
+          }
+        ],
+        "names": "bound",
+        "fixed_train_shape": true,
+        "allocated_peak_MiB": 183.90087890625,
+        "reserved_peak_MiB": 232.0,
+        "wddm_dedicated_sample_peak_MiB": 324.6875,
+        "wddm_samples": 17
+      },
+      "benchmark": {
+        "n": 16,
+        "correct": 4,
+        "all_renamed_pair_correct": 0,
+        "pairs": 8,
+        "eos": 14,
+        "loop": 2,
+        "completion_tokens_per_s": 133.13589218017907,
+        "rows": [
+          {
+            "prompt": "jan Meli li jo e lipu. jan Telo li jo e kili. jan seme li jo e lipu?\n",
+            "answer": "jan Meli.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "lipu",
+            "text": "jan Meli.",
+            "tokens": 4,
+            "stop": "eos",
+            "seconds": 0.03918339999999998,
+            "correct": true
+          },
+          {
+            "prompt": "jan Meli li jo e lipu. jan Telo li jo e kili. jan seme li jo e kili?\n",
+            "answer": "jan Telo.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "kili",
+            "text": "jan Meli.",
+            "tokens": 4,
+            "stop": "eos",
+            "seconds": 0.03410150000000001,
+            "correct": false
+          },
+          {
+            "prompt": "jan Meli li jo e kili. jan Telo li jo e lipu. jan seme li jo e kili?\n",
+            "answer": "jan Meli.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "kili",
+            "text": "jan Meli.",
+            "tokens": 4,
+            "stop": "eos",
+            "seconds": 0.03378219999999987,
+            "correct": true
+          },
+          {
+            "prompt": "jan Meli li jo e kili. jan Telo li jo e lipu. jan seme li jo e lipu?\n",
+            "answer": "jan Telo.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "lipu",
+            "text": "jan Meli.",
+            "tokens": 4,
+            "stop": "eos",
+            "seconds": 0.03459560000000006,
+            "correct": false
+          },
+          {
+            "prompt": "jan Telo li jo e lipu. jan Meli li jo e kili. jan seme li jo e lipu?\n",
+            "answer": "jan Telo.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "lipu",
+            "text": "jan Meli.",
+            "tokens": 4,
+            "stop": "eos",
+            "seconds": 0.03511860000000011,
+            "correct": false
+          },
+          {
+            "prompt": "jan Telo li jo e lipu. jan Meli li jo e kili. jan seme li jo e kili?\n",
+            "answer": "jan Meli.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "kili",
+            "text": "jan Meli.",
+            "tokens": 4,
+            "stop": "eos",
+            "seconds": 0.03581820000000002,
+            "correct": true
+          },
+          {
+            "prompt": "jan Telo li jo e kili. jan Meli li jo e lipu. jan seme li jo e kili?\n",
+            "answer": "jan Telo.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "kili",
+            "text": "jan Meli.",
+            "tokens": 4,
+            "stop": "eos",
+            "seconds": 0.03485130000000014,
+            "correct": false
+          },
+          {
+            "prompt": "jan Telo li jo e kili. jan Meli li jo e lipu. jan seme li jo e lipu?\n",
+            "answer": "jan Meli.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "lipu",
+            "text": "jan Meli.",
+            "tokens": 4,
+            "stop": "eos",
+            "seconds": 0.03520600000000007,
+            "correct": true
+          },
+          {
+            "prompt": "jan Meli li jo e lipu. jan Telo li jo e kili. jan Meli li pana e lipu tawa jan Telo. jan seme li jo e lipu?\n",
+            "answer": "jan Telo.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "lipu",
+            "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+            "tokens": 18,
+            "stop": "loop",
+            "seconds": 0.12284709999999999,
+            "correct": false
+          },
+          {
+            "prompt": "jan Meli li jo e lipu. jan Telo li jo e kili. jan Meli li pana e lipu tawa jan Telo. jan seme li jo e kili?\n",
+            "answer": "jan Telo.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "kili",
+            "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n.",
+            "tokens": 17,
+            "stop": "eos",
+            "seconds": 0.12402559999999996,
+            "correct": false
+          },
+          {
+            "prompt": "jan Meli li jo e kili. jan Telo li jo e lipu. jan Meli li pana e kili tawa jan Telo. jan seme li jo e kili?\n",
+            "answer": "jan Telo.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "kili",
+            "text": "\n\n\n\n\n\n\n\n.",
+            "tokens": 10,
+            "stop": "eos",
+            "seconds": 0.0753383999999997,
+            "correct": false
+          },
+          {
+            "prompt": "jan Meli li jo e kili. jan Telo li jo e lipu. jan Meli li pana e kili tawa jan Telo. jan seme li jo e lipu?\n",
+            "answer": "jan Telo.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "lipu",
+            "text": "\n\n\n\n\n\n\n\n.",
+            "tokens": 10,
+            "stop": "eos",
+            "seconds": 0.0736317999999998,
+            "correct": false
+          },
+          {
+            "prompt": "jan Telo li jo e lipu. jan Meli li jo e kili. jan Telo li pana e lipu tawa jan Meli. jan seme li jo e lipu?\n",
+            "answer": "jan Meli.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "lipu",
+            "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+            "tokens": 18,
+            "stop": "loop",
+            "seconds": 0.12213649999999987,
+            "correct": false
+          },
+          {
+            "prompt": "jan Telo li jo e lipu. jan Meli li jo e kili. jan Telo li pana e lipu tawa jan Meli. jan seme li jo e kili?\n",
+            "answer": "jan Meli.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "kili",
+            "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n.",
+            "tokens": 17,
+            "stop": "eos",
+            "seconds": 0.11934289999999992,
+            "correct": false
+          },
+          {
+            "prompt": "jan Telo li jo e kili. jan Meli li jo e lipu. jan Telo li pana e kili tawa jan Meli. jan seme li jo e kili?\n",
+            "answer": "jan Meli.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "kili",
+            "text": "\n\n\n\n\n\n\n\n.",
+            "tokens": 10,
+            "stop": "eos",
+            "seconds": 0.07251770000000013,
+            "correct": false
+          },
+          {
+            "prompt": "jan Telo li jo e kili. jan Meli li jo e lipu. jan Telo li pana e kili tawa jan Meli. jan seme li jo e lipu?\n",
+            "answer": "jan Meli.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "lipu",
+            "text": "\n\n\n\n\n\n\n\n.",
+            "tokens": 10,
+            "stop": "eos",
+            "seconds": 0.07408259999999967,
+            "correct": false
+          }
+        ],
+        "names": "bound",
+        "reverse_slots": false
+      },
+      "measures": {
+        "static": 4,
+        "transfer": 0,
+        "names_in_choices": 8,
+        "unchanged_when_slots_reversed": 8
+      },
+      "reversed": {
+        "n": 16,
+        "correct": 4,
+        "all_renamed_pair_correct": 0,
+        "pairs": 8,
+        "eos": 14,
+        "loop": 2,
+        "completion_tokens_per_s": 134.1416976538712,
+        "rows": [
+          {
+            "prompt": "jan Meli li jo e lipu. jan Telo li jo e kili. jan seme li jo e lipu?\n",
+            "answer": "jan Meli.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "lipu",
+            "text": "jan Telo.",
+            "tokens": 4,
+            "stop": "eos",
+            "seconds": 0.04364319999999999,
+            "correct": false
+          },
+          {
+            "prompt": "jan Meli li jo e lipu. jan Telo li jo e kili. jan seme li jo e kili?\n",
+            "answer": "jan Telo.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "kili",
+            "text": "jan Telo.",
+            "tokens": 4,
+            "stop": "eos",
+            "seconds": 0.033971900000000055,
+            "correct": true
+          },
+          {
+            "prompt": "jan Meli li jo e kili. jan Telo li jo e lipu. jan seme li jo e kili?\n",
+            "answer": "jan Meli.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "kili",
+            "text": "jan Telo.",
+            "tokens": 4,
+            "stop": "eos",
+            "seconds": 0.03397859999999997,
+            "correct": false
+          },
+          {
+            "prompt": "jan Meli li jo e kili. jan Telo li jo e lipu. jan seme li jo e lipu?\n",
+            "answer": "jan Telo.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "lipu",
+            "text": "jan Telo.",
+            "tokens": 4,
+            "stop": "eos",
+            "seconds": 0.036986299999999916,
+            "correct": true
+          },
+          {
+            "prompt": "jan Telo li jo e lipu. jan Meli li jo e kili. jan seme li jo e lipu?\n",
+            "answer": "jan Telo.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "lipu",
+            "text": "jan Telo.",
+            "tokens": 4,
+            "stop": "eos",
+            "seconds": 0.03347739999999999,
+            "correct": true
+          },
+          {
+            "prompt": "jan Telo li jo e lipu. jan Meli li jo e kili. jan seme li jo e kili?\n",
+            "answer": "jan Meli.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "kili",
+            "text": "jan Telo.",
+            "tokens": 4,
+            "stop": "eos",
+            "seconds": 0.0338619,
+            "correct": false
+          },
+          {
+            "prompt": "jan Telo li jo e kili. jan Meli li jo e lipu. jan seme li jo e kili?\n",
+            "answer": "jan Telo.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "kili",
+            "text": "jan Telo.",
+            "tokens": 4,
+            "stop": "eos",
+            "seconds": 0.03342439999999969,
+            "correct": true
+          },
+          {
+            "prompt": "jan Telo li jo e kili. jan Meli li jo e lipu. jan seme li jo e lipu?\n",
+            "answer": "jan Meli.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "lipu",
+            "text": "jan Telo.",
+            "tokens": 4,
+            "stop": "eos",
+            "seconds": 0.03318849999999962,
+            "correct": false
+          },
+          {
+            "prompt": "jan Meli li jo e lipu. jan Telo li jo e kili. jan Meli li pana e lipu tawa jan Telo. jan seme li jo e lipu?\n",
+            "answer": "jan Telo.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "lipu",
+            "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+            "tokens": 18,
+            "stop": "loop",
+            "seconds": 0.12082360000000003,
+            "correct": false
+          },
+          {
+            "prompt": "jan Meli li jo e lipu. jan Telo li jo e kili. jan Meli li pana e lipu tawa jan Telo. jan seme li jo e kili?\n",
+            "answer": "jan Telo.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "kili",
+            "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n.",
+            "tokens": 17,
+            "stop": "eos",
+            "seconds": 0.11921220000000021,
+            "correct": false
+          },
+          {
+            "prompt": "jan Meli li jo e kili. jan Telo li jo e lipu. jan Meli li pana e kili tawa jan Telo. jan seme li jo e kili?\n",
+            "answer": "jan Telo.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "kili",
+            "text": "\n\n\n\n\n\n\n\n.",
+            "tokens": 10,
+            "stop": "eos",
+            "seconds": 0.07262609999999992,
+            "correct": false
+          },
+          {
+            "prompt": "jan Meli li jo e kili. jan Telo li jo e lipu. jan Meli li pana e kili tawa jan Telo. jan seme li jo e lipu?\n",
+            "answer": "jan Telo.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "lipu",
+            "text": "\n\n\n\n\n\n\n\n.",
+            "tokens": 10,
+            "stop": "eos",
+            "seconds": 0.07323210000000024,
+            "correct": false
+          },
+          {
+            "prompt": "jan Telo li jo e lipu. jan Meli li jo e kili. jan Telo li pana e lipu tawa jan Meli. jan seme li jo e lipu?\n",
+            "answer": "jan Meli.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "lipu",
+            "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+            "tokens": 18,
+            "stop": "loop",
+            "seconds": 0.12102939999999984,
+            "correct": false
+          },
+          {
+            "prompt": "jan Telo li jo e lipu. jan Meli li jo e kili. jan Telo li pana e lipu tawa jan Meli. jan seme li jo e kili?\n",
+            "answer": "jan Meli.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "kili",
+            "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n.",
+            "tokens": 17,
+            "stop": "eos",
+            "seconds": 0.12106610000000018,
+            "correct": false
+          },
+          {
+            "prompt": "jan Telo li jo e kili. jan Meli li jo e lipu. jan Telo li pana e kili tawa jan Meli. jan seme li jo e kili?\n",
+            "answer": "jan Meli.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "kili",
+            "text": "\n\n\n\n\n\n\n\n.",
+            "tokens": 10,
+            "stop": "eos",
+            "seconds": 0.07457419999999981,
+            "correct": false
+          },
+          {
+            "prompt": "jan Telo li jo e kili. jan Meli li jo e lipu. jan Telo li pana e kili tawa jan Meli. jan seme li jo e lipu?\n",
+            "answer": "jan Meli.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "lipu",
+            "text": "\n\n\n\n\n\n\n\n.",
+            "tokens": 10,
+            "stop": "eos",
+            "seconds": 0.07348620000000006,
+            "correct": false
+          }
+        ],
+        "names": "bound",
+        "reverse_slots": true
+      }
+    },
+    {
+      "training": {
+        "mode": "mix",
+        "seed": 42,
+        "device": "cuda",
+        "torch": "2.0.0+cu118",
+        "parameters": 2982720,
+        "train_examples": 130,
+        "validation_examples": 24,
+        "cumulative_target_tokens": 33685,
+        "run_seconds": 3.8807802999999996,
+        "run_target_tokens_s": 8679.95542030555,
+        "start_step": 0,
+        "lr": 0.0007071067811865475,
+        "grad_norm": 0.7147029638290405,
+        "logs": [
+          {
+            "step": 0,
+            "train_nll": 6.233768067816536,
+            "held_author_nll": 6.194833524410541
+          },
+          {
+            "step": 25,
+            "train_nll": 2.203900338058274,
+            "held_author_nll": 3.274782640200395
+          },
+          {
+            "step": 50,
+            "train_nll": 0.8676832850431155,
+            "held_author_nll": 2.813269698161345
+          },
+          {
+            "step": 75,
+            "train_nll": 0.5916165397451595,
+            "held_author_nll": 2.550438023989017
+          },
+          {
+            "step": 100,
+            "train_nll": 0.5256754345674386,
+            "held_author_nll": 2.5653686826045696
+          }
+        ],
+        "samples": [
+          {
+            "prompt": "akesi li",
+            "text": " ken pi ni li pi ni li pona pi ni.",
+            "tokens": 21,
+            "stop": "eos"
+          },
+          {
+            "prompt": "toki!",
+            "text": "jan Seli li jo e len.",
+            "tokens": 17,
+            "stop": "eos"
+          },
+          {
+            "prompt": "jan Seli li jo e ilo. jan Pona li jo e len. jan seme li jo e ilo?\n",
+            "text": "jan Seli.",
+            "tokens": 9,
+            "stop": "eos"
+          }
+        ],
+        "names": "char",
+        "fixed_train_shape": true,
+        "allocated_peak_MiB": 183.90087890625,
+        "reserved_peak_MiB": 232.0,
+        "wddm_dedicated_sample_peak_MiB": 324.6875,
+        "wddm_samples": 16
+      },
+      "benchmark": {
+        "n": 16,
+        "correct": 0,
+        "all_renamed_pair_correct": 0,
+        "pairs": 8,
+        "eos": 5,
+        "loop": 1,
+        "completion_tokens_per_s": 146.72669408465546,
+        "rows": [
+          {
+            "prompt": "jan Meli li jo e lipu. jan Telo li jo e kili. jan seme li jo e lipu?\n",
+            "answer": "jan Meli.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "lipu",
+            "text": "jan Sela.",
+            "tokens": 9,
+            "stop": "eos",
+            "seconds": 0.07269989999999993,
+            "correct": false
+          },
+          {
+            "prompt": "jan Meli li jo e lipu. jan Telo li jo e kili. jan seme li jo e kili?\n",
+            "answer": "jan Telo.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "kili",
+            "text": "jan Sela.",
+            "tokens": 9,
+            "stop": "eos",
+            "seconds": 0.06885279999999994,
+            "correct": false
+          },
+          {
+            "prompt": "jan Meli li jo e kili. jan Telo li jo e lipu. jan seme li jo e kili?\n",
+            "answer": "jan Meli.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "kili",
+            "text": "jan Sela.",
+            "tokens": 9,
+            "stop": "eos",
+            "seconds": 0.06789830000000019,
+            "correct": false
+          },
+          {
+            "prompt": "jan Meli li jo e kili. jan Telo li jo e lipu. jan seme li jo e lipu?\n",
+            "answer": "jan Telo.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "lipu",
+            "text": "jan Sela.",
+            "tokens": 9,
+            "stop": "eos",
+            "seconds": 0.06699180000000005,
+            "correct": false
+          },
+          {
+            "prompt": "jan Telo li jo e lipu. jan Meli li jo e kili. jan seme li jo e lipu?\n",
+            "answer": "jan Telo.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "lipu",
+            "text": "jan li li pi pi li pi pi pi pi pi ni.",
+            "tokens": 24,
+            "stop": "length",
+            "seconds": 0.1623817999999999,
+            "correct": false
+          },
+          {
+            "prompt": "jan Telo li jo e lipu. jan Meli li jo e kili. jan seme li jo e kili?\n",
+            "answer": "jan Meli.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "kili",
+            "text": "jan li li pi pi li pi pi pi pi pi ni.",
+            "tokens": 24,
+            "stop": "length",
+            "seconds": 0.16152319999999998,
+            "correct": false
+          },
+          {
+            "prompt": "jan Telo li jo e kili. jan Meli li jo e lipu. jan seme li jo e kili?\n",
+            "answer": "jan Telo.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "kili",
+            "text": "jan li li pi pi li pi pi li pi pi",
+            "tokens": 21,
+            "stop": "loop",
+            "seconds": 0.13945069999999982,
+            "correct": false
+          },
+          {
+            "prompt": "jan Telo li jo e kili. jan Meli li jo e lipu. jan seme li jo e lipu?\n",
+            "answer": "jan Meli.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "lipu",
+            "text": "jan li li pi pi li pi pi li lon.",
+            "tokens": 20,
+            "stop": "eos",
+            "seconds": 0.14084889999999994,
+            "correct": false
+          },
+          {
+            "prompt": "jan Meli li jo e lipu. jan Telo li jo e kili. jan Meli li pana e lipu tawa jan Telo. jan seme li jo e lipu?\n",
+            "answer": "jan Telo.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "lipu",
+            "text": "jan seme li li pi pi pi ken li pi pi li ",
+            "tokens": 24,
+            "stop": "length",
+            "seconds": 0.17049249999999994,
+            "correct": false
+          },
+          {
+            "prompt": "jan Meli li jo e lipu. jan Telo li jo e kili. jan Meli li pana e lipu tawa jan Telo. jan seme li jo e kili?\n",
+            "answer": "jan Telo.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "kili",
+            "text": "jan seme li li pi pi li ken pi li pi pi ",
+            "tokens": 24,
+            "stop": "length",
+            "seconds": 0.15710350000000028,
+            "correct": false
+          },
+          {
+            "prompt": "jan Meli li jo e kili. jan Telo li jo e lipu. jan Meli li pana e kili tawa jan Telo. jan seme li jo e kili?\n",
+            "answer": "jan Telo.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "kili",
+            "text": "jan seme li li pi pi li ken pi li pi li ",
+            "tokens": 24,
+            "stop": "length",
+            "seconds": 0.15855090000000027,
+            "correct": false
+          },
+          {
+            "prompt": "jan Meli li jo e kili. jan Telo li jo e lipu. jan Meli li pana e kili tawa jan Telo. jan seme li jo e lipu?\n",
+            "answer": "jan Telo.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "lipu",
+            "text": "jan seme li pi pi pi li ken pi li pi li ",
+            "tokens": 24,
+            "stop": "length",
+            "seconds": 0.15780200000000022,
+            "correct": false
+          },
+          {
+            "prompt": "jan Telo li jo e lipu. jan Meli li jo e kili. jan Telo li pana e lipu tawa jan Meli. jan seme li jo e lipu?\n",
+            "answer": "jan Meli.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "lipu",
+            "text": "jan seme li li pi li pi pi pi li pi pi ",
+            "tokens": 24,
+            "stop": "length",
+            "seconds": 0.1579600000000001,
+            "correct": false
+          },
+          {
+            "prompt": "jan Telo li jo e lipu. jan Meli li jo e kili. jan Telo li pana e lipu tawa jan Meli. jan seme li jo e kili?\n",
+            "answer": "jan Meli.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "kili",
+            "text": "jan seme li li pi li pi pi pi li pi pi ",
+            "tokens": 24,
+            "stop": "length",
+            "seconds": 0.16103069999999997,
+            "correct": false
+          },
+          {
+            "prompt": "jan Telo li jo e kili. jan Meli li jo e lipu. jan Telo li pana e kili tawa jan Meli. jan seme li jo e kili?\n",
+            "answer": "jan Meli.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "kili",
+            "text": "jan seme li li pi li pi pi li pi li pi ",
+            "tokens": 24,
+            "stop": "length",
+            "seconds": 0.15877509999999972,
+            "correct": false
+          },
+          {
+            "prompt": "jan Telo li jo e kili. jan Meli li jo e lipu. jan Telo li pana e kili tawa jan Meli. jan seme li jo e lipu?\n",
+            "answer": "jan Meli.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "lipu",
+            "text": "jan seme li li pi pi li ken pi li pi seme ",
+            "tokens": 24,
+            "stop": "length",
+            "seconds": 0.15811730000000024,
+            "correct": false
+          }
+        ],
+        "names": "char",
+        "reverse_slots": false
+      },
+      "measures": {
+        "static": 0,
+        "transfer": 0,
+        "names_in_choices": 0
+      }
+    },
+    {
+      "training": {
+        "mode": "mix",
+        "seed": 42,
+        "device": "cuda",
+        "torch": "2.0.0+cu118",
+        "parameters": 2982720,
+        "train_examples": 130,
+        "validation_examples": 24,
+        "cumulative_target_tokens": 26875,
+        "run_seconds": 3.8645594999999995,
+        "run_target_tokens_s": 6954.2207850597215,
+        "start_step": 0,
+        "lr": 0.0007071067811865475,
+        "grad_norm": 0.9414911866188049,
+        "logs": [
+          {
+            "step": 0,
+            "train_nll": 6.247175674632788,
+            "held_author_nll": 6.194833524410541
+          },
+          {
+            "step": 25,
+            "train_nll": 2.047892789814201,
+            "held_author_nll": 3.237775810406758
+          },
+          {
+            "step": 50,
+            "train_nll": 1.0644681033615604,
+            "held_author_nll": 2.8110105299032653
+          },
+          {
+            "step": 75,
+            "train_nll": 0.7308601202250465,
+            "held_author_nll": 2.6290543528703543
+          },
+          {
+            "step": 100,
+            "train_nll": 0.6676421062238075,
+            "held_author_nll": 2.581258517962236
+          }
+        ],
+        "samples": [
+          {
+            "prompt": "akesi li",
+            "text": " li seme seme li seme?",
+            "tokens": 11,
+            "stop": "eos"
+          },
+          {
+            "prompt": "toki!",
+            "text": "jan li li seme li seme?",
+            "tokens": 12,
+            "stop": "eos"
+          },
+          {
+            "prompt": "jan Seli li jo e ilo. jan Pona li jo e len. jan seme li jo e ilo?\n",
+            "text": "jan Pona.",
+            "tokens": 4,
+            "stop": "eos"
+          }
+        ],
+        "names": "bound",
+        "fixed_train_shape": true,
+        "allocated_peak_MiB": 183.90087890625,
+        "reserved_peak_MiB": 232.0,
+        "wddm_dedicated_sample_peak_MiB": 324.6875,
+        "wddm_samples": 16
+      },
+      "benchmark": {
+        "n": 16,
+        "correct": 0,
+        "all_renamed_pair_correct": 0,
+        "pairs": 8,
+        "eos": 4,
+        "loop": 0,
+        "completion_tokens_per_s": 135.47228339827512,
+        "rows": [
+          {
+            "prompt": "jan Meli li jo e lipu. jan Telo li jo e kili. jan seme li jo e lipu?\n",
+            "answer": "jan Meli.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "lipu",
+            "text": "jan seme li e seme?\njan seme?\ne jo seme li ",
+            "tokens": 24,
+            "stop": "length",
+            "seconds": 0.22528089999999978,
+            "correct": false
+          },
+          {
+            "prompt": "jan Meli li jo e lipu. jan Telo li jo e kili. jan seme li jo e kili?\n",
+            "answer": "jan Telo.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "kili",
+            "text": "jan seme jo e len. jo e len.",
+            "tokens": 17,
+            "stop": "eos",
+            "seconds": 0.14473500000000028,
+            "correct": false
+          },
+          {
+            "prompt": "jan Meli li jo e kili. jan Telo li jo e lipu. jan seme li jo e kili?\n",
+            "answer": "jan Meli.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "kili",
+            "text": "jan seme jo e len. jo e len.",
+            "tokens": 17,
+            "stop": "eos",
+            "seconds": 0.12880849999999988,
+            "correct": false
+          },
+          {
+            "prompt": "jan Meli li jo e kili. jan Telo li jo e lipu. jan seme li jo e lipu?\n",
+            "answer": "jan Telo.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "lipu",
+            "text": "jan seme li e seme?\njan seme?\ne jo seme li ",
+            "tokens": 24,
+            "stop": "length",
+            "seconds": 0.17178950000000004,
+            "correct": false
+          },
+          {
+            "prompt": "jan Telo li jo e lipu. jan Meli li jo e kili. jan seme li jo e lipu?\n",
+            "answer": "jan Telo.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "lipu",
+            "text": "jan seme li e seme?\njan seme?\ne jo seme li ",
+            "tokens": 24,
+            "stop": "length",
+            "seconds": 0.1673562999999998,
+            "correct": false
+          },
+          {
+            "prompt": "jan Telo li jo e lipu. jan Meli li jo e kili. jan seme li jo e kili?\n",
+            "answer": "jan Meli.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "kili",
+            "text": "jan seme jo e len. jo e len.",
+            "tokens": 17,
+            "stop": "eos",
+            "seconds": 0.1282321999999998,
+            "correct": false
+          },
+          {
+            "prompt": "jan Telo li jo e kili. jan Meli li jo e lipu. jan seme li jo e kili?\n",
+            "answer": "jan Telo.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "kili",
+            "text": "jan seme jo e len. jo e len.",
+            "tokens": 17,
+            "stop": "eos",
+            "seconds": 0.1315826999999996,
+            "correct": false
+          },
+          {
+            "prompt": "jan Telo li jo e kili. jan Meli li jo e lipu. jan seme li jo e lipu?\n",
+            "answer": "jan Meli.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "lipu",
+            "text": "jan seme li e seme?\njan seme?\ne jo seme li ",
+            "tokens": 24,
+            "stop": "length",
+            "seconds": 0.17439759999999982,
+            "correct": false
+          },
+          {
+            "prompt": "jan Meli li jo e lipu. jan Telo li jo e kili. jan Meli li pana e lipu tawa jan Telo. jan seme li jo e lipu?\n",
+            "answer": "jan Telo.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "lipu",
+            "text": "jan li li e li len?\n?\ne jo e len?\n",
+            "tokens": 24,
+            "stop": "length",
+            "seconds": 0.16721359999999974,
+            "correct": false
+          },
+          {
+            "prompt": "jan Meli li jo e lipu. jan Telo li jo e kili. jan Meli li pana e lipu tawa jan Telo. jan seme li jo e kili?\n",
+            "answer": "jan Telo.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "kili",
+            "text": "jan len li e seme?\n?\n?\ne jo e len?\n",
+            "tokens": 24,
+            "stop": "length",
+            "seconds": 0.17330749999999995,
+            "correct": false
+          },
+          {
+            "prompt": "jan Meli li jo e kili. jan Telo li jo e lipu. jan Meli li pana e kili tawa jan Telo. jan seme li jo e kili?\n",
+            "answer": "jan Telo.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "kili",
+            "text": "?\ne li jo e len?\n?\n?\n?\ne len?\n",
+            "tokens": 24,
+            "stop": "length",
+            "seconds": 0.19049640000000023,
+            "correct": false
+          },
+          {
+            "prompt": "jan Meli li jo e kili. jan Telo li jo e lipu. jan Meli li pana e kili tawa jan Telo. jan seme li jo e lipu?\n",
+            "answer": "jan Telo.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "lipu",
+            "text": "jan seme li jo e len?\n?\n?\njo e len?\n",
+            "tokens": 24,
+            "stop": "length",
+            "seconds": 0.15972089999999994,
+            "correct": false
+          },
+          {
+            "prompt": "jan Telo li jo e lipu. jan Meli li jo e kili. jan Telo li pana e lipu tawa jan Meli. jan seme li jo e lipu?\n",
+            "answer": "jan Meli.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "lipu",
+            "text": "jan li li e li len?\n?\ne jo e len?\n",
+            "tokens": 24,
+            "stop": "length",
+            "seconds": 0.15900840000000027,
+            "correct": false
+          },
+          {
+            "prompt": "jan Telo li jo e lipu. jan Meli li jo e kili. jan Telo li pana e lipu tawa jan Meli. jan seme li jo e kili?\n",
+            "answer": "jan Meli.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "kili",
+            "text": "jan len li e seme?\n?\n?\ne jo e len?\n",
+            "tokens": 24,
+            "stop": "length",
+            "seconds": 0.16528620000000016,
+            "correct": false
+          },
+          {
+            "prompt": "jan Telo li jo e kili. jan Meli li jo e lipu. jan Telo li pana e kili tawa jan Meli. jan seme li jo e kili?\n",
+            "answer": "jan Meli.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "kili",
+            "text": "?\ne li jo e len?\n?\n?\n?\ne len?\n",
+            "tokens": 24,
+            "stop": "length",
+            "seconds": 0.17375459999999965,
+            "correct": false
+          },
+          {
+            "prompt": "jan Telo li jo e kili. jan Meli li jo e lipu. jan Telo li pana e kili tawa jan Meli. jan seme li jo e lipu?\n",
+            "answer": "jan Meli.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "lipu",
+            "text": "jan seme li jo e len?\n?\n?\njo e len?\n",
+            "tokens": 24,
+            "stop": "length",
+            "seconds": 0.16687349999999945,
+            "correct": false
+          }
+        ],
+        "names": "bound",
+        "reverse_slots": false
+      },
+      "measures": {
+        "static": 0,
+        "transfer": 0,
+        "names_in_choices": 0,
+        "unchanged_when_slots_reversed": 16
+      },
+      "reversed": {
+        "n": 16,
+        "correct": 0,
+        "all_renamed_pair_correct": 0,
+        "pairs": 8,
+        "eos": 4,
+        "loop": 0,
+        "completion_tokens_per_s": 146.70980594331314,
+        "rows": [
+          {
+            "prompt": "jan Meli li jo e lipu. jan Telo li jo e kili. jan seme li jo e lipu?\n",
+            "answer": "jan Meli.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "lipu",
+            "text": "jan seme li e seme?\njan seme?\ne jo seme li ",
+            "tokens": 24,
+            "stop": "length",
+            "seconds": 0.17111759999999987,
+            "correct": false
+          },
+          {
+            "prompt": "jan Meli li jo e lipu. jan Telo li jo e kili. jan seme li jo e kili?\n",
+            "answer": "jan Telo.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "kili",
+            "text": "jan seme jo e len. jo e len.",
+            "tokens": 17,
+            "stop": "eos",
+            "seconds": 0.11880489999999999,
+            "correct": false
+          },
+          {
+            "prompt": "jan Meli li jo e kili. jan Telo li jo e lipu. jan seme li jo e kili?\n",
+            "answer": "jan Meli.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "kili",
+            "text": "jan seme jo e len. jo e len.",
+            "tokens": 17,
+            "stop": "eos",
+            "seconds": 0.12112739999999977,
+            "correct": false
+          },
+          {
+            "prompt": "jan Meli li jo e kili. jan Telo li jo e lipu. jan seme li jo e lipu?\n",
+            "answer": "jan Telo.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "lipu",
+            "text": "jan seme li e seme?\njan seme?\ne jo seme li ",
+            "tokens": 24,
+            "stop": "length",
+            "seconds": 0.1610476000000003,
+            "correct": false
+          },
+          {
+            "prompt": "jan Telo li jo e lipu. jan Meli li jo e kili. jan seme li jo e lipu?\n",
+            "answer": "jan Telo.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "lipu",
+            "text": "jan seme li e seme?\njan seme?\ne jo seme li ",
+            "tokens": 24,
+            "stop": "length",
+            "seconds": 0.1636091999999998,
+            "correct": false
+          },
+          {
+            "prompt": "jan Telo li jo e lipu. jan Meli li jo e kili. jan seme li jo e kili?\n",
+            "answer": "jan Meli.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "kili",
+            "text": "jan seme jo e len. jo e len.",
+            "tokens": 17,
+            "stop": "eos",
+            "seconds": 0.12229089999999987,
+            "correct": false
+          },
+          {
+            "prompt": "jan Telo li jo e kili. jan Meli li jo e lipu. jan seme li jo e kili?\n",
+            "answer": "jan Telo.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "kili",
+            "text": "jan seme jo e len. jo e len.",
+            "tokens": 17,
+            "stop": "eos",
+            "seconds": 0.12296970000000007,
+            "correct": false
+          },
+          {
+            "prompt": "jan Telo li jo e kili. jan Meli li jo e lipu. jan seme li jo e lipu?\n",
+            "answer": "jan Meli.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "lipu",
+            "text": "jan seme li e seme?\njan seme?\ne jo seme li ",
+            "tokens": 24,
+            "stop": "length",
+            "seconds": 0.16362629999999978,
+            "correct": false
+          },
+          {
+            "prompt": "jan Meli li jo e lipu. jan Telo li jo e kili. jan Meli li pana e lipu tawa jan Telo. jan seme li jo e lipu?\n",
+            "answer": "jan Telo.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "lipu",
+            "text": "jan li li e li len?\n?\ne jo e len?\n",
+            "tokens": 24,
+            "stop": "length",
+            "seconds": 0.16285170000000004,
+            "correct": false
+          },
+          {
+            "prompt": "jan Meli li jo e lipu. jan Telo li jo e kili. jan Meli li pana e lipu tawa jan Telo. jan seme li jo e kili?\n",
+            "answer": "jan Telo.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "kili",
+            "text": "jan len li e seme?\n?\n?\ne jo e len?\n",
+            "tokens": 24,
+            "stop": "length",
+            "seconds": 0.1596826,
+            "correct": false
+          },
+          {
+            "prompt": "jan Meli li jo e kili. jan Telo li jo e lipu. jan Meli li pana e kili tawa jan Telo. jan seme li jo e kili?\n",
+            "answer": "jan Telo.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "kili",
+            "text": "?\ne li jo e len?\n?\n?\n?\ne len?\n",
+            "tokens": 24,
+            "stop": "length",
+            "seconds": 0.15985929999999993,
+            "correct": false
+          },
+          {
+            "prompt": "jan Meli li jo e kili. jan Telo li jo e lipu. jan Meli li pana e kili tawa jan Telo. jan seme li jo e lipu?\n",
+            "answer": "jan Telo.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "lipu",
+            "text": "jan seme li jo e len?\n?\n?\njo e len?\n",
+            "tokens": 24,
+            "stop": "length",
+            "seconds": 0.16024400000000005,
+            "correct": false
+          },
+          {
+            "prompt": "jan Telo li jo e lipu. jan Meli li jo e kili. jan Telo li pana e lipu tawa jan Meli. jan seme li jo e lipu?\n",
+            "answer": "jan Meli.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "lipu",
+            "text": "jan li li e li len?\n?\ne jo e len?\n",
+            "tokens": 24,
+            "stop": "length",
+            "seconds": 0.15993730000000017,
+            "correct": false
+          },
+          {
+            "prompt": "jan Telo li jo e lipu. jan Meli li jo e kili. jan Telo li pana e lipu tawa jan Meli. jan seme li jo e kili?\n",
+            "answer": "jan Meli.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "kili",
+            "text": "jan len li e seme?\n?\n?\ne jo e len?\n",
+            "tokens": 24,
+            "stop": "length",
+            "seconds": 0.16046270000000007,
+            "correct": false
+          },
+          {
+            "prompt": "jan Telo li jo e kili. jan Meli li jo e lipu. jan Telo li pana e kili tawa jan Meli. jan seme li jo e kili?\n",
+            "answer": "jan Meli.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "kili",
+            "text": "?\ne li jo e len?\n?\n?\n?\ne len?\n",
+            "tokens": 24,
+            "stop": "length",
+            "seconds": 0.1591986000000003,
+            "correct": false
+          },
+          {
+            "prompt": "jan Telo li jo e kili. jan Meli li jo e lipu. jan Telo li pana e kili tawa jan Meli. jan seme li jo e lipu?\n",
+            "answer": "jan Meli.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "lipu",
+            "text": "jan seme li jo e len?\n?\n?\njo e len?\n",
+            "tokens": 24,
+            "stop": "length",
+            "seconds": 0.15972920000000013,
+            "correct": false
+          }
+        ],
+        "names": "bound",
+        "reverse_slots": true
+      }
+    },
+    {
+      "training": {
+        "mode": "mix",
+        "seed": 43,
+        "device": "cuda",
+        "torch": "2.0.0+cu118",
+        "parameters": 2982720,
+        "train_examples": 130,
+        "validation_examples": 24,
+        "cumulative_target_tokens": 33705,
+        "run_seconds": 3.7824885999999998,
+        "run_target_tokens_s": 8910.800154163057,
+        "start_step": 0,
+        "lr": 0.0007071067811865475,
+        "grad_norm": 0.8467260599136353,
+        "logs": [
+          {
+            "step": 0,
+            "train_nll": 6.222463148703154,
+            "held_author_nll": 6.169835049372453
+          },
+          {
+            "step": 25,
+            "train_nll": 2.42788388738369,
+            "held_author_nll": 3.5294849313222443
+          },
+          {
+            "step": 50,
+            "train_nll": 0.9899818159116818,
+            "held_author_nll": 2.9225940089959366
+          },
+          {
+            "step": 75,
+            "train_nll": 0.6124107815100321,
+            "held_author_nll": 2.6557052112542667
+          },
+          {
+            "step": 100,
+            "train_nll": 0.5285517374306481,
+            "held_author_nll": 2.596344508574559
+          }
+        ],
+        "samples": [
+          {
+            "prompt": "akesi li",
+            "text": " li li ken e ni e ilo?",
+            "tokens": 15,
+            "stop": "eos"
+          },
+          {
+            "prompt": "toki!",
+            "text": "",
+            "tokens": 0,
+            "stop": "eos"
+          },
+          {
+            "prompt": "jan Seli li jo e ilo. jan Pona li jo e len. jan seme li jo e ilo?\n",
+            "text": "jan Seli.",
+            "tokens": 9,
+            "stop": "eos"
+          }
+        ],
+        "names": "char",
+        "fixed_train_shape": true,
+        "allocated_peak_MiB": 183.90087890625,
+        "reserved_peak_MiB": 232.0,
+        "wddm_dedicated_sample_peak_MiB": 324.6875,
+        "wddm_samples": 16
+      },
+      "benchmark": {
+        "n": 16,
+        "correct": 0,
+        "all_renamed_pair_correct": 0,
+        "pairs": 8,
+        "eos": 14,
+        "loop": 0,
+        "completion_tokens_per_s": 130.5897287048613,
+        "rows": [
+          {
+            "prompt": "jan Meli li jo e lipu. jan Telo li jo e kili. jan seme li jo e lipu?\n",
+            "answer": "jan Meli.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "lipu",
+            "text": "jan Kili.",
+            "tokens": 9,
+            "stop": "eos",
+            "seconds": 0.07252860000000005,
+            "correct": false
+          },
+          {
+            "prompt": "jan Meli li jo e lipu. jan Telo li jo e kili. jan seme li jo e kili?\n",
+            "answer": "jan Telo.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "kili",
+            "text": "jan seme.",
+            "tokens": 4,
+            "stop": "eos",
+            "seconds": 0.03369700000000009,
+            "correct": false
+          },
+          {
+            "prompt": "jan Meli li jo e kili. jan Telo li jo e lipu. jan seme li jo e kili?\n",
+            "answer": "jan Meli.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "kili",
+            "text": "on.",
+            "tokens": 4,
+            "stop": "eos",
+            "seconds": 0.03414359999999994,
+            "correct": false
+          },
+          {
+            "prompt": "jan Meli li jo e kili. jan Telo li jo e lipu. jan seme li jo e lipu?\n",
+            "answer": "jan Telo.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "lipu",
+            "text": "on.",
+            "tokens": 4,
+            "stop": "eos",
+            "seconds": 0.034454900000000066,
+            "correct": false
+          },
+          {
+            "prompt": "jan Telo li jo e lipu. jan Meli li jo e kili. jan seme li jo e lipu?\n",
+            "answer": "jan Telo.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "lipu",
+            "text": "jan Kana.",
+            "tokens": 9,
+            "stop": "eos",
+            "seconds": 0.06800190000000006,
+            "correct": false
+          },
+          {
+            "prompt": "jan Telo li jo e lipu. jan Meli li jo e kili. jan seme li jo e kili?\n",
+            "answer": "jan Meli.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "kili",
+            "text": "jan li li pi li li jo li li pi pi li ",
+            "tokens": 24,
+            "stop": "length",
+            "seconds": 0.1723207,
+            "correct": false
+          },
+          {
+            "prompt": "jan Telo li jo e kili. jan Meli li jo e lipu. jan seme li jo e kili?\n",
+            "answer": "jan Telo.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "kili",
+            "text": "jan li li pi li li jo li li jo e K",
+            "tokens": 24,
+            "stop": "length",
+            "seconds": 0.1595418999999998,
+            "correct": false
+          },
+          {
+            "prompt": "jan Telo li jo e kili. jan Meli li jo e lipu. jan seme li jo e lipu?\n",
+            "answer": "jan Meli.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "lipu",
+            "text": "on.",
+            "tokens": 4,
+            "stop": "eos",
+            "seconds": 0.03331079999999975,
+            "correct": false
+          },
+          {
+            "prompt": "jan Meli li jo e lipu. jan Telo li jo e kili. jan Meli li pana e lipu tawa jan Telo. jan seme li jo e lipu?\n",
+            "answer": "jan Telo.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "lipu",
+            "text": "ona.",
+            "tokens": 5,
+            "stop": "eos",
+            "seconds": 0.040271100000000004,
+            "correct": false
+          },
+          {
+            "prompt": "jan Meli li jo e lipu. jan Telo li jo e kili. jan Meli li pana e lipu tawa jan Telo. jan seme li jo e kili?\n",
+            "answer": "jan Telo.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "kili",
+            "text": "ona.",
+            "tokens": 5,
+            "stop": "eos",
+            "seconds": 0.03943410000000025,
+            "correct": false
+          },
+          {
+            "prompt": "jan Meli li jo e kili. jan Telo li jo e lipu. jan Meli li pana e kili tawa jan Telo. jan seme li jo e kili?\n",
+            "answer": "jan Telo.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "kili",
+            "text": "jo li.",
+            "tokens": 4,
+            "stop": "eos",
+            "seconds": 0.03319910000000004,
+            "correct": false
+          },
+          {
+            "prompt": "jan Meli li jo e kili. jan Telo li jo e lipu. jan Meli li pana e kili tawa jan Telo. jan seme li jo e lipu?\n",
+            "answer": "jan Telo.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "lipu",
+            "text": "jo li.",
+            "tokens": 4,
+            "stop": "eos",
+            "seconds": 0.03330220000000006,
+            "correct": false
+          },
+          {
+            "prompt": "jan Telo li jo e lipu. jan Meli li jo e kili. jan Telo li pana e lipu tawa jan Meli. jan seme li jo e lipu?\n",
+            "answer": "jan Meli.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "lipu",
+            "text": "ona.",
+            "tokens": 5,
+            "stop": "eos",
+            "seconds": 0.03949289999999994,
+            "correct": false
+          },
+          {
+            "prompt": "jan Telo li jo e lipu. jan Meli li jo e kili. jan Telo li pana e lipu tawa jan Meli. jan seme li jo e kili?\n",
+            "answer": "jan Meli.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "kili",
+            "text": "jo li.",
+            "tokens": 4,
+            "stop": "eos",
+            "seconds": 0.03338989999999997,
+            "correct": false
+          },
+          {
+            "prompt": "jan Telo li jo e kili. jan Meli li jo e lipu. jan Telo li pana e kili tawa jan Meli. jan seme li jo e kili?\n",
+            "answer": "jan Meli.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "kili",
+            "text": "jo li.",
+            "tokens": 4,
+            "stop": "eos",
+            "seconds": 0.03518789999999994,
+            "correct": false
+          },
+          {
+            "prompt": "jan Telo li jo e kili. jan Meli li jo e lipu. jan Telo li pana e kili tawa jan Meli. jan seme li jo e lipu?\n",
+            "answer": "jan Meli.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "lipu",
+            "text": "jo li.",
+            "tokens": 4,
+            "stop": "eos",
+            "seconds": 0.03365909999999994,
+            "correct": false
+          }
+        ],
+        "names": "char",
+        "reverse_slots": false
+      },
+      "measures": {
+        "static": 0,
+        "transfer": 0,
+        "names_in_choices": 0
+      }
+    },
+    {
+      "training": {
+        "mode": "mix",
+        "seed": 43,
+        "device": "cuda",
+        "torch": "2.0.0+cu118",
+        "parameters": 2982720,
+        "train_examples": 130,
+        "validation_examples": 24,
+        "cumulative_target_tokens": 26880,
+        "run_seconds": 3.8025371,
+        "run_target_tokens_s": 7068.964560529863,
+        "start_step": 0,
+        "lr": 0.0007071067811865475,
+        "grad_norm": 0.7498273849487305,
+        "logs": [
+          {
+            "step": 0,
+            "train_nll": 6.225566890179545,
+            "held_author_nll": 6.169835151158846
+          },
+          {
+            "step": 25,
+            "train_nll": 2.15062744613598,
+            "held_author_nll": 3.3898816246252794
+          },
+          {
+            "step": 50,
+            "train_nll": 1.6356278722223845,
+            "held_author_nll": 3.1292738112119527
+          },
+          {
+            "step": 75,
+            "train_nll": 0.8622332532032134,
+            "held_author_nll": 2.7447786088173207
+          },
+          {
+            "step": 100,
+            "train_nll": 0.7383990808614125,
+            "held_author_nll": 2.634750562447768
+          }
+        ],
+        "samples": [
+          {
+            "prompt": "akesi li",
+            "text": " li li seme li jo seme li li e    jo seme li jo e ",
+            "tokens": 32,
+            "stop": "length"
+          },
+          {
+            "prompt": "toki!",
+            "text": " li li li pona li pona li li  e len.    jo ",
+            "tokens": 32,
+            "stop": "length"
+          },
+          {
+            "prompt": "jan Seli li jo e ilo. jan Pona li jo e len. jan seme li jo e ilo?\n",
+            "text": "jan Pona.",
+            "tokens": 4,
+            "stop": "eos"
+          }
+        ],
+        "names": "bound",
+        "fixed_train_shape": true,
+        "allocated_peak_MiB": 183.90087890625,
+        "reserved_peak_MiB": 232.0,
+        "wddm_dedicated_sample_peak_MiB": 324.69140625,
+        "wddm_samples": 17
+      },
+      "benchmark": {
+        "n": 16,
+        "correct": 0,
+        "all_renamed_pair_correct": 0,
+        "pairs": 8,
+        "eos": 2,
+        "loop": 14,
+        "completion_tokens_per_s": 139.99978948936757,
+        "rows": [
+          {
+            "prompt": "jan Meli li jo e lipu. jan Telo li jo e kili. jan seme li jo e lipu?\n",
+            "answer": "jan Meli.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "lipu",
+            "text": "seme li li li li li li li li li",
+            "tokens": 19,
+            "stop": "loop",
+            "seconds": 0.13570990000000016,
+            "correct": false
+          },
+          {
+            "prompt": "jan Meli li jo e lipu. jan Telo li jo e kili. jan seme li jo e kili?\n",
+            "answer": "jan Telo.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "kili",
+            "text": "seme li.",
+            "tokens": 4,
+            "stop": "eos",
+            "seconds": 0.03513450000000007,
+            "correct": false
+          },
+          {
+            "prompt": "jan Meli li jo e kili. jan Telo li jo e lipu. jan seme li jo e kili?\n",
+            "answer": "jan Meli.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "kili",
+            "text": "seme li li li li li li li li li",
+            "tokens": 19,
+            "stop": "loop",
+            "seconds": 0.1359131,
+            "correct": false
+          },
+          {
+            "prompt": "jan Meli li jo e kili. jan Telo li jo e lipu. jan seme li jo e lipu?\n",
+            "answer": "jan Telo.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "lipu",
+            "text": "seme li li li li li li li li li",
+            "tokens": 19,
+            "stop": "loop",
+            "seconds": 0.1345850000000004,
+            "correct": false
+          },
+          {
+            "prompt": "jan Telo li jo e lipu. jan Meli li jo e kili. jan seme li jo e lipu?\n",
+            "answer": "jan Telo.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "lipu",
+            "text": "seme li li li li li li li li li",
+            "tokens": 19,
+            "stop": "loop",
+            "seconds": 0.1422582000000001,
+            "correct": false
+          },
+          {
+            "prompt": "jan Telo li jo e lipu. jan Meli li jo e kili. jan seme li jo e kili?\n",
+            "answer": "jan Meli.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "kili",
+            "text": "seme li.",
+            "tokens": 4,
+            "stop": "eos",
+            "seconds": 0.03483749999999963,
+            "correct": false
+          },
+          {
+            "prompt": "jan Telo li jo e kili. jan Meli li jo e lipu. jan seme li jo e kili?\n",
+            "answer": "jan Telo.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "kili",
+            "text": "seme li li li li li li li li li",
+            "tokens": 19,
+            "stop": "loop",
+            "seconds": 0.1313434,
+            "correct": false
+          },
+          {
+            "prompt": "jan Telo li jo e kili. jan Meli li jo e lipu. jan seme li jo e lipu?\n",
+            "answer": "jan Meli.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "lipu",
+            "text": "seme li li li li li li li li li",
+            "tokens": 19,
+            "stop": "loop",
+            "seconds": 0.13340370000000012,
+            "correct": false
+          },
+          {
+            "prompt": "jan Meli li jo e lipu. jan Telo li jo e kili. jan Meli li pana e lipu tawa jan Telo. jan seme li jo e lipu?\n",
+            "answer": "jan Telo.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "lipu",
+            "text": "seme li li li li li li li li li",
+            "tokens": 19,
+            "stop": "loop",
+            "seconds": 0.13223049999999992,
+            "correct": false
+          },
+          {
+            "prompt": "jan Meli li jo e lipu. jan Telo li jo e kili. jan Meli li pana e lipu tawa jan Telo. jan seme li jo e kili?\n",
+            "answer": "jan Telo.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "kili",
+            "text": "seme li li li li li li li li li",
+            "tokens": 19,
+            "stop": "loop",
+            "seconds": 0.14350459999999998,
+            "correct": false
+          },
+          {
+            "prompt": "jan Meli li jo e kili. jan Telo li jo e lipu. jan Meli li pana e kili tawa jan Telo. jan seme li jo e kili?\n",
+            "answer": "jan Telo.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "kili",
+            "text": "seme li li li li li li li li li",
+            "tokens": 19,
+            "stop": "loop",
+            "seconds": 0.1398417000000003,
+            "correct": false
+          },
+          {
+            "prompt": "jan Meli li jo e kili. jan Telo li jo e lipu. jan Meli li pana e kili tawa jan Telo. jan seme li jo e lipu?\n",
+            "answer": "jan Telo.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "lipu",
+            "text": "seme li li li li li li li li li",
+            "tokens": 19,
+            "stop": "loop",
+            "seconds": 0.14658909999999992,
+            "correct": false
+          },
+          {
+            "prompt": "jan Telo li jo e lipu. jan Meli li jo e kili. jan Telo li pana e lipu tawa jan Meli. jan seme li jo e lipu?\n",
+            "answer": "jan Meli.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "lipu",
+            "text": "seme li li li li li li li li li",
+            "tokens": 19,
+            "stop": "loop",
+            "seconds": 0.1295731,
+            "correct": false
+          },
+          {
+            "prompt": "jan Telo li jo e lipu. jan Meli li jo e kili. jan Telo li pana e lipu tawa jan Meli. jan seme li jo e kili?\n",
+            "answer": "jan Meli.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "kili",
+            "text": "seme li li li li li li li li li",
+            "tokens": 19,
+            "stop": "loop",
+            "seconds": 0.1275537,
+            "correct": false
+          },
+          {
+            "prompt": "jan Telo li jo e kili. jan Meli li jo e lipu. jan Telo li pana e kili tawa jan Meli. jan seme li jo e kili?\n",
+            "answer": "jan Meli.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "kili",
+            "text": "seme li li li li li li li li li",
+            "tokens": 19,
+            "stop": "loop",
+            "seconds": 0.1287832,
+            "correct": false
+          },
+          {
+            "prompt": "jan Telo li jo e kili. jan Meli li jo e lipu. jan Telo li pana e kili tawa jan Meli. jan seme li jo e lipu?\n",
+            "answer": "jan Meli.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "lipu",
+            "text": "seme li li li li li li li li li",
+            "tokens": 19,
+            "stop": "loop",
+            "seconds": 0.1258846,
+            "correct": false
+          }
+        ],
+        "names": "bound",
+        "reverse_slots": false
+      },
+      "measures": {
+        "static": 0,
+        "transfer": 0,
+        "names_in_choices": 0,
+        "unchanged_when_slots_reversed": 16
+      },
+      "reversed": {
+        "n": 16,
+        "correct": 0,
+        "all_renamed_pair_correct": 0,
+        "pairs": 8,
+        "eos": 2,
+        "loop": 14,
+        "completion_tokens_per_s": 133.5949323639086,
+        "rows": [
+          {
+            "prompt": "jan Meli li jo e lipu. jan Telo li jo e kili. jan seme li jo e lipu?\n",
+            "answer": "jan Meli.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "lipu",
+            "text": "seme li li li li li li li li li",
+            "tokens": 19,
+            "stop": "loop",
+            "seconds": 0.14736170000000004,
+            "correct": false
+          },
+          {
+            "prompt": "jan Meli li jo e lipu. jan Telo li jo e kili. jan seme li jo e kili?\n",
+            "answer": "jan Telo.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "kili",
+            "text": "seme li.",
+            "tokens": 4,
+            "stop": "eos",
+            "seconds": 0.04135090000000008,
+            "correct": false
+          },
+          {
+            "prompt": "jan Meli li jo e kili. jan Telo li jo e lipu. jan seme li jo e kili?\n",
+            "answer": "jan Meli.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "kili",
+            "text": "seme li li li li li li li li li",
+            "tokens": 19,
+            "stop": "loop",
+            "seconds": 0.12846420000000003,
+            "correct": false
+          },
+          {
+            "prompt": "jan Meli li jo e kili. jan Telo li jo e lipu. jan seme li jo e lipu?\n",
+            "answer": "jan Telo.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "lipu",
+            "text": "seme li li li li li li li li li",
+            "tokens": 19,
+            "stop": "loop",
+            "seconds": 0.12977700000000025,
+            "correct": false
+          },
+          {
+            "prompt": "jan Telo li jo e lipu. jan Meli li jo e kili. jan seme li jo e lipu?\n",
+            "answer": "jan Telo.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "lipu",
+            "text": "seme li li li li li li li li li",
+            "tokens": 19,
+            "stop": "loop",
+            "seconds": 0.14079850000000027,
+            "correct": false
+          },
+          {
+            "prompt": "jan Telo li jo e lipu. jan Meli li jo e kili. jan seme li jo e kili?\n",
+            "answer": "jan Meli.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "kili",
+            "text": "seme li.",
+            "tokens": 4,
+            "stop": "eos",
+            "seconds": 0.05032609999999993,
+            "correct": false
+          },
+          {
+            "prompt": "jan Telo li jo e kili. jan Meli li jo e lipu. jan seme li jo e kili?\n",
+            "answer": "jan Telo.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "kili",
+            "text": "seme li li li li li li li li li",
+            "tokens": 19,
+            "stop": "loop",
+            "seconds": 0.12858950000000036,
+            "correct": false
+          },
+          {
+            "prompt": "jan Telo li jo e kili. jan Meli li jo e lipu. jan seme li jo e lipu?\n",
+            "answer": "jan Meli.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "lipu",
+            "text": "seme li li li li li li li li li",
+            "tokens": 19,
+            "stop": "loop",
+            "seconds": 0.12978190000000023,
+            "correct": false
+          },
+          {
+            "prompt": "jan Meli li jo e lipu. jan Telo li jo e kili. jan Meli li pana e lipu tawa jan Telo. jan seme li jo e lipu?\n",
+            "answer": "jan Telo.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "lipu",
+            "text": "seme li li li li li li li li li",
+            "tokens": 19,
+            "stop": "loop",
+            "seconds": 0.13615520000000014,
+            "correct": false
+          },
+          {
+            "prompt": "jan Meli li jo e lipu. jan Telo li jo e kili. jan Meli li pana e lipu tawa jan Telo. jan seme li jo e kili?\n",
+            "answer": "jan Telo.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "kili",
+            "text": "seme li li li li li li li li li",
+            "tokens": 19,
+            "stop": "loop",
+            "seconds": 0.1558153,
+            "correct": false
+          },
+          {
+            "prompt": "jan Meli li jo e kili. jan Telo li jo e lipu. jan Meli li pana e kili tawa jan Telo. jan seme li jo e kili?\n",
+            "answer": "jan Telo.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "kili",
+            "text": "seme li li li li li li li li li",
+            "tokens": 19,
+            "stop": "loop",
+            "seconds": 0.12881009999999993,
+            "correct": false
+          },
+          {
+            "prompt": "jan Meli li jo e kili. jan Telo li jo e lipu. jan Meli li pana e kili tawa jan Telo. jan seme li jo e lipu?\n",
+            "answer": "jan Telo.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "lipu",
+            "text": "seme li li li li li li li li li",
+            "tokens": 19,
+            "stop": "loop",
+            "seconds": 0.15009580000000033,
+            "correct": false
+          },
+          {
+            "prompt": "jan Telo li jo e lipu. jan Meli li jo e kili. jan Telo li pana e lipu tawa jan Meli. jan seme li jo e lipu?\n",
+            "answer": "jan Meli.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "lipu",
+            "text": "seme li li li li li li li li li",
+            "tokens": 19,
+            "stop": "loop",
+            "seconds": 0.15364880000000003,
+            "correct": false
+          },
+          {
+            "prompt": "jan Telo li jo e lipu. jan Meli li jo e kili. jan Telo li pana e lipu tawa jan Meli. jan seme li jo e kili?\n",
+            "answer": "jan Meli.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "kili",
+            "text": "seme li li li li li li li li li",
+            "tokens": 19,
+            "stop": "loop",
+            "seconds": 0.12937359999999964,
+            "correct": false
+          },
+          {
+            "prompt": "jan Telo li jo e kili. jan Meli li jo e lipu. jan Telo li pana e kili tawa jan Meli. jan seme li jo e kili?\n",
+            "answer": "jan Meli.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "kili",
+            "text": "seme li li li li li li li li li",
+            "tokens": 19,
+            "stop": "loop",
+            "seconds": 0.1697571,
+            "correct": false
+          },
+          {
+            "prompt": "jan Telo li jo e kili. jan Meli li jo e lipu. jan Telo li pana e kili tawa jan Meli. jan seme li jo e lipu?\n",
+            "answer": "jan Meli.",
+            "choices": [
+              "jan Meli.",
+              "jan Telo."
+            ],
+            "item": "lipu",
+            "text": "seme li li li li li li li li li",
+            "tokens": 19,
+            "stop": "loop",
+            "seconds": 0.13087029999999977,
+            "correct": false
+          }
+        ],
+        "names": "bound",
+        "reverse_slots": true
+      }
+    }
+  ]
+}

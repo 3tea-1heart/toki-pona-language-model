@@ -3,6 +3,8 @@ import torch
 from model import Model
 from tokenizer import encode, decode, warnings, TO_ID, ENTITY_BASE
 from worlds import worlds
+from train import example, loss
+from tokenizer import person_names
 
 
 class Basics(unittest.TestCase):
@@ -29,6 +31,21 @@ class Basics(unittest.TestCase):
             self.assertFalse(warnings(s))
         self.assertFalse(warnings("sina li", "creative"))
         self.assertTrue(warnings("jan li jo e", "strict"))
+
+    def test_prompt_only_slots(self):
+        prompt = "jan Niko li lukin e jan Alo. jan Niko li toki."
+        self.assertEqual(person_names(prompt), ["Alo", "Niko"])
+        ids = example(prompt+"\njan Sama.", "bound").tolist()
+        self.assertIn(ENTITY_BASE+1, ids)
+        self.assertNotIn(ENTITY_BASE+2, ids)
+        self.assertEqual(decode(ids, person_names(prompt)), prompt+"\njan Sama.")
+
+    def test_padding_preserves_loss(self):
+        torch.set_num_threads(2)
+        net = Model().eval()
+        rows = [example("toki!"), example("mi moku.")]
+        with torch.no_grad():
+            self.assertTrue(torch.allclose(loss(net, rows, "cpu"), loss(net, rows, "cpu", True), atol=1e-5))
 
     def test_future_mask(self):
         torch.set_num_threads(2)

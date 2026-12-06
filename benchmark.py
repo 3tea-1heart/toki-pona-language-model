@@ -9,13 +9,13 @@ from train import Model, generate
 from worlds import worlds
 
 
-def measure(net, device):
+def measure(net, device, names="char", reverse_slots=False):
     cases = list(itertools.chain.from_iterable(
         worlds(["Meli", "Telo"], ["lipu", "kili"], swap=transfer) for transfer in (False, True)))
     rows = []
     for case in cases:
         start = time.perf_counter()
-        reply = generate(net, case["prompt"], device, limit=24)
+        reply = generate(net, case["prompt"], device, limit=24, names=names, reverse_slots=reverse_slots)
         elapsed = time.perf_counter() - start
         rows.append(dict(**case, **reply, seconds=elapsed,
                          correct=reply["text"].strip() == case["answer"]))
@@ -38,12 +38,18 @@ def main():
     ap.add_argument("checkpoint", type=Path)
     ap.add_argument("--device", default="cpu", choices=["cpu","cuda"])
     ap.add_argument("--out", type=Path, default=Path("runs/benchmark.json"))
+    ap.add_argument("--reverse-slots", action="store_true", help="reverse local entity IDs without changing the story")
     args = ap.parse_args()
     torch.set_num_threads(4)
     net = Model().to(args.device).eval()
-    net.load_state_dict(torch.load(args.checkpoint, map_location=args.device)["net"])
+    checkpoint = torch.load(args.checkpoint, map_location=args.device)
+    net.load_state_dict(checkpoint["net"])
+    names = checkpoint.get("names", "char")
+    if args.reverse_slots and names != "bound":
+        ap.error("slot reversal requires a bound-name checkpoint")
     generate(net, "toki", args.device, 2)
-    report = measure(net, args.device)
+    report = measure(net, args.device, names, args.reverse_slots)
+    report.update(names=names, reverse_slots=args.reverse_slots)
     args.out.parent.mkdir(exist_ok=True, parents=True)
     args.out.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
     print({k:v for k,v in report.items() if k != "rows"})

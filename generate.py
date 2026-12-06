@@ -15,9 +15,10 @@ def main():
     args = parser.parse_args()
     torch.set_num_threads(4)
     model = Model().to(args.device).eval()
-    model.load_state_dict(torch.load(args.checkpoint, map_location=args.device)["net"])
+    checkpoint = torch.load(args.checkpoint, map_location=args.device)
+    model.load_state_dict(checkpoint["net"])
     try:
-        result = generate(model, args.prompt, args.device, limit=args.limit)
+        result = generate(model, args.prompt, args.device, limit=args.limit, names=checkpoint.get("names", "char"))
     except ValueError as exc:
         parser.error(str(exc))
     print(json.dumps(result, ensure_ascii=False))
