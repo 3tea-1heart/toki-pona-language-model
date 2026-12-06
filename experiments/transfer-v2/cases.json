@@ -1,0 +1,1602 @@
+[
+  {
+    "pair": 0,
+    "direction": 0,
+    "people": [
+      "Meli",
+      "Telo"
+    ],
+    "events": [
+      [
+        "Meli",
+        "len",
+        "Telo"
+      ],
+      [
+        "Meli",
+        "poki",
+        "Telo"
+      ]
+    ],
+    "item": "len",
+    "query": 0,
+    "speaker": "Meli",
+    "prompt": "jan Meli en jan Telo li lon. jan Meli li pana e len tawa jan Telo. jan Meli li pana e poki tawa jan Telo. jan Meli li toki. jan seme li jo e len?\n",
+    "answer": "jan Telo."
+  },
+  {
+    "pair": 0,
+    "direction": 1,
+    "people": [
+      "Meli",
+      "Telo"
+    ],
+    "events": [
+      [
+        "Telo",
+        "len",
+        "Meli"
+      ],
+      [
+        "Meli",
+        "poki",
+        "Telo"
+      ]
+    ],
+    "item": "len",
+    "query": 0,
+    "speaker": "Meli",
+    "prompt": "jan Meli en jan Telo li lon. jan Telo li pana e len tawa jan Meli. jan Meli li pana e poki tawa jan Telo. jan Meli li toki. jan seme li jo e len?\n",
+    "answer": "jan Meli."
+  },
+  {
+    "pair": 1,
+    "direction": 0,
+    "people": [
+      "Meli",
+      "Telo"
+    ],
+    "events": [
+      [
+        "Meli",
+        "len",
+        "Telo"
+      ],
+      [
+        "Meli",
+        "poki",
+        "Telo"
+      ]
+    ],
+    "item": "len",
+    "query": 0,
+    "speaker": "Telo",
+    "prompt": "jan Meli en jan Telo li lon. jan Meli li pana e len tawa jan Telo. jan Meli li pana e poki tawa jan Telo. jan Telo li toki. jan seme li jo e len?\n",
+    "answer": "jan Telo."
+  },
+  {
+    "pair": 1,
+    "direction": 1,
+    "people": [
+      "Meli",
+      "Telo"
+    ],
+    "events": [
+      [
+        "Telo",
+        "len",
+        "Meli"
+      ],
+      [
+        "Meli",
+        "poki",
+        "Telo"
+      ]
+    ],
+    "item": "len",
+    "query": 0,
+    "speaker": "Telo",
+    "prompt": "jan Meli en jan Telo li lon. jan Telo li pana e len tawa jan Meli. jan Meli li pana e poki tawa jan Telo. jan Telo li toki. jan seme li jo e len?\n",
+    "answer": "jan Meli."
+  },
+  {
+    "pair": 2,
+    "direction": 0,
+    "people": [
+      "Meli",
+      "Telo"
+    ],
+    "events": [
+      [
+        "Meli",
+        "len",
+        "Telo"
+      ],
+      [
+        "Telo",
+        "poki",
+        "Meli"
+      ]
+    ],
+    "item": "len",
+    "query": 0,
+    "speaker": "Meli",
+    "prompt": "jan Meli en jan Telo li lon. jan Meli li pana e len tawa jan Telo. jan Telo li pana e poki tawa jan Meli. jan Meli li toki. jan seme li jo e len?\n",
+    "answer": "jan Telo."
+  },
+  {
+    "pair": 2,
+    "direction": 1,
+    "people": [
+      "Meli",
+      "Telo"
+    ],
+    "events": [
+      [
+        "Telo",
+        "len",
+        "Meli"
+      ],
+      [
+        "Telo",
+        "poki",
+        "Meli"
+      ]
+    ],
+    "item": "len",
+    "query": 0,
+    "speaker": "Meli",
+    "prompt": "jan Meli en jan Telo li lon. jan Telo li pana e len tawa jan Meli. jan Telo li pana e poki tawa jan Meli. jan Meli li toki. jan seme li jo e len?\n",
+    "answer": "jan Meli."
+  },
+  {
+    "pair": 3,
+    "direction": 0,
+    "people": [
+      "Meli",
+      "Telo"
+    ],
+    "events": [
+      [
+        "Meli",
+        "len",
+        "Telo"
+      ],
+      [
+        "Telo",
+        "poki",
+        "Meli"
+      ]
+    ],
+    "item": "len",
+    "query": 0,
+    "speaker": "Telo",
+    "prompt": "jan Meli en jan Telo li lon. jan Meli li pana e len tawa jan Telo. jan Telo li pana e poki tawa jan Meli. jan Telo li toki. jan seme li jo e len?\n",
+    "answer": "jan Telo."
+  },
+  {
+    "pair": 3,
+    "direction": 1,
+    "people": [
+      "Meli",
+      "Telo"
+    ],
+    "events": [
+      [
+        "Telo",
+        "len",
+        "Meli"
+      ],
+      [
+        "Telo",
+        "poki",
+        "Meli"
+      ]
+    ],
+    "item": "len",
+    "query": 0,
+    "speaker": "Telo",
+    "prompt": "jan Meli en jan Telo li lon. jan Telo li pana e len tawa jan Meli. jan Telo li pana e poki tawa jan Meli. jan Telo li toki. jan seme li jo e len?\n",
+    "answer": "jan Meli."
+  },
+  {
+    "pair": 4,
+    "direction": 0,
+    "people": [
+      "Meli",
+      "Telo"
+    ],
+    "events": [
+      [
+        "Meli",
+        "len",
+        "Telo"
+      ],
+      [
+        "Meli",
+        "poki",
+        "Telo"
+      ]
+    ],
+    "item": "poki",
+    "query": 1,
+    "speaker": "Meli",
+    "prompt": "jan Meli en jan Telo li lon. jan Meli li pana e len tawa jan Telo. jan Meli li pana e poki tawa jan Telo. jan Meli li toki. jan seme li jo e poki?\n",
+    "answer": "jan Telo."
+  },
+  {
+    "pair": 4,
+    "direction": 1,
+    "people": [
+      "Meli",
+      "Telo"
+    ],
+    "events": [
+      [
+        "Meli",
+        "len",
+        "Telo"
+      ],
+      [
+        "Telo",
+        "poki",
+        "Meli"
+      ]
+    ],
+    "item": "poki",
+    "query": 1,
+    "speaker": "Meli",
+    "prompt": "jan Meli en jan Telo li lon. jan Meli li pana e len tawa jan Telo. jan Telo li pana e poki tawa jan Meli. jan Meli li toki. jan seme li jo e poki?\n",
+    "answer": "jan Meli."
+  },
+  {
+    "pair": 5,
+    "direction": 0,
+    "people": [
+      "Meli",
+      "Telo"
+    ],
+    "events": [
+      [
+        "Meli",
+        "len",
+        "Telo"
+      ],
+      [
+        "Meli",
+        "poki",
+        "Telo"
+      ]
+    ],
+    "item": "poki",
+    "query": 1,
+    "speaker": "Telo",
+    "prompt": "jan Meli en jan Telo li lon. jan Meli li pana e len tawa jan Telo. jan Meli li pana e poki tawa jan Telo. jan Telo li toki. jan seme li jo e poki?\n",
+    "answer": "jan Telo."
+  },
+  {
+    "pair": 5,
+    "direction": 1,
+    "people": [
+      "Meli",
+      "Telo"
+    ],
+    "events": [
+      [
+        "Meli",
+        "len",
+        "Telo"
+      ],
+      [
+        "Telo",
+        "poki",
+        "Meli"
+      ]
+    ],
+    "item": "poki",
+    "query": 1,
+    "speaker": "Telo",
+    "prompt": "jan Meli en jan Telo li lon. jan Meli li pana e len tawa jan Telo. jan Telo li pana e poki tawa jan Meli. jan Telo li toki. jan seme li jo e poki?\n",
+    "answer": "jan Meli."
+  },
+  {
+    "pair": 6,
+    "direction": 0,
+    "people": [
+      "Meli",
+      "Telo"
+    ],
+    "events": [
+      [
+        "Telo",
+        "len",
+        "Meli"
+      ],
+      [
+        "Meli",
+        "poki",
+        "Telo"
+      ]
+    ],
+    "item": "poki",
+    "query": 1,
+    "speaker": "Meli",
+    "prompt": "jan Meli en jan Telo li lon. jan Telo li pana e len tawa jan Meli. jan Meli li pana e poki tawa jan Telo. jan Meli li toki. jan seme li jo e poki?\n",
+    "answer": "jan Telo."
+  },
+  {
+    "pair": 6,
+    "direction": 1,
+    "people": [
+      "Meli",
+      "Telo"
+    ],
+    "events": [
+      [
+        "Telo",
+        "len",
+        "Meli"
+      ],
+      [
+        "Telo",
+        "poki",
+        "Meli"
+      ]
+    ],
+    "item": "poki",
+    "query": 1,
+    "speaker": "Meli",
+    "prompt": "jan Meli en jan Telo li lon. jan Telo li pana e len tawa jan Meli. jan Telo li pana e poki tawa jan Meli. jan Meli li toki. jan seme li jo e poki?\n",
+    "answer": "jan Meli."
+  },
+  {
+    "pair": 7,
+    "direction": 0,
+    "people": [
+      "Meli",
+      "Telo"
+    ],
+    "events": [
+      [
+        "Telo",
+        "len",
+        "Meli"
+      ],
+      [
+        "Meli",
+        "poki",
+        "Telo"
+      ]
+    ],
+    "item": "poki",
+    "query": 1,
+    "speaker": "Telo",
+    "prompt": "jan Meli en jan Telo li lon. jan Telo li pana e len tawa jan Meli. jan Meli li pana e poki tawa jan Telo. jan Telo li toki. jan seme li jo e poki?\n",
+    "answer": "jan Telo."
+  },
+  {
+    "pair": 7,
+    "direction": 1,
+    "people": [
+      "Meli",
+      "Telo"
+    ],
+    "events": [
+      [
+        "Telo",
+        "len",
+        "Meli"
+      ],
+      [
+        "Telo",
+        "poki",
+        "Meli"
+      ]
+    ],
+    "item": "poki",
+    "query": 1,
+    "speaker": "Telo",
+    "prompt": "jan Meli en jan Telo li lon. jan Telo li pana e len tawa jan Meli. jan Telo li pana e poki tawa jan Meli. jan Telo li toki. jan seme li jo e poki?\n",
+    "answer": "jan Meli."
+  },
+  {
+    "pair": 8,
+    "direction": 0,
+    "people": [
+      "Meli",
+      "Telo"
+    ],
+    "events": [
+      [
+        "Meli",
+        "poki",
+        "Telo"
+      ],
+      [
+        "Meli",
+        "len",
+        "Telo"
+      ]
+    ],
+    "item": "poki",
+    "query": 0,
+    "speaker": "Meli",
+    "prompt": "jan Meli en jan Telo li lon. jan Meli li pana e poki tawa jan Telo. jan Meli li pana e len tawa jan Telo. jan Meli li toki. jan seme li jo e poki?\n",
+    "answer": "jan Telo."
+  },
+  {
+    "pair": 8,
+    "direction": 1,
+    "people": [
+      "Meli",
+      "Telo"
+    ],
+    "events": [
+      [
+        "Telo",
+        "poki",
+        "Meli"
+      ],
+      [
+        "Meli",
+        "len",
+        "Telo"
+      ]
+    ],
+    "item": "poki",
+    "query": 0,
+    "speaker": "Meli",
+    "prompt": "jan Meli en jan Telo li lon. jan Telo li pana e poki tawa jan Meli. jan Meli li pana e len tawa jan Telo. jan Meli li toki. jan seme li jo e poki?\n",
+    "answer": "jan Meli."
+  },
+  {
+    "pair": 9,
+    "direction": 0,
+    "people": [
+      "Meli",
+      "Telo"
+    ],
+    "events": [
+      [
+        "Meli",
+        "poki",
+        "Telo"
+      ],
+      [
+        "Meli",
+        "len",
+        "Telo"
+      ]
+    ],
+    "item": "poki",
+    "query": 0,
+    "speaker": "Telo",
+    "prompt": "jan Meli en jan Telo li lon. jan Meli li pana e poki tawa jan Telo. jan Meli li pana e len tawa jan Telo. jan Telo li toki. jan seme li jo e poki?\n",
+    "answer": "jan Telo."
+  },
+  {
+    "pair": 9,
+    "direction": 1,
+    "people": [
+      "Meli",
+      "Telo"
+    ],
+    "events": [
+      [
+        "Telo",
+        "poki",
+        "Meli"
+      ],
+      [
+        "Meli",
+        "len",
+        "Telo"
+      ]
+    ],
+    "item": "poki",
+    "query": 0,
+    "speaker": "Telo",
+    "prompt": "jan Meli en jan Telo li lon. jan Telo li pana e poki tawa jan Meli. jan Meli li pana e len tawa jan Telo. jan Telo li toki. jan seme li jo e poki?\n",
+    "answer": "jan Meli."
+  },
+  {
+    "pair": 10,
+    "direction": 0,
+    "people": [
+      "Meli",
+      "Telo"
+    ],
+    "events": [
+      [
+        "Meli",
+        "poki",
+        "Telo"
+      ],
+      [
+        "Telo",
+        "len",
+        "Meli"
+      ]
+    ],
+    "item": "poki",
+    "query": 0,
+    "speaker": "Meli",
+    "prompt": "jan Meli en jan Telo li lon. jan Meli li pana e poki tawa jan Telo. jan Telo li pana e len tawa jan Meli. jan Meli li toki. jan seme li jo e poki?\n",
+    "answer": "jan Telo."
+  },
+  {
+    "pair": 10,
+    "direction": 1,
+    "people": [
+      "Meli",
+      "Telo"
+    ],
+    "events": [
+      [
+        "Telo",
+        "poki",
+        "Meli"
+      ],
+      [
+        "Telo",
+        "len",
+        "Meli"
+      ]
+    ],
+    "item": "poki",
+    "query": 0,
+    "speaker": "Meli",
+    "prompt": "jan Meli en jan Telo li lon. jan Telo li pana e poki tawa jan Meli. jan Telo li pana e len tawa jan Meli. jan Meli li toki. jan seme li jo e poki?\n",
+    "answer": "jan Meli."
+  },
+  {
+    "pair": 11,
+    "direction": 0,
+    "people": [
+      "Meli",
+      "Telo"
+    ],
+    "events": [
+      [
+        "Meli",
+        "poki",
+        "Telo"
+      ],
+      [
+        "Telo",
+        "len",
+        "Meli"
+      ]
+    ],
+    "item": "poki",
+    "query": 0,
+    "speaker": "Telo",
+    "prompt": "jan Meli en jan Telo li lon. jan Meli li pana e poki tawa jan Telo. jan Telo li pana e len tawa jan Meli. jan Telo li toki. jan seme li jo e poki?\n",
+    "answer": "jan Telo."
+  },
+  {
+    "pair": 11,
+    "direction": 1,
+    "people": [
+      "Meli",
+      "Telo"
+    ],
+    "events": [
+      [
+        "Telo",
+        "poki",
+        "Meli"
+      ],
+      [
+        "Telo",
+        "len",
+        "Meli"
+      ]
+    ],
+    "item": "poki",
+    "query": 0,
+    "speaker": "Telo",
+    "prompt": "jan Meli en jan Telo li lon. jan Telo li pana e poki tawa jan Meli. jan Telo li pana e len tawa jan Meli. jan Telo li toki. jan seme li jo e poki?\n",
+    "answer": "jan Meli."
+  },
+  {
+    "pair": 12,
+    "direction": 0,
+    "people": [
+      "Meli",
+      "Telo"
+    ],
+    "events": [
+      [
+        "Meli",
+        "poki",
+        "Telo"
+      ],
+      [
+        "Meli",
+        "len",
+        "Telo"
+      ]
+    ],
+    "item": "len",
+    "query": 1,
+    "speaker": "Meli",
+    "prompt": "jan Meli en jan Telo li lon. jan Meli li pana e poki tawa jan Telo. jan Meli li pana e len tawa jan Telo. jan Meli li toki. jan seme li jo e len?\n",
+    "answer": "jan Telo."
+  },
+  {
+    "pair": 12,
+    "direction": 1,
+    "people": [
+      "Meli",
+      "Telo"
+    ],
+    "events": [
+      [
+        "Meli",
+        "poki",
+        "Telo"
+      ],
+      [
+        "Telo",
+        "len",
+        "Meli"
+      ]
+    ],
+    "item": "len",
+    "query": 1,
+    "speaker": "Meli",
+    "prompt": "jan Meli en jan Telo li lon. jan Meli li pana e poki tawa jan Telo. jan Telo li pana e len tawa jan Meli. jan Meli li toki. jan seme li jo e len?\n",
+    "answer": "jan Meli."
+  },
+  {
+    "pair": 13,
+    "direction": 0,
+    "people": [
+      "Meli",
+      "Telo"
+    ],
+    "events": [
+      [
+        "Meli",
+        "poki",
+        "Telo"
+      ],
+      [
+        "Meli",
+        "len",
+        "Telo"
+      ]
+    ],
+    "item": "len",
+    "query": 1,
+    "speaker": "Telo",
+    "prompt": "jan Meli en jan Telo li lon. jan Meli li pana e poki tawa jan Telo. jan Meli li pana e len tawa jan Telo. jan Telo li toki. jan seme li jo e len?\n",
+    "answer": "jan Telo."
+  },
+  {
+    "pair": 13,
+    "direction": 1,
+    "people": [
+      "Meli",
+      "Telo"
+    ],
+    "events": [
+      [
+        "Meli",
+        "poki",
+        "Telo"
+      ],
+      [
+        "Telo",
+        "len",
+        "Meli"
+      ]
+    ],
+    "item": "len",
+    "query": 1,
+    "speaker": "Telo",
+    "prompt": "jan Meli en jan Telo li lon. jan Meli li pana e poki tawa jan Telo. jan Telo li pana e len tawa jan Meli. jan Telo li toki. jan seme li jo e len?\n",
+    "answer": "jan Meli."
+  },
+  {
+    "pair": 14,
+    "direction": 0,
+    "people": [
+      "Meli",
+      "Telo"
+    ],
+    "events": [
+      [
+        "Telo",
+        "poki",
+        "Meli"
+      ],
+      [
+        "Meli",
+        "len",
+        "Telo"
+      ]
+    ],
+    "item": "len",
+    "query": 1,
+    "speaker": "Meli",
+    "prompt": "jan Meli en jan Telo li lon. jan Telo li pana e poki tawa jan Meli. jan Meli li pana e len tawa jan Telo. jan Meli li toki. jan seme li jo e len?\n",
+    "answer": "jan Telo."
+  },
+  {
+    "pair": 14,
+    "direction": 1,
+    "people": [
+      "Meli",
+      "Telo"
+    ],
+    "events": [
+      [
+        "Telo",
+        "poki",
+        "Meli"
+      ],
+      [
+        "Telo",
+        "len",
+        "Meli"
+      ]
+    ],
+    "item": "len",
+    "query": 1,
+    "speaker": "Meli",
+    "prompt": "jan Meli en jan Telo li lon. jan Telo li pana e poki tawa jan Meli. jan Telo li pana e len tawa jan Meli. jan Meli li toki. jan seme li jo e len?\n",
+    "answer": "jan Meli."
+  },
+  {
+    "pair": 15,
+    "direction": 0,
+    "people": [
+      "Meli",
+      "Telo"
+    ],
+    "events": [
+      [
+        "Telo",
+        "poki",
+        "Meli"
+      ],
+      [
+        "Meli",
+        "len",
+        "Telo"
+      ]
+    ],
+    "item": "len",
+    "query": 1,
+    "speaker": "Telo",
+    "prompt": "jan Meli en jan Telo li lon. jan Telo li pana e poki tawa jan Meli. jan Meli li pana e len tawa jan Telo. jan Telo li toki. jan seme li jo e len?\n",
+    "answer": "jan Telo."
+  },
+  {
+    "pair": 15,
+    "direction": 1,
+    "people": [
+      "Meli",
+      "Telo"
+    ],
+    "events": [
+      [
+        "Telo",
+        "poki",
+        "Meli"
+      ],
+      [
+        "Telo",
+        "len",
+        "Meli"
+      ]
+    ],
+    "item": "len",
+    "query": 1,
+    "speaker": "Telo",
+    "prompt": "jan Meli en jan Telo li lon. jan Telo li pana e poki tawa jan Meli. jan Telo li pana e len tawa jan Meli. jan Telo li toki. jan seme li jo e len?\n",
+    "answer": "jan Meli."
+  },
+  {
+    "pair": 16,
+    "direction": 0,
+    "people": [
+      "Telo",
+      "Meli"
+    ],
+    "events": [
+      [
+        "Telo",
+        "len",
+        "Meli"
+      ],
+      [
+        "Telo",
+        "poki",
+        "Meli"
+      ]
+    ],
+    "item": "len",
+    "query": 0,
+    "speaker": "Telo",
+    "prompt": "jan Telo en jan Meli li lon. jan Telo li pana e len tawa jan Meli. jan Telo li pana e poki tawa jan Meli. jan Telo li toki. jan seme li jo e len?\n",
+    "answer": "jan Meli."
+  },
+  {
+    "pair": 16,
+    "direction": 1,
+    "people": [
+      "Telo",
+      "Meli"
+    ],
+    "events": [
+      [
+        "Meli",
+        "len",
+        "Telo"
+      ],
+      [
+        "Telo",
+        "poki",
+        "Meli"
+      ]
+    ],
+    "item": "len",
+    "query": 0,
+    "speaker": "Telo",
+    "prompt": "jan Telo en jan Meli li lon. jan Meli li pana e len tawa jan Telo. jan Telo li pana e poki tawa jan Meli. jan Telo li toki. jan seme li jo e len?\n",
+    "answer": "jan Telo."
+  },
+  {
+    "pair": 17,
+    "direction": 0,
+    "people": [
+      "Telo",
+      "Meli"
+    ],
+    "events": [
+      [
+        "Telo",
+        "len",
+        "Meli"
+      ],
+      [
+        "Telo",
+        "poki",
+        "Meli"
+      ]
+    ],
+    "item": "len",
+    "query": 0,
+    "speaker": "Meli",
+    "prompt": "jan Telo en jan Meli li lon. jan Telo li pana e len tawa jan Meli. jan Telo li pana e poki tawa jan Meli. jan Meli li toki. jan seme li jo e len?\n",
+    "answer": "jan Meli."
+  },
+  {
+    "pair": 17,
+    "direction": 1,
+    "people": [
+      "Telo",
+      "Meli"
+    ],
+    "events": [
+      [
+        "Meli",
+        "len",
+        "Telo"
+      ],
+      [
+        "Telo",
+        "poki",
+        "Meli"
+      ]
+    ],
+    "item": "len",
+    "query": 0,
+    "speaker": "Meli",
+    "prompt": "jan Telo en jan Meli li lon. jan Meli li pana e len tawa jan Telo. jan Telo li pana e poki tawa jan Meli. jan Meli li toki. jan seme li jo e len?\n",
+    "answer": "jan Telo."
+  },
+  {
+    "pair": 18,
+    "direction": 0,
+    "people": [
+      "Telo",
+      "Meli"
+    ],
+    "events": [
+      [
+        "Telo",
+        "len",
+        "Meli"
+      ],
+      [
+        "Meli",
+        "poki",
+        "Telo"
+      ]
+    ],
+    "item": "len",
+    "query": 0,
+    "speaker": "Telo",
+    "prompt": "jan Telo en jan Meli li lon. jan Telo li pana e len tawa jan Meli. jan Meli li pana e poki tawa jan Telo. jan Telo li toki. jan seme li jo e len?\n",
+    "answer": "jan Meli."
+  },
+  {
+    "pair": 18,
+    "direction": 1,
+    "people": [
+      "Telo",
+      "Meli"
+    ],
+    "events": [
+      [
+        "Meli",
+        "len",
+        "Telo"
+      ],
+      [
+        "Meli",
+        "poki",
+        "Telo"
+      ]
+    ],
+    "item": "len",
+    "query": 0,
+    "speaker": "Telo",
+    "prompt": "jan Telo en jan Meli li lon. jan Meli li pana e len tawa jan Telo. jan Meli li pana e poki tawa jan Telo. jan Telo li toki. jan seme li jo e len?\n",
+    "answer": "jan Telo."
+  },
+  {
+    "pair": 19,
+    "direction": 0,
+    "people": [
+      "Telo",
+      "Meli"
+    ],
+    "events": [
+      [
+        "Telo",
+        "len",
+        "Meli"
+      ],
+      [
+        "Meli",
+        "poki",
+        "Telo"
+      ]
+    ],
+    "item": "len",
+    "query": 0,
+    "speaker": "Meli",
+    "prompt": "jan Telo en jan Meli li lon. jan Telo li pana e len tawa jan Meli. jan Meli li pana e poki tawa jan Telo. jan Meli li toki. jan seme li jo e len?\n",
+    "answer": "jan Meli."
+  },
+  {
+    "pair": 19,
+    "direction": 1,
+    "people": [
+      "Telo",
+      "Meli"
+    ],
+    "events": [
+      [
+        "Meli",
+        "len",
+        "Telo"
+      ],
+      [
+        "Meli",
+        "poki",
+        "Telo"
+      ]
+    ],
+    "item": "len",
+    "query": 0,
+    "speaker": "Meli",
+    "prompt": "jan Telo en jan Meli li lon. jan Meli li pana e len tawa jan Telo. jan Meli li pana e poki tawa jan Telo. jan Meli li toki. jan seme li jo e len?\n",
+    "answer": "jan Telo."
+  },
+  {
+    "pair": 20,
+    "direction": 0,
+    "people": [
+      "Telo",
+      "Meli"
+    ],
+    "events": [
+      [
+        "Telo",
+        "len",
+        "Meli"
+      ],
+      [
+        "Telo",
+        "poki",
+        "Meli"
+      ]
+    ],
+    "item": "poki",
+    "query": 1,
+    "speaker": "Telo",
+    "prompt": "jan Telo en jan Meli li lon. jan Telo li pana e len tawa jan Meli. jan Telo li pana e poki tawa jan Meli. jan Telo li toki. jan seme li jo e poki?\n",
+    "answer": "jan Meli."
+  },
+  {
+    "pair": 20,
+    "direction": 1,
+    "people": [
+      "Telo",
+      "Meli"
+    ],
+    "events": [
+      [
+        "Telo",
+        "len",
+        "Meli"
+      ],
+      [
+        "Meli",
+        "poki",
+        "Telo"
+      ]
+    ],
+    "item": "poki",
+    "query": 1,
+    "speaker": "Telo",
+    "prompt": "jan Telo en jan Meli li lon. jan Telo li pana e len tawa jan Meli. jan Meli li pana e poki tawa jan Telo. jan Telo li toki. jan seme li jo e poki?\n",
+    "answer": "jan Telo."
+  },
+  {
+    "pair": 21,
+    "direction": 0,
+    "people": [
+      "Telo",
+      "Meli"
+    ],
+    "events": [
+      [
+        "Telo",
+        "len",
+        "Meli"
+      ],
+      [
+        "Telo",
+        "poki",
+        "Meli"
+      ]
+    ],
+    "item": "poki",
+    "query": 1,
+    "speaker": "Meli",
+    "prompt": "jan Telo en jan Meli li lon. jan Telo li pana e len tawa jan Meli. jan Telo li pana e poki tawa jan Meli. jan Meli li toki. jan seme li jo e poki?\n",
+    "answer": "jan Meli."
+  },
+  {
+    "pair": 21,
+    "direction": 1,
+    "people": [
+      "Telo",
+      "Meli"
+    ],
+    "events": [
+      [
+        "Telo",
+        "len",
+        "Meli"
+      ],
+      [
+        "Meli",
+        "poki",
+        "Telo"
+      ]
+    ],
+    "item": "poki",
+    "query": 1,
+    "speaker": "Meli",
+    "prompt": "jan Telo en jan Meli li lon. jan Telo li pana e len tawa jan Meli. jan Meli li pana e poki tawa jan Telo. jan Meli li toki. jan seme li jo e poki?\n",
+    "answer": "jan Telo."
+  },
+  {
+    "pair": 22,
+    "direction": 0,
+    "people": [
+      "Telo",
+      "Meli"
+    ],
+    "events": [
+      [
+        "Meli",
+        "len",
+        "Telo"
+      ],
+      [
+        "Telo",
+        "poki",
+        "Meli"
+      ]
+    ],
+    "item": "poki",
+    "query": 1,
+    "speaker": "Telo",
+    "prompt": "jan Telo en jan Meli li lon. jan Meli li pana e len tawa jan Telo. jan Telo li pana e poki tawa jan Meli. jan Telo li toki. jan seme li jo e poki?\n",
+    "answer": "jan Meli."
+  },
+  {
+    "pair": 22,
+    "direction": 1,
+    "people": [
+      "Telo",
+      "Meli"
+    ],
+    "events": [
+      [
+        "Meli",
+        "len",
+        "Telo"
+      ],
+      [
+        "Meli",
+        "poki",
+        "Telo"
+      ]
+    ],
+    "item": "poki",
+    "query": 1,
+    "speaker": "Telo",
+    "prompt": "jan Telo en jan Meli li lon. jan Meli li pana e len tawa jan Telo. jan Meli li pana e poki tawa jan Telo. jan Telo li toki. jan seme li jo e poki?\n",
+    "answer": "jan Telo."
+  },
+  {
+    "pair": 23,
+    "direction": 0,
+    "people": [
+      "Telo",
+      "Meli"
+    ],
+    "events": [
+      [
+        "Meli",
+        "len",
+        "Telo"
+      ],
+      [
+        "Telo",
+        "poki",
+        "Meli"
+      ]
+    ],
+    "item": "poki",
+    "query": 1,
+    "speaker": "Meli",
+    "prompt": "jan Telo en jan Meli li lon. jan Meli li pana e len tawa jan Telo. jan Telo li pana e poki tawa jan Meli. jan Meli li toki. jan seme li jo e poki?\n",
+    "answer": "jan Meli."
+  },
+  {
+    "pair": 23,
+    "direction": 1,
+    "people": [
+      "Telo",
+      "Meli"
+    ],
+    "events": [
+      [
+        "Meli",
+        "len",
+        "Telo"
+      ],
+      [
+        "Meli",
+        "poki",
+        "Telo"
+      ]
+    ],
+    "item": "poki",
+    "query": 1,
+    "speaker": "Meli",
+    "prompt": "jan Telo en jan Meli li lon. jan Meli li pana e len tawa jan Telo. jan Meli li pana e poki tawa jan Telo. jan Meli li toki. jan seme li jo e poki?\n",
+    "answer": "jan Telo."
+  },
+  {
+    "pair": 24,
+    "direction": 0,
+    "people": [
+      "Telo",
+      "Meli"
+    ],
+    "events": [
+      [
+        "Telo",
+        "poki",
+        "Meli"
+      ],
+      [
+        "Telo",
+        "len",
+        "Meli"
+      ]
+    ],
+    "item": "poki",
+    "query": 0,
+    "speaker": "Telo",
+    "prompt": "jan Telo en jan Meli li lon. jan Telo li pana e poki tawa jan Meli. jan Telo li pana e len tawa jan Meli. jan Telo li toki. jan seme li jo e poki?\n",
+    "answer": "jan Meli."
+  },
+  {
+    "pair": 24,
+    "direction": 1,
+    "people": [
+      "Telo",
+      "Meli"
+    ],
+    "events": [
+      [
+        "Meli",
+        "poki",
+        "Telo"
+      ],
+      [
+        "Telo",
+        "len",
+        "Meli"
+      ]
+    ],
+    "item": "poki",
+    "query": 0,
+    "speaker": "Telo",
+    "prompt": "jan Telo en jan Meli li lon. jan Meli li pana e poki tawa jan Telo. jan Telo li pana e len tawa jan Meli. jan Telo li toki. jan seme li jo e poki?\n",
+    "answer": "jan Telo."
+  },
+  {
+    "pair": 25,
+    "direction": 0,
+    "people": [
+      "Telo",
+      "Meli"
+    ],
+    "events": [
+      [
+        "Telo",
+        "poki",
+        "Meli"
+      ],
+      [
+        "Telo",
+        "len",
+        "Meli"
+      ]
+    ],
+    "item": "poki",
+    "query": 0,
+    "speaker": "Meli",
+    "prompt": "jan Telo en jan Meli li lon. jan Telo li pana e poki tawa jan Meli. jan Telo li pana e len tawa jan Meli. jan Meli li toki. jan seme li jo e poki?\n",
+    "answer": "jan Meli."
+  },
+  {
+    "pair": 25,
+    "direction": 1,
+    "people": [
+      "Telo",
+      "Meli"
+    ],
+    "events": [
+      [
+        "Meli",
+        "poki",
+        "Telo"
+      ],
+      [
+        "Telo",
+        "len",
+        "Meli"
+      ]
+    ],
+    "item": "poki",
+    "query": 0,
+    "speaker": "Meli",
+    "prompt": "jan Telo en jan Meli li lon. jan Meli li pana e poki tawa jan Telo. jan Telo li pana e len tawa jan Meli. jan Meli li toki. jan seme li jo e poki?\n",
+    "answer": "jan Telo."
+  },
+  {
+    "pair": 26,
+    "direction": 0,
+    "people": [
+      "Telo",
+      "Meli"
+    ],
+    "events": [
+      [
+        "Telo",
+        "poki",
+        "Meli"
+      ],
+      [
+        "Meli",
+        "len",
+        "Telo"
+      ]
+    ],
+    "item": "poki",
+    "query": 0,
+    "speaker": "Telo",
+    "prompt": "jan Telo en jan Meli li lon. jan Telo li pana e poki tawa jan Meli. jan Meli li pana e len tawa jan Telo. jan Telo li toki. jan seme li jo e poki?\n",
+    "answer": "jan Meli."
+  },
+  {
+    "pair": 26,
+    "direction": 1,
+    "people": [
+      "Telo",
+      "Meli"
+    ],
+    "events": [
+      [
+        "Meli",
+        "poki",
+        "Telo"
+      ],
+      [
+        "Meli",
+        "len",
+        "Telo"
+      ]
+    ],
+    "item": "poki",
+    "query": 0,
+    "speaker": "Telo",
+    "prompt": "jan Telo en jan Meli li lon. jan Meli li pana e poki tawa jan Telo. jan Meli li pana e len tawa jan Telo. jan Telo li toki. jan seme li jo e poki?\n",
+    "answer": "jan Telo."
+  },
+  {
+    "pair": 27,
+    "direction": 0,
+    "people": [
+      "Telo",
+      "Meli"
+    ],
+    "events": [
+      [
+        "Telo",
+        "poki",
+        "Meli"
+      ],
+      [
+        "Meli",
+        "len",
+        "Telo"
+      ]
+    ],
+    "item": "poki",
+    "query": 0,
+    "speaker": "Meli",
+    "prompt": "jan Telo en jan Meli li lon. jan Telo li pana e poki tawa jan Meli. jan Meli li pana e len tawa jan Telo. jan Meli li toki. jan seme li jo e poki?\n",
+    "answer": "jan Meli."
+  },
+  {
+    "pair": 27,
+    "direction": 1,
+    "people": [
+      "Telo",
+      "Meli"
+    ],
+    "events": [
+      [
+        "Meli",
+        "poki",
+        "Telo"
+      ],
+      [
+        "Meli",
+        "len",
+        "Telo"
+      ]
+    ],
+    "item": "poki",
+    "query": 0,
+    "speaker": "Meli",
+    "prompt": "jan Telo en jan Meli li lon. jan Meli li pana e poki tawa jan Telo. jan Meli li pana e len tawa jan Telo. jan Meli li toki. jan seme li jo e poki?\n",
+    "answer": "jan Telo."
+  },
+  {
+    "pair": 28,
+    "direction": 0,
+    "people": [
+      "Telo",
+      "Meli"
+    ],
+    "events": [
+      [
+        "Telo",
+        "poki",
+        "Meli"
+      ],
+      [
+        "Telo",
+        "len",
+        "Meli"
+      ]
+    ],
+    "item": "len",
+    "query": 1,
+    "speaker": "Telo",
+    "prompt": "jan Telo en jan Meli li lon. jan Telo li pana e poki tawa jan Meli. jan Telo li pana e len tawa jan Meli. jan Telo li toki. jan seme li jo e len?\n",
+    "answer": "jan Meli."
+  },
+  {
+    "pair": 28,
+    "direction": 1,
+    "people": [
+      "Telo",
+      "Meli"
+    ],
+    "events": [
+      [
+        "Telo",
+        "poki",
+        "Meli"
+      ],
+      [
+        "Meli",
+        "len",
+        "Telo"
+      ]
+    ],
+    "item": "len",
+    "query": 1,
+    "speaker": "Telo",
+    "prompt": "jan Telo en jan Meli li lon. jan Telo li pana e poki tawa jan Meli. jan Meli li pana e len tawa jan Telo. jan Telo li toki. jan seme li jo e len?\n",
+    "answer": "jan Telo."
+  },
+  {
+    "pair": 29,
+    "direction": 0,
+    "people": [
+      "Telo",
+      "Meli"
+    ],
+    "events": [
+      [
+        "Telo",
+        "poki",
+        "Meli"
+      ],
+      [
+        "Telo",
+        "len",
+        "Meli"
+      ]
+    ],
+    "item": "len",
+    "query": 1,
+    "speaker": "Meli",
+    "prompt": "jan Telo en jan Meli li lon. jan Telo li pana e poki tawa jan Meli. jan Telo li pana e len tawa jan Meli. jan Meli li toki. jan seme li jo e len?\n",
+    "answer": "jan Meli."
+  },
+  {
+    "pair": 29,
+    "direction": 1,
+    "people": [
+      "Telo",
+      "Meli"
+    ],
+    "events": [
+      [
+        "Telo",
+        "poki",
+        "Meli"
+      ],
+      [
+        "Meli",
+        "len",
+        "Telo"
+      ]
+    ],
+    "item": "len",
+    "query": 1,
+    "speaker": "Meli",
+    "prompt": "jan Telo en jan Meli li lon. jan Telo li pana e poki tawa jan Meli. jan Meli li pana e len tawa jan Telo. jan Meli li toki. jan seme li jo e len?\n",
+    "answer": "jan Telo."
+  },
+  {
+    "pair": 30,
+    "direction": 0,
+    "people": [
+      "Telo",
+      "Meli"
+    ],
+    "events": [
+      [
+        "Meli",
+        "poki",
+        "Telo"
+      ],
+      [
+        "Telo",
+        "len",
+        "Meli"
+      ]
+    ],
+    "item": "len",
+    "query": 1,
+    "speaker": "Telo",
+    "prompt": "jan Telo en jan Meli li lon. jan Meli li pana e poki tawa jan Telo. jan Telo li pana e len tawa jan Meli. jan Telo li toki. jan seme li jo e len?\n",
+    "answer": "jan Meli."
+  },
+  {
+    "pair": 30,
+    "direction": 1,
+    "people": [
+      "Telo",
+      "Meli"
+    ],
+    "events": [
+      [
+        "Meli",
+        "poki",
+        "Telo"
+      ],
+      [
+        "Meli",
+        "len",
+        "Telo"
+      ]
+    ],
+    "item": "len",
+    "query": 1,
+    "speaker": "Telo",
+    "prompt": "jan Telo en jan Meli li lon. jan Meli li pana e poki tawa jan Telo. jan Meli li pana e len tawa jan Telo. jan Telo li toki. jan seme li jo e len?\n",
+    "answer": "jan Telo."
+  },
+  {
+    "pair": 31,
+    "direction": 0,
+    "people": [
+      "Telo",
+      "Meli"
+    ],
+    "events": [
+      [
+        "Meli",
+        "poki",
+        "Telo"
+      ],
+      [
+        "Telo",
+        "len",
+        "Meli"
+      ]
+    ],
+    "item": "len",
+    "query": 1,
+    "speaker": "Meli",
+    "prompt": "jan Telo en jan Meli li lon. jan Meli li pana e poki tawa jan Telo. jan Telo li pana e len tawa jan Meli. jan Meli li toki. jan seme li jo e len?\n",
+    "answer": "jan Meli."
+  },
+  {
+    "pair": 31,
+    "direction": 1,
+    "people": [
+      "Telo",
+      "Meli"
+    ],
+    "events": [
+      [
+        "Meli",
+        "poki",
+        "Telo"
+      ],
+      [
+        "Meli",
+        "len",
+        "Telo"
+      ]
+    ],
+    "item": "len",
+    "query": 1,
+    "speaker": "Meli",
+    "prompt": "jan Telo en jan Meli li lon. jan Meli li pana e poki tawa jan Telo. jan Meli li pana e len tawa jan Telo. jan Meli li toki. jan seme li jo e len?\n",
+    "answer": "jan Telo."
+  }
+]

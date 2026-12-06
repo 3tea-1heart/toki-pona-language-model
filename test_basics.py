@@ -1,10 +1,12 @@
 import unittest
+import re
 import torch
 from model import Model
 from tokenizer import encode, decode, warnings, TO_ID, ENTITY_BASE
 from worlds import worlds
 from train import example, loss
 from tokenizer import person_names
+from transfer_pairs import pairs, lessons
 
 
 class Basics(unittest.TestCase):
@@ -59,6 +61,27 @@ class Basics(unittest.TestCase):
         rows = list(worlds(["A","B"], ["ilo","len"], swap=True))
         self.assertEqual(len(rows), 8)
         self.assertEqual(rows[0]["answer"], "jan B.")
+
+    def test_balanced_transfer_text_and_labels(self):
+        groups = list(pairs(["Meli", "Telo"], ["len", "poki"]))
+        self.assertEqual(len(groups), 32)
+        prompts = set()
+        for left, right in groups:
+            self.assertNotEqual(left["answer"], right["answer"])
+            parts = [r["prompt"].split(". ") for r in (left, right)]
+            self.assertEqual([i for i,(a,b) in enumerate(zip(*parts)) if a != b], [1+left["query"]])
+            for row in (left,right):
+                transfers = re.findall(r"jan (\w+) li pana e (\w+) tawa jan (\w+)\.", row["prompt"])
+                self.assertEqual(len(transfers), 2)
+                holders = {obj:to for _,obj,to in transfers}
+                asked = re.search(r"jo e (\w+)\?\n$", row["prompt"])[1]
+                self.assertEqual(row["answer"], "jan "+holders[asked]+".")
+                prompts.add(row["prompt"])
+        self.assertEqual(len(prompts), 64)
+        self.assertEqual(len(set(lessons())), 36)
+        for doc in lessons():
+            self.assertIn("ilo", re.findall(r"li pana e (\w+)", doc))
+            self.assertLessEqual(len(example(doc))-1, 128)
 
 
 if __name__ == "__main__":

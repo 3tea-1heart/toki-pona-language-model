@@ -1,0 +1,5019 @@
+[
+  {
+    "seed": 41,
+    "arm": "control",
+    "checkpoint_sha256": "4c63f890a6982be70b97f4fb5e1cf93e874505a92b17d9b7fdbe1f9946698242",
+    "training": {
+      "mode": "mix",
+      "seed": 41,
+      "device": "cuda",
+      "torch": "2.0.0+cu118",
+      "parameters": 2982720,
+      "train_examples": 130,
+      "validation_examples": 24,
+      "cumulative_target_tokens": 26889,
+      "run_seconds": 3.9245622000000004,
+      "run_target_tokens_s": 6851.4648589338185,
+      "start_step": 0,
+      "lr": 0.0007071067811865475,
+      "grad_norm": 1.1226060390472412,
+      "logs": [
+        {
+          "step": 0,
+          "train_nll": 6.364614883267402,
+          "held_author_nll": 6.408095766030825
+        },
+        {
+          "step": 25,
+          "train_nll": 2.1954206679534733,
+          "held_author_nll": 3.455614692889727
+        },
+        {
+          "step": 50,
+          "train_nll": 1.0430309949690724,
+          "held_author_nll": 2.832072704113447
+        },
+        {
+          "step": 75,
+          "train_nll": 0.7431056768040216,
+          "held_author_nll": 2.6401563648994153
+        },
+        {
+          "step": 100,
+          "train_nll": 0.6645848420958576,
+          "held_author_nll": 2.5706326223336733
+        }
+      ],
+      "samples": [
+        {
+          "prompt": "akesi li",
+          "text": " li ni li li pona ni li li ni li li jan seme li jo e",
+          "tokens": 32,
+          "stop": "length"
+        },
+        {
+          "prompt": "toki!",
+          "text": " li li e pona li ni li li ni li li jan seme li jo e",
+          "tokens": 32,
+          "stop": "length"
+        },
+        {
+          "prompt": "jan Seli li jo e ilo. jan Pona li jo e len. jan seme li jo e ilo?\n",
+          "text": "jan Pona.",
+          "tokens": 4,
+          "stop": "eos"
+        }
+      ],
+      "names": "bound",
+      "fixed_train_shape": true,
+      "allocated_peak_MiB": 183.90087890625,
+      "reserved_peak_MiB": 232.0,
+      "wddm_dedicated_sample_peak_MiB": 324.6875,
+      "wddm_samples": 17
+    },
+    "old": {
+      "n": 16,
+      "correct": 4,
+      "all_renamed_pair_correct": 0,
+      "pairs": 8,
+      "eos": 14,
+      "loop": 2,
+      "completion_tokens_per_s": 133.13589218017907,
+      "rows": [
+        {
+          "prompt": "jan Meli li jo e lipu. jan Telo li jo e kili. jan seme li jo e lipu?\n",
+          "answer": "jan Meli.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "lipu",
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "seconds": 0.03918339999999998,
+          "correct": true
+        },
+        {
+          "prompt": "jan Meli li jo e lipu. jan Telo li jo e kili. jan seme li jo e kili?\n",
+          "answer": "jan Telo.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "kili",
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "seconds": 0.03410150000000001,
+          "correct": false
+        },
+        {
+          "prompt": "jan Meli li jo e kili. jan Telo li jo e lipu. jan seme li jo e kili?\n",
+          "answer": "jan Meli.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "kili",
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "seconds": 0.03378219999999987,
+          "correct": true
+        },
+        {
+          "prompt": "jan Meli li jo e kili. jan Telo li jo e lipu. jan seme li jo e lipu?\n",
+          "answer": "jan Telo.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "lipu",
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "seconds": 0.03459560000000006,
+          "correct": false
+        },
+        {
+          "prompt": "jan Telo li jo e lipu. jan Meli li jo e kili. jan seme li jo e lipu?\n",
+          "answer": "jan Telo.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "lipu",
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "seconds": 0.03511860000000011,
+          "correct": false
+        },
+        {
+          "prompt": "jan Telo li jo e lipu. jan Meli li jo e kili. jan seme li jo e kili?\n",
+          "answer": "jan Meli.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "kili",
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "seconds": 0.03581820000000002,
+          "correct": true
+        },
+        {
+          "prompt": "jan Telo li jo e kili. jan Meli li jo e lipu. jan seme li jo e kili?\n",
+          "answer": "jan Telo.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "kili",
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "seconds": 0.03485130000000014,
+          "correct": false
+        },
+        {
+          "prompt": "jan Telo li jo e kili. jan Meli li jo e lipu. jan seme li jo e lipu?\n",
+          "answer": "jan Meli.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "lipu",
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "seconds": 0.03520600000000007,
+          "correct": true
+        },
+        {
+          "prompt": "jan Meli li jo e lipu. jan Telo li jo e kili. jan Meli li pana e lipu tawa jan Telo. jan seme li jo e lipu?\n",
+          "answer": "jan Telo.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "lipu",
+          "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+          "tokens": 18,
+          "stop": "loop",
+          "seconds": 0.12284709999999999,
+          "correct": false
+        },
+        {
+          "prompt": "jan Meli li jo e lipu. jan Telo li jo e kili. jan Meli li pana e lipu tawa jan Telo. jan seme li jo e kili?\n",
+          "answer": "jan Telo.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "kili",
+          "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n.",
+          "tokens": 17,
+          "stop": "eos",
+          "seconds": 0.12402559999999996,
+          "correct": false
+        },
+        {
+          "prompt": "jan Meli li jo e kili. jan Telo li jo e lipu. jan Meli li pana e kili tawa jan Telo. jan seme li jo e kili?\n",
+          "answer": "jan Telo.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "kili",
+          "text": "\n\n\n\n\n\n\n\n.",
+          "tokens": 10,
+          "stop": "eos",
+          "seconds": 0.0753383999999997,
+          "correct": false
+        },
+        {
+          "prompt": "jan Meli li jo e kili. jan Telo li jo e lipu. jan Meli li pana e kili tawa jan Telo. jan seme li jo e lipu?\n",
+          "answer": "jan Telo.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "lipu",
+          "text": "\n\n\n\n\n\n\n\n.",
+          "tokens": 10,
+          "stop": "eos",
+          "seconds": 0.0736317999999998,
+          "correct": false
+        },
+        {
+          "prompt": "jan Telo li jo e lipu. jan Meli li jo e kili. jan Telo li pana e lipu tawa jan Meli. jan seme li jo e lipu?\n",
+          "answer": "jan Meli.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "lipu",
+          "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+          "tokens": 18,
+          "stop": "loop",
+          "seconds": 0.12213649999999987,
+          "correct": false
+        },
+        {
+          "prompt": "jan Telo li jo e lipu. jan Meli li jo e kili. jan Telo li pana e lipu tawa jan Meli. jan seme li jo e kili?\n",
+          "answer": "jan Meli.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "kili",
+          "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n.",
+          "tokens": 17,
+          "stop": "eos",
+          "seconds": 0.11934289999999992,
+          "correct": false
+        },
+        {
+          "prompt": "jan Telo li jo e kili. jan Meli li jo e lipu. jan Telo li pana e kili tawa jan Meli. jan seme li jo e kili?\n",
+          "answer": "jan Meli.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "kili",
+          "text": "\n\n\n\n\n\n\n\n.",
+          "tokens": 10,
+          "stop": "eos",
+          "seconds": 0.07251770000000013,
+          "correct": false
+        },
+        {
+          "prompt": "jan Telo li jo e kili. jan Meli li jo e lipu. jan Telo li pana e kili tawa jan Meli. jan seme li jo e lipu?\n",
+          "answer": "jan Meli.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "lipu",
+          "text": "\n\n\n\n\n\n\n\n.",
+          "tokens": 10,
+          "stop": "eos",
+          "seconds": 0.07408259999999967,
+          "correct": false
+        }
+      ],
+      "names": "bound",
+      "reverse_slots": false
+    },
+    "counts": {
+      "correct": 0,
+      "asks_event_1": 0,
+      "valid_name": 0,
+      "stop_loop": 64,
+      "baseline_first_person": 32,
+      "baseline_second_person": 32,
+      "baseline_last_name": 32,
+      "baseline_last_recipient": 48,
+      "pair_correct": 0,
+      "asks_event_2": 0
+    },
+    "outputs": [
+      {
+        "pair": 0,
+        "direction": 0,
+        "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+        "tokens": 18,
+        "stop": "loop",
+        "correct": false
+      },
+      {
+        "pair": 0,
+        "direction": 1,
+        "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+        "tokens": 18,
+        "stop": "loop",
+        "correct": false
+      },
+      {
+        "pair": 1,
+        "direction": 0,
+        "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+        "tokens": 18,
+        "stop": "loop",
+        "correct": false
+      },
+      {
+        "pair": 1,
+        "direction": 1,
+        "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+        "tokens": 18,
+        "stop": "loop",
+        "correct": false
+      },
+      {
+        "pair": 2,
+        "direction": 0,
+        "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+        "tokens": 18,
+        "stop": "loop",
+        "correct": false
+      },
+      {
+        "pair": 2,
+        "direction": 1,
+        "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+        "tokens": 18,
+        "stop": "loop",
+        "correct": false
+      },
+      {
+        "pair": 3,
+        "direction": 0,
+        "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+        "tokens": 18,
+        "stop": "loop",
+        "correct": false
+      },
+      {
+        "pair": 3,
+        "direction": 1,
+        "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+        "tokens": 18,
+        "stop": "loop",
+        "correct": false
+      },
+      {
+        "pair": 4,
+        "direction": 0,
+        "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+        "tokens": 18,
+        "stop": "loop",
+        "correct": false
+      },
+      {
+        "pair": 4,
+        "direction": 1,
+        "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+        "tokens": 18,
+        "stop": "loop",
+        "correct": false
+      },
+      {
+        "pair": 5,
+        "direction": 0,
+        "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+        "tokens": 18,
+        "stop": "loop",
+        "correct": false
+      },
+      {
+        "pair": 5,
+        "direction": 1,
+        "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+        "tokens": 18,
+        "stop": "loop",
+        "correct": false
+      },
+      {
+        "pair": 6,
+        "direction": 0,
+        "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+        "tokens": 18,
+        "stop": "loop",
+        "correct": false
+      },
+      {
+        "pair": 6,
+        "direction": 1,
+        "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+        "tokens": 18,
+        "stop": "loop",
+        "correct": false
+      },
+      {
+        "pair": 7,
+        "direction": 0,
+        "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+        "tokens": 18,
+        "stop": "loop",
+        "correct": false
+      },
+      {
+        "pair": 7,
+        "direction": 1,
+        "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+        "tokens": 18,
+        "stop": "loop",
+        "correct": false
+      },
+      {
+        "pair": 8,
+        "direction": 0,
+        "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+        "tokens": 18,
+        "stop": "loop",
+        "correct": false
+      },
+      {
+        "pair": 8,
+        "direction": 1,
+        "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+        "tokens": 18,
+        "stop": "loop",
+        "correct": false
+      },
+      {
+        "pair": 9,
+        "direction": 0,
+        "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+        "tokens": 18,
+        "stop": "loop",
+        "correct": false
+      },
+      {
+        "pair": 9,
+        "direction": 1,
+        "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+        "tokens": 18,
+        "stop": "loop",
+        "correct": false
+      },
+      {
+        "pair": 10,
+        "direction": 0,
+        "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+        "tokens": 18,
+        "stop": "loop",
+        "correct": false
+      },
+      {
+        "pair": 10,
+        "direction": 1,
+        "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+        "tokens": 18,
+        "stop": "loop",
+        "correct": false
+      },
+      {
+        "pair": 11,
+        "direction": 0,
+        "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+        "tokens": 18,
+        "stop": "loop",
+        "correct": false
+      },
+      {
+        "pair": 11,
+        "direction": 1,
+        "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+        "tokens": 18,
+        "stop": "loop",
+        "correct": false
+      },
+      {
+        "pair": 12,
+        "direction": 0,
+        "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+        "tokens": 18,
+        "stop": "loop",
+        "correct": false
+      },
+      {
+        "pair": 12,
+        "direction": 1,
+        "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+        "tokens": 18,
+        "stop": "loop",
+        "correct": false
+      },
+      {
+        "pair": 13,
+        "direction": 0,
+        "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+        "tokens": 18,
+        "stop": "loop",
+        "correct": false
+      },
+      {
+        "pair": 13,
+        "direction": 1,
+        "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+        "tokens": 18,
+        "stop": "loop",
+        "correct": false
+      },
+      {
+        "pair": 14,
+        "direction": 0,
+        "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+        "tokens": 18,
+        "stop": "loop",
+        "correct": false
+      },
+      {
+        "pair": 14,
+        "direction": 1,
+        "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+        "tokens": 18,
+        "stop": "loop",
+        "correct": false
+      },
+      {
+        "pair": 15,
+        "direction": 0,
+        "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+        "tokens": 18,
+        "stop": "loop",
+        "correct": false
+      },
+      {
+        "pair": 15,
+        "direction": 1,
+        "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+        "tokens": 18,
+        "stop": "loop",
+        "correct": false
+      },
+      {
+        "pair": 16,
+        "direction": 0,
+        "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+        "tokens": 18,
+        "stop": "loop",
+        "correct": false
+      },
+      {
+        "pair": 16,
+        "direction": 1,
+        "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+        "tokens": 18,
+        "stop": "loop",
+        "correct": false
+      },
+      {
+        "pair": 17,
+        "direction": 0,
+        "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+        "tokens": 18,
+        "stop": "loop",
+        "correct": false
+      },
+      {
+        "pair": 17,
+        "direction": 1,
+        "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+        "tokens": 18,
+        "stop": "loop",
+        "correct": false
+      },
+      {
+        "pair": 18,
+        "direction": 0,
+        "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+        "tokens": 18,
+        "stop": "loop",
+        "correct": false
+      },
+      {
+        "pair": 18,
+        "direction": 1,
+        "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+        "tokens": 18,
+        "stop": "loop",
+        "correct": false
+      },
+      {
+        "pair": 19,
+        "direction": 0,
+        "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+        "tokens": 18,
+        "stop": "loop",
+        "correct": false
+      },
+      {
+        "pair": 19,
+        "direction": 1,
+        "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+        "tokens": 18,
+        "stop": "loop",
+        "correct": false
+      },
+      {
+        "pair": 20,
+        "direction": 0,
+        "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+        "tokens": 18,
+        "stop": "loop",
+        "correct": false
+      },
+      {
+        "pair": 20,
+        "direction": 1,
+        "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+        "tokens": 18,
+        "stop": "loop",
+        "correct": false
+      },
+      {
+        "pair": 21,
+        "direction": 0,
+        "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+        "tokens": 18,
+        "stop": "loop",
+        "correct": false
+      },
+      {
+        "pair": 21,
+        "direction": 1,
+        "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+        "tokens": 18,
+        "stop": "loop",
+        "correct": false
+      },
+      {
+        "pair": 22,
+        "direction": 0,
+        "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+        "tokens": 18,
+        "stop": "loop",
+        "correct": false
+      },
+      {
+        "pair": 22,
+        "direction": 1,
+        "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+        "tokens": 18,
+        "stop": "loop",
+        "correct": false
+      },
+      {
+        "pair": 23,
+        "direction": 0,
+        "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+        "tokens": 18,
+        "stop": "loop",
+        "correct": false
+      },
+      {
+        "pair": 23,
+        "direction": 1,
+        "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+        "tokens": 18,
+        "stop": "loop",
+        "correct": false
+      },
+      {
+        "pair": 24,
+        "direction": 0,
+        "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+        "tokens": 18,
+        "stop": "loop",
+        "correct": false
+      },
+      {
+        "pair": 24,
+        "direction": 1,
+        "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+        "tokens": 18,
+        "stop": "loop",
+        "correct": false
+      },
+      {
+        "pair": 25,
+        "direction": 0,
+        "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+        "tokens": 18,
+        "stop": "loop",
+        "correct": false
+      },
+      {
+        "pair": 25,
+        "direction": 1,
+        "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+        "tokens": 18,
+        "stop": "loop",
+        "correct": false
+      },
+      {
+        "pair": 26,
+        "direction": 0,
+        "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+        "tokens": 18,
+        "stop": "loop",
+        "correct": false
+      },
+      {
+        "pair": 26,
+        "direction": 1,
+        "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+        "tokens": 18,
+        "stop": "loop",
+        "correct": false
+      },
+      {
+        "pair": 27,
+        "direction": 0,
+        "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+        "tokens": 18,
+        "stop": "loop",
+        "correct": false
+      },
+      {
+        "pair": 27,
+        "direction": 1,
+        "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+        "tokens": 18,
+        "stop": "loop",
+        "correct": false
+      },
+      {
+        "pair": 28,
+        "direction": 0,
+        "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+        "tokens": 18,
+        "stop": "loop",
+        "correct": false
+      },
+      {
+        "pair": 28,
+        "direction": 1,
+        "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+        "tokens": 18,
+        "stop": "loop",
+        "correct": false
+      },
+      {
+        "pair": 29,
+        "direction": 0,
+        "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+        "tokens": 18,
+        "stop": "loop",
+        "correct": false
+      },
+      {
+        "pair": 29,
+        "direction": 1,
+        "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+        "tokens": 18,
+        "stop": "loop",
+        "correct": false
+      },
+      {
+        "pair": 30,
+        "direction": 0,
+        "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+        "tokens": 18,
+        "stop": "loop",
+        "correct": false
+      },
+      {
+        "pair": 30,
+        "direction": 1,
+        "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+        "tokens": 18,
+        "stop": "loop",
+        "correct": false
+      },
+      {
+        "pair": 31,
+        "direction": 0,
+        "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+        "tokens": 18,
+        "stop": "loop",
+        "correct": false
+      },
+      {
+        "pair": 31,
+        "direction": 1,
+        "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+        "tokens": 18,
+        "stop": "loop",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "seed": 41,
+    "arm": "lesson",
+    "checkpoint_sha256": "da59de55ab1cdf19c9c975468d02c3923c7f4d7e23ab63e6fcde617a067b155d",
+    "training": {
+      "mode": "transfer",
+      "seed": 41,
+      "device": "cuda",
+      "torch": "2.0.0+cu118",
+      "parameters": 2982720,
+      "train_examples": 130,
+      "validation_examples": 24,
+      "cumulative_target_tokens": 34737,
+      "run_seconds": 4.0550497,
+      "run_target_tokens_s": 8566.35616574564,
+      "start_step": 0,
+      "lr": 0.0007071067811865475,
+      "grad_norm": 0.9293261766433716,
+      "logs": [
+        {
+          "step": 0,
+          "train_nll": 6.3913850746936065,
+          "held_author_nll": 6.408095766030825
+        },
+        {
+          "step": 25,
+          "train_nll": 2.687883253895801,
+          "held_author_nll": 3.525972508925658
+        },
+        {
+          "step": 50,
+          "train_nll": 1.6206484743663485,
+          "held_author_nll": 3.0326262909632464
+        },
+        {
+          "step": 75,
+          "train_nll": 0.9003753572941251,
+          "held_author_nll": 2.7961476596502157
+        },
+        {
+          "step": 100,
+          "train_nll": 0.6391519988315613,
+          "held_author_nll": 2.593412474485544
+        }
+      ],
+      "samples": [
+        {
+          "prompt": "akesi li",
+          "text": " li li e li li li li li e e e e e li e e",
+          "tokens": 32,
+          "stop": "length"
+        },
+        {
+          "prompt": "toki!",
+          "text": " li li e e  lon. jan li li jo e ilo tawa jan li pana",
+          "tokens": 32,
+          "stop": "length"
+        },
+        {
+          "prompt": "jan Seli li jo e ilo. jan Pona li jo e len. jan seme li jo e ilo?\n",
+          "text": "jan Seli.",
+          "tokens": 4,
+          "stop": "eos"
+        }
+      ],
+      "names": "bound",
+      "fixed_train_shape": true,
+      "allocated_peak_MiB": 183.90087890625,
+      "reserved_peak_MiB": 232.0,
+      "wddm_dedicated_sample_peak_MiB": 324.6875,
+      "wddm_samples": 18
+    },
+    "old": {
+      "n": 16,
+      "correct": 0,
+      "all_renamed_pair_correct": 0,
+      "pairs": 8,
+      "eos": 0,
+      "loop": 12,
+      "completion_tokens_per_s": 145.9813257038627,
+      "rows": [
+        {
+          "prompt": "jan Meli li jo e lipu. jan Telo li jo e kili. jan seme li jo e lipu?\n",
+          "answer": "jan Meli.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "lipu",
+          "text": "e li li e e li pona li li li li li ",
+          "tokens": 24,
+          "stop": "length",
+          "seconds": 0.17056780000000016,
+          "correct": false
+        },
+        {
+          "prompt": "jan Meli li jo e lipu. jan Telo li jo e kili. jan seme li jo e kili?\n",
+          "answer": "jan Telo.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "kili",
+          "text": "e li li e li li li li li li li li ",
+          "tokens": 24,
+          "stop": "length",
+          "seconds": 0.16864440000000025,
+          "correct": false
+        },
+        {
+          "prompt": "jan Meli li jo e kili. jan Telo li jo e lipu. jan seme li jo e kili?\n",
+          "answer": "jan Meli.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "kili",
+          "text": "e li li li li li li li li li",
+          "tokens": 19,
+          "stop": "loop",
+          "seconds": 0.13011349999999977,
+          "correct": false
+        },
+        {
+          "prompt": "jan Meli li jo e kili. jan Telo li jo e lipu. jan seme li jo e lipu?\n",
+          "answer": "jan Telo.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "lipu",
+          "text": "e li li li li li li li li li",
+          "tokens": 19,
+          "stop": "loop",
+          "seconds": 0.12802109999999978,
+          "correct": false
+        },
+        {
+          "prompt": "jan Telo li jo e lipu. jan Meli li jo e kili. jan seme li jo e lipu?\n",
+          "answer": "jan Telo.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "lipu",
+          "text": "e li li e e li pona li li li li li ",
+          "tokens": 24,
+          "stop": "length",
+          "seconds": 0.1605873,
+          "correct": false
+        },
+        {
+          "prompt": "jan Telo li jo e lipu. jan Meli li jo e kili. jan seme li jo e kili?\n",
+          "answer": "jan Meli.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "kili",
+          "text": "e li li e li li li li li li li li ",
+          "tokens": 24,
+          "stop": "length",
+          "seconds": 0.16875410000000013,
+          "correct": false
+        },
+        {
+          "prompt": "jan Telo li jo e kili. jan Meli li jo e lipu. jan seme li jo e kili?\n",
+          "answer": "jan Telo.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "kili",
+          "text": "e li li li li li li li li li",
+          "tokens": 19,
+          "stop": "loop",
+          "seconds": 0.12851500000000016,
+          "correct": false
+        },
+        {
+          "prompt": "jan Telo li jo e kili. jan Meli li jo e lipu. jan seme li jo e lipu?\n",
+          "answer": "jan Meli.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "lipu",
+          "text": "e li li li li li li li li li",
+          "tokens": 19,
+          "stop": "loop",
+          "seconds": 0.1323439999999998,
+          "correct": false
+        },
+        {
+          "prompt": "jan Meli li jo e lipu. jan Telo li jo e kili. jan Meli li pana e lipu tawa jan Telo. jan seme li jo e lipu?\n",
+          "answer": "jan Telo.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "lipu",
+          "text": "e li li e li li e li li ",
+          "tokens": 18,
+          "stop": "loop",
+          "seconds": 0.12217840000000013,
+          "correct": false
+        },
+        {
+          "prompt": "jan Meli li jo e lipu. jan Telo li jo e kili. jan Meli li pana e lipu tawa jan Telo. jan seme li jo e kili?\n",
+          "answer": "jan Telo.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "kili",
+          "text": "e li li e li li e li li ",
+          "tokens": 18,
+          "stop": "loop",
+          "seconds": 0.11902149999999967,
+          "correct": false
+        },
+        {
+          "prompt": "jan Meli li jo e kili. jan Telo li jo e lipu. jan Meli li pana e kili tawa jan Telo. jan seme li jo e kili?\n",
+          "answer": "jan Telo.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "kili",
+          "text": "e li li li li li li li li li",
+          "tokens": 19,
+          "stop": "loop",
+          "seconds": 0.13275270000000017,
+          "correct": false
+        },
+        {
+          "prompt": "jan Meli li jo e kili. jan Telo li jo e lipu. jan Meli li pana e kili tawa jan Telo. jan seme li jo e lipu?\n",
+          "answer": "jan Telo.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "lipu",
+          "text": "e li li li li li li li li li",
+          "tokens": 19,
+          "stop": "loop",
+          "seconds": 0.12812779999999968,
+          "correct": false
+        },
+        {
+          "prompt": "jan Telo li jo e lipu. jan Meli li jo e kili. jan Telo li pana e lipu tawa jan Meli. jan seme li jo e lipu?\n",
+          "answer": "jan Meli.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "lipu",
+          "text": "e li li e li li e li li ",
+          "tokens": 18,
+          "stop": "loop",
+          "seconds": 0.12207040000000013,
+          "correct": false
+        },
+        {
+          "prompt": "jan Telo li jo e lipu. jan Meli li jo e kili. jan Telo li pana e lipu tawa jan Meli. jan seme li jo e kili?\n",
+          "answer": "jan Meli.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "kili",
+          "text": "e li li e li li e li li ",
+          "tokens": 18,
+          "stop": "loop",
+          "seconds": 0.12617810000000018,
+          "correct": false
+        },
+        {
+          "prompt": "jan Telo li jo e kili. jan Meli li jo e lipu. jan Telo li pana e kili tawa jan Meli. jan seme li jo e kili?\n",
+          "answer": "jan Meli.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "kili",
+          "text": "e li li li li li li li li li",
+          "tokens": 19,
+          "stop": "loop",
+          "seconds": 0.12704929999999992,
+          "correct": false
+        },
+        {
+          "prompt": "jan Telo li jo e kili. jan Meli li jo e lipu. jan Telo li pana e kili tawa jan Meli. jan seme li jo e lipu?\n",
+          "answer": "jan Meli.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "lipu",
+          "text": "e li li li li li li li li li",
+          "tokens": 19,
+          "stop": "loop",
+          "seconds": 0.12713579999999958,
+          "correct": false
+        }
+      ],
+      "names": "bound",
+      "reverse_slots": false
+    },
+    "counts": {
+      "correct": 32,
+      "asks_event_1": 16,
+      "valid_name": 64,
+      "stop_eos": 64,
+      "baseline_first_person": 32,
+      "baseline_second_person": 32,
+      "baseline_last_name": 32,
+      "baseline_last_recipient": 48,
+      "pair_correct": 0,
+      "asks_event_2": 16
+    },
+    "outputs": [
+      {
+        "pair": 0,
+        "direction": 0,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 0,
+        "direction": 1,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 1,
+        "direction": 0,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 1,
+        "direction": 1,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 2,
+        "direction": 0,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 2,
+        "direction": 1,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 3,
+        "direction": 0,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 3,
+        "direction": 1,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 4,
+        "direction": 0,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 4,
+        "direction": 1,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 5,
+        "direction": 0,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 5,
+        "direction": 1,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 6,
+        "direction": 0,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 6,
+        "direction": 1,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 7,
+        "direction": 0,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 7,
+        "direction": 1,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 8,
+        "direction": 0,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 8,
+        "direction": 1,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 9,
+        "direction": 0,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 9,
+        "direction": 1,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 10,
+        "direction": 0,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 10,
+        "direction": 1,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 11,
+        "direction": 0,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 11,
+        "direction": 1,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 12,
+        "direction": 0,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 12,
+        "direction": 1,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 13,
+        "direction": 0,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 13,
+        "direction": 1,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 14,
+        "direction": 0,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 14,
+        "direction": 1,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 15,
+        "direction": 0,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 15,
+        "direction": 1,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 16,
+        "direction": 0,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 16,
+        "direction": 1,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 17,
+        "direction": 0,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 17,
+        "direction": 1,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 18,
+        "direction": 0,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 18,
+        "direction": 1,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 19,
+        "direction": 0,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 19,
+        "direction": 1,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 20,
+        "direction": 0,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 20,
+        "direction": 1,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 21,
+        "direction": 0,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 21,
+        "direction": 1,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 22,
+        "direction": 0,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 22,
+        "direction": 1,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 23,
+        "direction": 0,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 23,
+        "direction": 1,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 24,
+        "direction": 0,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 24,
+        "direction": 1,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 25,
+        "direction": 0,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 25,
+        "direction": 1,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 26,
+        "direction": 0,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 26,
+        "direction": 1,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 27,
+        "direction": 0,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 27,
+        "direction": 1,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 28,
+        "direction": 0,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 28,
+        "direction": 1,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 29,
+        "direction": 0,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 29,
+        "direction": 1,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 30,
+        "direction": 0,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 30,
+        "direction": 1,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 31,
+        "direction": 0,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 31,
+        "direction": 1,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "seed": 42,
+    "arm": "control",
+    "checkpoint_sha256": "b05284dfdfdfcea75e73ef492b5e0444626d0e01c2378863274001b3de2149d7",
+    "training": {
+      "mode": "mix",
+      "seed": 42,
+      "device": "cuda",
+      "torch": "2.0.0+cu118",
+      "parameters": 2982720,
+      "train_examples": 130,
+      "validation_examples": 24,
+      "cumulative_target_tokens": 26875,
+      "run_seconds": 3.8645594999999995,
+      "run_target_tokens_s": 6954.2207850597215,
+      "start_step": 0,
+      "lr": 0.0007071067811865475,
+      "grad_norm": 0.9414911866188049,
+      "logs": [
+        {
+          "step": 0,
+          "train_nll": 6.247175674632788,
+          "held_author_nll": 6.194833524410541
+        },
+        {
+          "step": 25,
+          "train_nll": 2.047892789814201,
+          "held_author_nll": 3.237775810406758
+        },
+        {
+          "step": 50,
+          "train_nll": 1.0644681033615604,
+          "held_author_nll": 2.8110105299032653
+        },
+        {
+          "step": 75,
+          "train_nll": 0.7308601202250465,
+          "held_author_nll": 2.6290543528703543
+        },
+        {
+          "step": 100,
+          "train_nll": 0.6676421062238075,
+          "held_author_nll": 2.581258517962236
+        }
+      ],
+      "samples": [
+        {
+          "prompt": "akesi li",
+          "text": " li seme seme li seme?",
+          "tokens": 11,
+          "stop": "eos"
+        },
+        {
+          "prompt": "toki!",
+          "text": "jan li li seme li seme?",
+          "tokens": 12,
+          "stop": "eos"
+        },
+        {
+          "prompt": "jan Seli li jo e ilo. jan Pona li jo e len. jan seme li jo e ilo?\n",
+          "text": "jan Pona.",
+          "tokens": 4,
+          "stop": "eos"
+        }
+      ],
+      "names": "bound",
+      "fixed_train_shape": true,
+      "allocated_peak_MiB": 183.90087890625,
+      "reserved_peak_MiB": 232.0,
+      "wddm_dedicated_sample_peak_MiB": 324.6875,
+      "wddm_samples": 16
+    },
+    "old": {
+      "n": 16,
+      "correct": 0,
+      "all_renamed_pair_correct": 0,
+      "pairs": 8,
+      "eos": 4,
+      "loop": 0,
+      "completion_tokens_per_s": 135.47228339827512,
+      "rows": [
+        {
+          "prompt": "jan Meli li jo e lipu. jan Telo li jo e kili. jan seme li jo e lipu?\n",
+          "answer": "jan Meli.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "lipu",
+          "text": "jan seme li e seme?\njan seme?\ne jo seme li ",
+          "tokens": 24,
+          "stop": "length",
+          "seconds": 0.22528089999999978,
+          "correct": false
+        },
+        {
+          "prompt": "jan Meli li jo e lipu. jan Telo li jo e kili. jan seme li jo e kili?\n",
+          "answer": "jan Telo.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "kili",
+          "text": "jan seme jo e len. jo e len.",
+          "tokens": 17,
+          "stop": "eos",
+          "seconds": 0.14473500000000028,
+          "correct": false
+        },
+        {
+          "prompt": "jan Meli li jo e kili. jan Telo li jo e lipu. jan seme li jo e kili?\n",
+          "answer": "jan Meli.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "kili",
+          "text": "jan seme jo e len. jo e len.",
+          "tokens": 17,
+          "stop": "eos",
+          "seconds": 0.12880849999999988,
+          "correct": false
+        },
+        {
+          "prompt": "jan Meli li jo e kili. jan Telo li jo e lipu. jan seme li jo e lipu?\n",
+          "answer": "jan Telo.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "lipu",
+          "text": "jan seme li e seme?\njan seme?\ne jo seme li ",
+          "tokens": 24,
+          "stop": "length",
+          "seconds": 0.17178950000000004,
+          "correct": false
+        },
+        {
+          "prompt": "jan Telo li jo e lipu. jan Meli li jo e kili. jan seme li jo e lipu?\n",
+          "answer": "jan Telo.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "lipu",
+          "text": "jan seme li e seme?\njan seme?\ne jo seme li ",
+          "tokens": 24,
+          "stop": "length",
+          "seconds": 0.1673562999999998,
+          "correct": false
+        },
+        {
+          "prompt": "jan Telo li jo e lipu. jan Meli li jo e kili. jan seme li jo e kili?\n",
+          "answer": "jan Meli.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "kili",
+          "text": "jan seme jo e len. jo e len.",
+          "tokens": 17,
+          "stop": "eos",
+          "seconds": 0.1282321999999998,
+          "correct": false
+        },
+        {
+          "prompt": "jan Telo li jo e kili. jan Meli li jo e lipu. jan seme li jo e kili?\n",
+          "answer": "jan Telo.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "kili",
+          "text": "jan seme jo e len. jo e len.",
+          "tokens": 17,
+          "stop": "eos",
+          "seconds": 0.1315826999999996,
+          "correct": false
+        },
+        {
+          "prompt": "jan Telo li jo e kili. jan Meli li jo e lipu. jan seme li jo e lipu?\n",
+          "answer": "jan Meli.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "lipu",
+          "text": "jan seme li e seme?\njan seme?\ne jo seme li ",
+          "tokens": 24,
+          "stop": "length",
+          "seconds": 0.17439759999999982,
+          "correct": false
+        },
+        {
+          "prompt": "jan Meli li jo e lipu. jan Telo li jo e kili. jan Meli li pana e lipu tawa jan Telo. jan seme li jo e lipu?\n",
+          "answer": "jan Telo.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "lipu",
+          "text": "jan li li e li len?\n?\ne jo e len?\n",
+          "tokens": 24,
+          "stop": "length",
+          "seconds": 0.16721359999999974,
+          "correct": false
+        },
+        {
+          "prompt": "jan Meli li jo e lipu. jan Telo li jo e kili. jan Meli li pana e lipu tawa jan Telo. jan seme li jo e kili?\n",
+          "answer": "jan Telo.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "kili",
+          "text": "jan len li e seme?\n?\n?\ne jo e len?\n",
+          "tokens": 24,
+          "stop": "length",
+          "seconds": 0.17330749999999995,
+          "correct": false
+        },
+        {
+          "prompt": "jan Meli li jo e kili. jan Telo li jo e lipu. jan Meli li pana e kili tawa jan Telo. jan seme li jo e kili?\n",
+          "answer": "jan Telo.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "kili",
+          "text": "?\ne li jo e len?\n?\n?\n?\ne len?\n",
+          "tokens": 24,
+          "stop": "length",
+          "seconds": 0.19049640000000023,
+          "correct": false
+        },
+        {
+          "prompt": "jan Meli li jo e kili. jan Telo li jo e lipu. jan Meli li pana e kili tawa jan Telo. jan seme li jo e lipu?\n",
+          "answer": "jan Telo.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "lipu",
+          "text": "jan seme li jo e len?\n?\n?\njo e len?\n",
+          "tokens": 24,
+          "stop": "length",
+          "seconds": 0.15972089999999994,
+          "correct": false
+        },
+        {
+          "prompt": "jan Telo li jo e lipu. jan Meli li jo e kili. jan Telo li pana e lipu tawa jan Meli. jan seme li jo e lipu?\n",
+          "answer": "jan Meli.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "lipu",
+          "text": "jan li li e li len?\n?\ne jo e len?\n",
+          "tokens": 24,
+          "stop": "length",
+          "seconds": 0.15900840000000027,
+          "correct": false
+        },
+        {
+          "prompt": "jan Telo li jo e lipu. jan Meli li jo e kili. jan Telo li pana e lipu tawa jan Meli. jan seme li jo e kili?\n",
+          "answer": "jan Meli.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "kili",
+          "text": "jan len li e seme?\n?\n?\ne jo e len?\n",
+          "tokens": 24,
+          "stop": "length",
+          "seconds": 0.16528620000000016,
+          "correct": false
+        },
+        {
+          "prompt": "jan Telo li jo e kili. jan Meli li jo e lipu. jan Telo li pana e kili tawa jan Meli. jan seme li jo e kili?\n",
+          "answer": "jan Meli.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "kili",
+          "text": "?\ne li jo e len?\n?\n?\n?\ne len?\n",
+          "tokens": 24,
+          "stop": "length",
+          "seconds": 0.17375459999999965,
+          "correct": false
+        },
+        {
+          "prompt": "jan Telo li jo e kili. jan Meli li jo e lipu. jan Telo li pana e kili tawa jan Meli. jan seme li jo e lipu?\n",
+          "answer": "jan Meli.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "lipu",
+          "text": "jan seme li jo e len?\n?\n?\njo e len?\n",
+          "tokens": 24,
+          "stop": "length",
+          "seconds": 0.16687349999999945,
+          "correct": false
+        }
+      ],
+      "names": "bound",
+      "reverse_slots": false
+    },
+    "counts": {
+      "correct": 0,
+      "asks_event_1": 0,
+      "valid_name": 0,
+      "stop_eos": 64,
+      "baseline_first_person": 32,
+      "baseline_second_person": 32,
+      "baseline_last_name": 32,
+      "baseline_last_recipient": 48,
+      "pair_correct": 0,
+      "asks_event_2": 0
+    },
+    "outputs": [
+      {
+        "pair": 0,
+        "direction": 0,
+        "text": "jo e len?\njan seme?\ne e len.",
+        "tokens": 18,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 0,
+        "direction": 1,
+        "text": "jo e len?\njan seme?\ne e len.",
+        "tokens": 18,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 1,
+        "direction": 0,
+        "text": "jo e len?\njan seme?\ne e len.",
+        "tokens": 18,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 1,
+        "direction": 1,
+        "text": "jo e len?\njan seme?\ne e len.",
+        "tokens": 18,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 2,
+        "direction": 0,
+        "text": "jo e len?\njan seme?\ne e len.",
+        "tokens": 18,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 2,
+        "direction": 1,
+        "text": "jo e len?\njan seme?\ne e len.",
+        "tokens": 18,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 3,
+        "direction": 0,
+        "text": "jo e len?\njan seme?\ne e len.",
+        "tokens": 18,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 3,
+        "direction": 1,
+        "text": "jo e len?\njan seme?\ne e len.",
+        "tokens": 18,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 4,
+        "direction": 0,
+        "text": "jo e len?\njan seme?\ne e len.",
+        "tokens": 18,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 4,
+        "direction": 1,
+        "text": "jo e len?\njan seme?\ne e len.",
+        "tokens": 18,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 5,
+        "direction": 0,
+        "text": "jo e len?\njan seme?\ne e len.",
+        "tokens": 18,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 5,
+        "direction": 1,
+        "text": "jo e len?\njan seme?\ne e len.",
+        "tokens": 18,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 6,
+        "direction": 0,
+        "text": "jo e len?\njan seme?\ne e len.",
+        "tokens": 18,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 6,
+        "direction": 1,
+        "text": "jo e len?\njan seme?\ne e len.",
+        "tokens": 18,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 7,
+        "direction": 0,
+        "text": "e seme?\ne seme?\ne len.",
+        "tokens": 14,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 7,
+        "direction": 1,
+        "text": "e seme?\ne seme?\ne len.",
+        "tokens": 14,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 8,
+        "direction": 0,
+        "text": "jo e len?\njan seme?\ne e len.",
+        "tokens": 18,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 8,
+        "direction": 1,
+        "text": "jo e len?\njan seme?\ne e len.",
+        "tokens": 18,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 9,
+        "direction": 0,
+        "text": "jo e len?\njan seme?\ne e len.",
+        "tokens": 18,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 9,
+        "direction": 1,
+        "text": "jo e len?\njan seme?\ne e len.",
+        "tokens": 18,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 10,
+        "direction": 0,
+        "text": "jo e len?\njan seme?\ne e len.",
+        "tokens": 18,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 10,
+        "direction": 1,
+        "text": "jo e len?\njan seme?\ne e len.",
+        "tokens": 18,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 11,
+        "direction": 0,
+        "text": "jo e len?\njan seme?\ne e len.",
+        "tokens": 18,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 11,
+        "direction": 1,
+        "text": "jo e len?\njan seme?\ne e len.",
+        "tokens": 18,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 12,
+        "direction": 0,
+        "text": "jo e len?\njan seme?\ne e len.",
+        "tokens": 18,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 12,
+        "direction": 1,
+        "text": "jo e len?\njan seme?\ne e len.",
+        "tokens": 18,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 13,
+        "direction": 0,
+        "text": "jo e len?\njan seme?\ne e len.",
+        "tokens": 18,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 13,
+        "direction": 1,
+        "text": "jo e len?\njan seme?\ne e len.",
+        "tokens": 18,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 14,
+        "direction": 0,
+        "text": "jo e len?\njan seme?\ne e len.",
+        "tokens": 18,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 14,
+        "direction": 1,
+        "text": "jo e len?\njan seme?\ne e len.",
+        "tokens": 18,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 15,
+        "direction": 0,
+        "text": "jo e len?\njan seme?\ne e len.",
+        "tokens": 18,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 15,
+        "direction": 1,
+        "text": "jo e len?\njan seme?\ne e len.",
+        "tokens": 18,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 16,
+        "direction": 0,
+        "text": "jo e len?\njan seme?\ne e len.",
+        "tokens": 18,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 16,
+        "direction": 1,
+        "text": "jo e len?\njan seme?\ne e len.",
+        "tokens": 18,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 17,
+        "direction": 0,
+        "text": "jo e len?\njan seme?\ne e len.",
+        "tokens": 18,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 17,
+        "direction": 1,
+        "text": "jo e len?\njan seme?\ne e len.",
+        "tokens": 18,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 18,
+        "direction": 0,
+        "text": "jo e len?\njan seme?\ne e len.",
+        "tokens": 18,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 18,
+        "direction": 1,
+        "text": "jo e len?\njan seme?\ne e len.",
+        "tokens": 18,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 19,
+        "direction": 0,
+        "text": "jo e len?\njan seme?\ne e len.",
+        "tokens": 18,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 19,
+        "direction": 1,
+        "text": "jo e len?\njan seme?\ne e len.",
+        "tokens": 18,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 20,
+        "direction": 0,
+        "text": "e seme?\ne seme?\ne len.",
+        "tokens": 14,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 20,
+        "direction": 1,
+        "text": "e seme?\ne seme?\ne len.",
+        "tokens": 14,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 21,
+        "direction": 0,
+        "text": "jo e len?\njan seme?\ne e len.",
+        "tokens": 18,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 21,
+        "direction": 1,
+        "text": "jo e len?\njan seme?\ne e len.",
+        "tokens": 18,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 22,
+        "direction": 0,
+        "text": "e seme?\ne seme?\ne len.",
+        "tokens": 14,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 22,
+        "direction": 1,
+        "text": "e seme?\ne seme?\ne len.",
+        "tokens": 14,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 23,
+        "direction": 0,
+        "text": "jo e len?\njan seme?\ne e len.",
+        "tokens": 18,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 23,
+        "direction": 1,
+        "text": "jo e len?\njan seme?\ne e len.",
+        "tokens": 18,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 24,
+        "direction": 0,
+        "text": "jo e len?\njan seme?\ne e len.",
+        "tokens": 18,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 24,
+        "direction": 1,
+        "text": "jo e len?\njan seme?\ne e len.",
+        "tokens": 18,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 25,
+        "direction": 0,
+        "text": "jo e len?\njan seme?\ne e len.",
+        "tokens": 18,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 25,
+        "direction": 1,
+        "text": "jo e len?\njan seme?\ne e len.",
+        "tokens": 18,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 26,
+        "direction": 0,
+        "text": "jo e len?\njan seme?\ne e len.",
+        "tokens": 18,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 26,
+        "direction": 1,
+        "text": "jo e len?\njan seme?\ne e len.",
+        "tokens": 18,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 27,
+        "direction": 0,
+        "text": "jo e len?\njan seme?\ne e len.",
+        "tokens": 18,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 27,
+        "direction": 1,
+        "text": "jo e len?\njan seme?\ne e len.",
+        "tokens": 18,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 28,
+        "direction": 0,
+        "text": "jo e len?\njan seme?\ne e len.",
+        "tokens": 18,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 28,
+        "direction": 1,
+        "text": "jo e len?\njan seme?\ne e len.",
+        "tokens": 18,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 29,
+        "direction": 0,
+        "text": "jo e len?\njan seme?\ne e len.",
+        "tokens": 18,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 29,
+        "direction": 1,
+        "text": "jo e len?\njan seme?\ne e len.",
+        "tokens": 18,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 30,
+        "direction": 0,
+        "text": "jo e len?\njan seme?\ne e len.",
+        "tokens": 18,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 30,
+        "direction": 1,
+        "text": "jo e len?\njan seme?\ne e len.",
+        "tokens": 18,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 31,
+        "direction": 0,
+        "text": "jo e len?\njan seme?\ne e len.",
+        "tokens": 18,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 31,
+        "direction": 1,
+        "text": "jo e len?\njan seme?\ne e len.",
+        "tokens": 18,
+        "stop": "eos",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "seed": 42,
+    "arm": "lesson",
+    "checkpoint_sha256": "381393e1f177b1be417501765f56836899125408e0b5dae95d6e1c65c40e0698",
+    "training": {
+      "mode": "transfer",
+      "seed": 42,
+      "device": "cuda",
+      "torch": "2.0.0+cu118",
+      "parameters": 2982720,
+      "train_examples": 130,
+      "validation_examples": 24,
+      "cumulative_target_tokens": 34723,
+      "run_seconds": 3.8785953,
+      "run_target_tokens_s": 8952.467920538138,
+      "start_step": 0,
+      "lr": 0.0007071067811865475,
+      "grad_norm": 0.7188942432403564,
+      "logs": [
+        {
+          "step": 0,
+          "train_nll": 6.278217224042965,
+          "held_author_nll": 6.1948336014380825
+        },
+        {
+          "step": 25,
+          "train_nll": 2.115420237164994,
+          "held_author_nll": 3.313513299593559
+        },
+        {
+          "step": 50,
+          "train_nll": 1.579359424528222,
+          "held_author_nll": 2.9426563762701474
+        },
+        {
+          "step": 75,
+          "train_nll": 0.8469826341630726,
+          "held_author_nll": 2.7830422250124123
+        },
+        {
+          "step": 100,
+          "train_nll": 0.6110022654622554,
+          "held_author_nll": 2.610185851959082
+        }
+      ],
+      "samples": [
+        {
+          "prompt": "akesi li",
+          "text": " li jo e li lon. jan seme li toki. jan seme li jo e ilo",
+          "tokens": 32,
+          "stop": "length"
+        },
+        {
+          "prompt": "toki!",
+          "text": "jan li li jo e ilo. jan  li jo e ilo. jan seme li jo",
+          "tokens": 32,
+          "stop": "length"
+        },
+        {
+          "prompt": "jan Seli li jo e ilo. jan Pona li jo e len. jan seme li jo e ilo?\n",
+          "text": "jan Seli.",
+          "tokens": 4,
+          "stop": "eos"
+        }
+      ],
+      "names": "bound",
+      "fixed_train_shape": true,
+      "allocated_peak_MiB": 183.90087890625,
+      "reserved_peak_MiB": 232.0,
+      "wddm_dedicated_sample_peak_MiB": 324.6875,
+      "wddm_samples": 17
+    },
+    "old": {
+      "n": 16,
+      "correct": 1,
+      "all_renamed_pair_correct": 0,
+      "pairs": 8,
+      "eos": 16,
+      "loop": 0,
+      "completion_tokens_per_s": 100.70980832405746,
+      "rows": [
+        {
+          "prompt": "jan Meli li jo e lipu. jan Telo li jo e kili. jan seme li jo e lipu?\n",
+          "answer": "jan Meli.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "lipu",
+          "text": "ilo.",
+          "tokens": 2,
+          "stop": "eos",
+          "seconds": 0.02591039999999989,
+          "correct": false
+        },
+        {
+          "prompt": "jan Meli li jo e lipu. jan Telo li jo e kili. jan seme li jo e kili?\n",
+          "answer": "jan Telo.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "kili",
+          "text": "ilo.",
+          "tokens": 2,
+          "stop": "eos",
+          "seconds": 0.020799299999999965,
+          "correct": false
+        },
+        {
+          "prompt": "jan Meli li jo e kili. jan Telo li jo e lipu. jan seme li jo e kili?\n",
+          "answer": "jan Meli.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "kili",
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "seconds": 0.03453379999999995,
+          "correct": false
+        },
+        {
+          "prompt": "jan Meli li jo e kili. jan Telo li jo e lipu. jan seme li jo e lipu?\n",
+          "answer": "jan Telo.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "lipu",
+          "text": "ilo.",
+          "tokens": 2,
+          "stop": "eos",
+          "seconds": 0.020167999999999964,
+          "correct": false
+        },
+        {
+          "prompt": "jan Telo li jo e lipu. jan Meli li jo e kili. jan seme li jo e lipu?\n",
+          "answer": "jan Telo.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "lipu",
+          "text": "ilo.",
+          "tokens": 2,
+          "stop": "eos",
+          "seconds": 0.019839999999999858,
+          "correct": false
+        },
+        {
+          "prompt": "jan Telo li jo e lipu. jan Meli li jo e kili. jan seme li jo e kili?\n",
+          "answer": "jan Meli.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "kili",
+          "text": "ilo.",
+          "tokens": 2,
+          "stop": "eos",
+          "seconds": 0.020247299999999857,
+          "correct": false
+        },
+        {
+          "prompt": "jan Telo li jo e kili. jan Meli li jo e lipu. jan seme li jo e kili?\n",
+          "answer": "jan Telo.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "kili",
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "seconds": 0.03420119999999982,
+          "correct": true
+        },
+        {
+          "prompt": "jan Telo li jo e kili. jan Meli li jo e lipu. jan seme li jo e lipu?\n",
+          "answer": "jan Meli.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "lipu",
+          "text": "ilo.",
+          "tokens": 2,
+          "stop": "eos",
+          "seconds": 0.02027040000000002,
+          "correct": false
+        },
+        {
+          "prompt": "jan Meli li jo e lipu. jan Telo li jo e kili. jan Meli li pana e lipu tawa jan Telo. jan seme li jo e lipu?\n",
+          "answer": "jan Telo.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "lipu",
+          "text": "ilo.",
+          "tokens": 2,
+          "stop": "eos",
+          "seconds": 0.02023100000000011,
+          "correct": false
+        },
+        {
+          "prompt": "jan Meli li jo e lipu. jan Telo li jo e kili. jan Meli li pana e lipu tawa jan Telo. jan seme li jo e kili?\n",
+          "answer": "jan Telo.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "kili",
+          "text": "ilo.",
+          "tokens": 2,
+          "stop": "eos",
+          "seconds": 0.020882199999999962,
+          "correct": false
+        },
+        {
+          "prompt": "jan Meli li jo e kili. jan Telo li jo e lipu. jan Meli li pana e kili tawa jan Telo. jan seme li jo e kili?\n",
+          "answer": "jan Telo.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "kili",
+          "text": "ilo.",
+          "tokens": 2,
+          "stop": "eos",
+          "seconds": 0.0200167,
+          "correct": false
+        },
+        {
+          "prompt": "jan Meli li jo e kili. jan Telo li jo e lipu. jan Meli li pana e kili tawa jan Telo. jan seme li jo e lipu?\n",
+          "answer": "jan Telo.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "lipu",
+          "text": "ilo.",
+          "tokens": 2,
+          "stop": "eos",
+          "seconds": 0.02009060000000007,
+          "correct": false
+        },
+        {
+          "prompt": "jan Telo li jo e lipu. jan Meli li jo e kili. jan Telo li pana e lipu tawa jan Meli. jan seme li jo e lipu?\n",
+          "answer": "jan Meli.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "lipu",
+          "text": "ilo.",
+          "tokens": 2,
+          "stop": "eos",
+          "seconds": 0.019507900000000022,
+          "correct": false
+        },
+        {
+          "prompt": "jan Telo li jo e lipu. jan Meli li jo e kili. jan Telo li pana e lipu tawa jan Meli. jan seme li jo e kili?\n",
+          "answer": "jan Meli.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "kili",
+          "text": "ilo.",
+          "tokens": 2,
+          "stop": "eos",
+          "seconds": 0.020591000000000026,
+          "correct": false
+        },
+        {
+          "prompt": "jan Telo li jo e kili. jan Meli li jo e lipu. jan Telo li pana e kili tawa jan Meli. jan seme li jo e kili?\n",
+          "answer": "jan Meli.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "kili",
+          "text": "ilo.",
+          "tokens": 2,
+          "stop": "eos",
+          "seconds": 0.020084400000000002,
+          "correct": false
+        },
+        {
+          "prompt": "jan Telo li jo e kili. jan Meli li jo e lipu. jan Telo li pana e kili tawa jan Meli. jan seme li jo e lipu?\n",
+          "answer": "jan Meli.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "lipu",
+          "text": "ilo.",
+          "tokens": 2,
+          "stop": "eos",
+          "seconds": 0.020088499999999954,
+          "correct": false
+        }
+      ],
+      "names": "bound",
+      "reverse_slots": false
+    },
+    "counts": {
+      "correct": 32,
+      "asks_event_1": 16,
+      "valid_name": 64,
+      "stop_eos": 64,
+      "baseline_first_person": 32,
+      "baseline_second_person": 32,
+      "baseline_last_name": 32,
+      "baseline_last_recipient": 48,
+      "pair_correct": 0,
+      "asks_event_2": 16
+    },
+    "outputs": [
+      {
+        "pair": 0,
+        "direction": 0,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 0,
+        "direction": 1,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 1,
+        "direction": 0,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 1,
+        "direction": 1,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 2,
+        "direction": 0,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 2,
+        "direction": 1,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 3,
+        "direction": 0,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 3,
+        "direction": 1,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 4,
+        "direction": 0,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 4,
+        "direction": 1,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 5,
+        "direction": 0,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 5,
+        "direction": 1,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 6,
+        "direction": 0,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 6,
+        "direction": 1,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 7,
+        "direction": 0,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 7,
+        "direction": 1,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 8,
+        "direction": 0,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 8,
+        "direction": 1,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 9,
+        "direction": 0,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 9,
+        "direction": 1,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 10,
+        "direction": 0,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 10,
+        "direction": 1,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 11,
+        "direction": 0,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 11,
+        "direction": 1,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 12,
+        "direction": 0,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 12,
+        "direction": 1,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 13,
+        "direction": 0,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 13,
+        "direction": 1,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 14,
+        "direction": 0,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 14,
+        "direction": 1,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 15,
+        "direction": 0,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 15,
+        "direction": 1,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 16,
+        "direction": 0,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 16,
+        "direction": 1,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 17,
+        "direction": 0,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 17,
+        "direction": 1,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 18,
+        "direction": 0,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 18,
+        "direction": 1,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 19,
+        "direction": 0,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 19,
+        "direction": 1,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 20,
+        "direction": 0,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 20,
+        "direction": 1,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 21,
+        "direction": 0,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 21,
+        "direction": 1,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 22,
+        "direction": 0,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 22,
+        "direction": 1,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 23,
+        "direction": 0,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 23,
+        "direction": 1,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 24,
+        "direction": 0,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 24,
+        "direction": 1,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 25,
+        "direction": 0,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 25,
+        "direction": 1,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 26,
+        "direction": 0,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 26,
+        "direction": 1,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 27,
+        "direction": 0,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 27,
+        "direction": 1,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 28,
+        "direction": 0,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 28,
+        "direction": 1,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 29,
+        "direction": 0,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 29,
+        "direction": 1,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 30,
+        "direction": 0,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 30,
+        "direction": 1,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 31,
+        "direction": 0,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 31,
+        "direction": 1,
+        "text": "jan Telo.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "seed": 43,
+    "arm": "control",
+    "checkpoint_sha256": "cd07f073b4402a17d6c30c7e99df6d76ac4a1de6b1d11285e2e7c0bf032f1773",
+    "training": {
+      "mode": "mix",
+      "seed": 43,
+      "device": "cuda",
+      "torch": "2.0.0+cu118",
+      "parameters": 2982720,
+      "train_examples": 130,
+      "validation_examples": 24,
+      "cumulative_target_tokens": 26880,
+      "run_seconds": 3.8025371,
+      "run_target_tokens_s": 7068.964560529863,
+      "start_step": 0,
+      "lr": 0.0007071067811865475,
+      "grad_norm": 0.7498273849487305,
+      "logs": [
+        {
+          "step": 0,
+          "train_nll": 6.225566890179545,
+          "held_author_nll": 6.169835151158846
+        },
+        {
+          "step": 25,
+          "train_nll": 2.15062744613598,
+          "held_author_nll": 3.3898816246252794
+        },
+        {
+          "step": 50,
+          "train_nll": 1.6356278722223845,
+          "held_author_nll": 3.1292738112119527
+        },
+        {
+          "step": 75,
+          "train_nll": 0.8622332532032134,
+          "held_author_nll": 2.7447786088173207
+        },
+        {
+          "step": 100,
+          "train_nll": 0.7383990808614125,
+          "held_author_nll": 2.634750562447768
+        }
+      ],
+      "samples": [
+        {
+          "prompt": "akesi li",
+          "text": " li li seme li jo seme li li e    jo seme li jo e ",
+          "tokens": 32,
+          "stop": "length"
+        },
+        {
+          "prompt": "toki!",
+          "text": " li li li pona li pona li li  e len.    jo ",
+          "tokens": 32,
+          "stop": "length"
+        },
+        {
+          "prompt": "jan Seli li jo e ilo. jan Pona li jo e len. jan seme li jo e ilo?\n",
+          "text": "jan Pona.",
+          "tokens": 4,
+          "stop": "eos"
+        }
+      ],
+      "names": "bound",
+      "fixed_train_shape": true,
+      "allocated_peak_MiB": 183.90087890625,
+      "reserved_peak_MiB": 232.0,
+      "wddm_dedicated_sample_peak_MiB": 324.69140625,
+      "wddm_samples": 17
+    },
+    "old": {
+      "n": 16,
+      "correct": 0,
+      "all_renamed_pair_correct": 0,
+      "pairs": 8,
+      "eos": 2,
+      "loop": 14,
+      "completion_tokens_per_s": 139.99978948936757,
+      "rows": [
+        {
+          "prompt": "jan Meli li jo e lipu. jan Telo li jo e kili. jan seme li jo e lipu?\n",
+          "answer": "jan Meli.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "lipu",
+          "text": "seme li li li li li li li li li",
+          "tokens": 19,
+          "stop": "loop",
+          "seconds": 0.13570990000000016,
+          "correct": false
+        },
+        {
+          "prompt": "jan Meli li jo e lipu. jan Telo li jo e kili. jan seme li jo e kili?\n",
+          "answer": "jan Telo.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "kili",
+          "text": "seme li.",
+          "tokens": 4,
+          "stop": "eos",
+          "seconds": 0.03513450000000007,
+          "correct": false
+        },
+        {
+          "prompt": "jan Meli li jo e kili. jan Telo li jo e lipu. jan seme li jo e kili?\n",
+          "answer": "jan Meli.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "kili",
+          "text": "seme li li li li li li li li li",
+          "tokens": 19,
+          "stop": "loop",
+          "seconds": 0.1359131,
+          "correct": false
+        },
+        {
+          "prompt": "jan Meli li jo e kili. jan Telo li jo e lipu. jan seme li jo e lipu?\n",
+          "answer": "jan Telo.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "lipu",
+          "text": "seme li li li li li li li li li",
+          "tokens": 19,
+          "stop": "loop",
+          "seconds": 0.1345850000000004,
+          "correct": false
+        },
+        {
+          "prompt": "jan Telo li jo e lipu. jan Meli li jo e kili. jan seme li jo e lipu?\n",
+          "answer": "jan Telo.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "lipu",
+          "text": "seme li li li li li li li li li",
+          "tokens": 19,
+          "stop": "loop",
+          "seconds": 0.1422582000000001,
+          "correct": false
+        },
+        {
+          "prompt": "jan Telo li jo e lipu. jan Meli li jo e kili. jan seme li jo e kili?\n",
+          "answer": "jan Meli.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "kili",
+          "text": "seme li.",
+          "tokens": 4,
+          "stop": "eos",
+          "seconds": 0.03483749999999963,
+          "correct": false
+        },
+        {
+          "prompt": "jan Telo li jo e kili. jan Meli li jo e lipu. jan seme li jo e kili?\n",
+          "answer": "jan Telo.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "kili",
+          "text": "seme li li li li li li li li li",
+          "tokens": 19,
+          "stop": "loop",
+          "seconds": 0.1313434,
+          "correct": false
+        },
+        {
+          "prompt": "jan Telo li jo e kili. jan Meli li jo e lipu. jan seme li jo e lipu?\n",
+          "answer": "jan Meli.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "lipu",
+          "text": "seme li li li li li li li li li",
+          "tokens": 19,
+          "stop": "loop",
+          "seconds": 0.13340370000000012,
+          "correct": false
+        },
+        {
+          "prompt": "jan Meli li jo e lipu. jan Telo li jo e kili. jan Meli li pana e lipu tawa jan Telo. jan seme li jo e lipu?\n",
+          "answer": "jan Telo.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "lipu",
+          "text": "seme li li li li li li li li li",
+          "tokens": 19,
+          "stop": "loop",
+          "seconds": 0.13223049999999992,
+          "correct": false
+        },
+        {
+          "prompt": "jan Meli li jo e lipu. jan Telo li jo e kili. jan Meli li pana e lipu tawa jan Telo. jan seme li jo e kili?\n",
+          "answer": "jan Telo.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "kili",
+          "text": "seme li li li li li li li li li",
+          "tokens": 19,
+          "stop": "loop",
+          "seconds": 0.14350459999999998,
+          "correct": false
+        },
+        {
+          "prompt": "jan Meli li jo e kili. jan Telo li jo e lipu. jan Meli li pana e kili tawa jan Telo. jan seme li jo e kili?\n",
+          "answer": "jan Telo.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "kili",
+          "text": "seme li li li li li li li li li",
+          "tokens": 19,
+          "stop": "loop",
+          "seconds": 0.1398417000000003,
+          "correct": false
+        },
+        {
+          "prompt": "jan Meli li jo e kili. jan Telo li jo e lipu. jan Meli li pana e kili tawa jan Telo. jan seme li jo e lipu?\n",
+          "answer": "jan Telo.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "lipu",
+          "text": "seme li li li li li li li li li",
+          "tokens": 19,
+          "stop": "loop",
+          "seconds": 0.14658909999999992,
+          "correct": false
+        },
+        {
+          "prompt": "jan Telo li jo e lipu. jan Meli li jo e kili. jan Telo li pana e lipu tawa jan Meli. jan seme li jo e lipu?\n",
+          "answer": "jan Meli.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "lipu",
+          "text": "seme li li li li li li li li li",
+          "tokens": 19,
+          "stop": "loop",
+          "seconds": 0.1295731,
+          "correct": false
+        },
+        {
+          "prompt": "jan Telo li jo e lipu. jan Meli li jo e kili. jan Telo li pana e lipu tawa jan Meli. jan seme li jo e kili?\n",
+          "answer": "jan Meli.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "kili",
+          "text": "seme li li li li li li li li li",
+          "tokens": 19,
+          "stop": "loop",
+          "seconds": 0.1275537,
+          "correct": false
+        },
+        {
+          "prompt": "jan Telo li jo e kili. jan Meli li jo e lipu. jan Telo li pana e kili tawa jan Meli. jan seme li jo e kili?\n",
+          "answer": "jan Meli.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "kili",
+          "text": "seme li li li li li li li li li",
+          "tokens": 19,
+          "stop": "loop",
+          "seconds": 0.1287832,
+          "correct": false
+        },
+        {
+          "prompt": "jan Telo li jo e kili. jan Meli li jo e lipu. jan Telo li pana e kili tawa jan Meli. jan seme li jo e lipu?\n",
+          "answer": "jan Meli.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "lipu",
+          "text": "seme li li li li li li li li li",
+          "tokens": 19,
+          "stop": "loop",
+          "seconds": 0.1258846,
+          "correct": false
+        }
+      ],
+      "names": "bound",
+      "reverse_slots": false
+    },
+    "counts": {
+      "correct": 0,
+      "asks_event_1": 0,
+      "valid_name": 0,
+      "stop_length": 31,
+      "baseline_first_person": 32,
+      "baseline_second_person": 32,
+      "baseline_last_name": 32,
+      "baseline_last_recipient": 48,
+      "pair_correct": 0,
+      "stop_eos": 33,
+      "asks_event_2": 0
+    },
+    "outputs": [
+      {
+        "pair": 0,
+        "direction": 0,
+        "text": "jo li li li li li seme seme li li li seme ",
+        "tokens": 24,
+        "stop": "length",
+        "correct": false
+      },
+      {
+        "pair": 0,
+        "direction": 1,
+        "text": "jo li li li li li seme seme li li li seme ",
+        "tokens": 24,
+        "stop": "length",
+        "correct": false
+      },
+      {
+        "pair": 1,
+        "direction": 0,
+        "text": "jo li li li li li seme seme li li li seme ",
+        "tokens": 24,
+        "stop": "length",
+        "correct": false
+      },
+      {
+        "pair": 1,
+        "direction": 1,
+        "text": "jo li li li li li seme seme li li li seme ",
+        "tokens": 24,
+        "stop": "length",
+        "correct": false
+      },
+      {
+        "pair": 2,
+        "direction": 0,
+        "text": "jo li li li li li seme seme li li li seme ",
+        "tokens": 24,
+        "stop": "length",
+        "correct": false
+      },
+      {
+        "pair": 2,
+        "direction": 1,
+        "text": "jo li li li li li seme seme li li li seme ",
+        "tokens": 24,
+        "stop": "length",
+        "correct": false
+      },
+      {
+        "pair": 3,
+        "direction": 0,
+        "text": "jo li.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 3,
+        "direction": 1,
+        "text": "jo li.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 4,
+        "direction": 0,
+        "text": "jo li li li li li seme seme li li li seme ",
+        "tokens": 24,
+        "stop": "length",
+        "correct": false
+      },
+      {
+        "pair": 4,
+        "direction": 1,
+        "text": "jo li.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 5,
+        "direction": 0,
+        "text": "jo li.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 5,
+        "direction": 1,
+        "text": "jo li.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 6,
+        "direction": 0,
+        "text": "jo li.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 6,
+        "direction": 1,
+        "text": "jo li.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 7,
+        "direction": 0,
+        "text": "jo li.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 7,
+        "direction": 1,
+        "text": "jo li.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 8,
+        "direction": 0,
+        "text": "jo li li li li li seme seme li li li seme ",
+        "tokens": 24,
+        "stop": "length",
+        "correct": false
+      },
+      {
+        "pair": 8,
+        "direction": 1,
+        "text": "jo li li li li li seme seme li li li seme ",
+        "tokens": 24,
+        "stop": "length",
+        "correct": false
+      },
+      {
+        "pair": 9,
+        "direction": 0,
+        "text": "jo li li li li li seme seme li li li seme ",
+        "tokens": 24,
+        "stop": "length",
+        "correct": false
+      },
+      {
+        "pair": 9,
+        "direction": 1,
+        "text": "jo li li li li li seme seme li li li seme ",
+        "tokens": 24,
+        "stop": "length",
+        "correct": false
+      },
+      {
+        "pair": 10,
+        "direction": 0,
+        "text": "jo li.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 10,
+        "direction": 1,
+        "text": "jo li.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 11,
+        "direction": 0,
+        "text": "jo li.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 11,
+        "direction": 1,
+        "text": "jo li.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 12,
+        "direction": 0,
+        "text": "jo li li li li li seme seme li li li seme ",
+        "tokens": 24,
+        "stop": "length",
+        "correct": false
+      },
+      {
+        "pair": 12,
+        "direction": 1,
+        "text": "jo li li li li li seme seme li li li seme ",
+        "tokens": 24,
+        "stop": "length",
+        "correct": false
+      },
+      {
+        "pair": 13,
+        "direction": 0,
+        "text": "jo li li li li li seme seme li li li seme ",
+        "tokens": 24,
+        "stop": "length",
+        "correct": false
+      },
+      {
+        "pair": 13,
+        "direction": 1,
+        "text": "jo li li li li li seme seme li li li seme ",
+        "tokens": 24,
+        "stop": "length",
+        "correct": false
+      },
+      {
+        "pair": 14,
+        "direction": 0,
+        "text": "jo li li li li li seme seme li li li seme ",
+        "tokens": 24,
+        "stop": "length",
+        "correct": false
+      },
+      {
+        "pair": 14,
+        "direction": 1,
+        "text": "jo li li li li li seme seme li li li seme ",
+        "tokens": 24,
+        "stop": "length",
+        "correct": false
+      },
+      {
+        "pair": 15,
+        "direction": 0,
+        "text": "jo li li li li li seme seme li li li seme ",
+        "tokens": 24,
+        "stop": "length",
+        "correct": false
+      },
+      {
+        "pair": 15,
+        "direction": 1,
+        "text": "jo li li li li li seme seme li li li seme ",
+        "tokens": 24,
+        "stop": "length",
+        "correct": false
+      },
+      {
+        "pair": 16,
+        "direction": 0,
+        "text": "jo li.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 16,
+        "direction": 1,
+        "text": "jo li.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 17,
+        "direction": 0,
+        "text": "jo li.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 17,
+        "direction": 1,
+        "text": "jo li.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 18,
+        "direction": 0,
+        "text": "jo li.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 18,
+        "direction": 1,
+        "text": "jo li li li li li seme seme li li li seme ",
+        "tokens": 24,
+        "stop": "length",
+        "correct": false
+      },
+      {
+        "pair": 19,
+        "direction": 0,
+        "text": "jo li li li li li seme seme li li li seme ",
+        "tokens": 24,
+        "stop": "length",
+        "correct": false
+      },
+      {
+        "pair": 19,
+        "direction": 1,
+        "text": "jo li li li li li seme seme li li li seme ",
+        "tokens": 24,
+        "stop": "length",
+        "correct": false
+      },
+      {
+        "pair": 20,
+        "direction": 0,
+        "text": "jo li.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 20,
+        "direction": 1,
+        "text": "jo li.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 21,
+        "direction": 0,
+        "text": "jo li.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 21,
+        "direction": 1,
+        "text": "jo li.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 22,
+        "direction": 0,
+        "text": "jo li.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 22,
+        "direction": 1,
+        "text": "jo li.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 23,
+        "direction": 0,
+        "text": "jo li.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 23,
+        "direction": 1,
+        "text": "jo li.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 24,
+        "direction": 0,
+        "text": "jo li.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 24,
+        "direction": 1,
+        "text": "jo li.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 25,
+        "direction": 0,
+        "text": "jo li.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 25,
+        "direction": 1,
+        "text": "jo li.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 26,
+        "direction": 0,
+        "text": "jo li.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 26,
+        "direction": 1,
+        "text": "jo li.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 27,
+        "direction": 0,
+        "text": "jo li li li li li seme seme li li li seme ",
+        "tokens": 24,
+        "stop": "length",
+        "correct": false
+      },
+      {
+        "pair": 27,
+        "direction": 1,
+        "text": "jo li li li li li seme seme li li li seme ",
+        "tokens": 24,
+        "stop": "length",
+        "correct": false
+      },
+      {
+        "pair": 28,
+        "direction": 0,
+        "text": "jo li.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 28,
+        "direction": 1,
+        "text": "jo li li li li li seme seme li li li seme ",
+        "tokens": 24,
+        "stop": "length",
+        "correct": false
+      },
+      {
+        "pair": 29,
+        "direction": 0,
+        "text": "jo li li li li li seme seme li li li seme ",
+        "tokens": 24,
+        "stop": "length",
+        "correct": false
+      },
+      {
+        "pair": 29,
+        "direction": 1,
+        "text": "jo li li li li li seme seme li li li seme ",
+        "tokens": 24,
+        "stop": "length",
+        "correct": false
+      },
+      {
+        "pair": 30,
+        "direction": 0,
+        "text": "jo li li li li li seme seme li li li seme ",
+        "tokens": 24,
+        "stop": "length",
+        "correct": false
+      },
+      {
+        "pair": 30,
+        "direction": 1,
+        "text": "jo li li li li li seme seme li li li seme ",
+        "tokens": 24,
+        "stop": "length",
+        "correct": false
+      },
+      {
+        "pair": 31,
+        "direction": 0,
+        "text": "jo li li li li li seme seme li li li seme ",
+        "tokens": 24,
+        "stop": "length",
+        "correct": false
+      },
+      {
+        "pair": 31,
+        "direction": 1,
+        "text": "jo li li li li li seme seme li li li seme ",
+        "tokens": 24,
+        "stop": "length",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "seed": 43,
+    "arm": "lesson",
+    "checkpoint_sha256": "91609b700d53aadca963b21c0882bf5b8bef2140080acc12da2690ac6152d8b9",
+    "training": {
+      "mode": "transfer",
+      "seed": 43,
+      "device": "cuda",
+      "torch": "2.0.0+cu118",
+      "parameters": 2982720,
+      "train_examples": 130,
+      "validation_examples": 24,
+      "cumulative_target_tokens": 34692,
+      "run_seconds": 4.3308203999999995,
+      "run_target_tokens_s": 8010.491499485872,
+      "start_step": 0,
+      "lr": 0.0007071067811865475,
+      "grad_norm": 1.4224114418029785,
+      "logs": [
+        {
+          "step": 0,
+          "train_nll": 6.1986067708220105,
+          "held_author_nll": 6.169835151158846
+        },
+        {
+          "step": 25,
+          "train_nll": 2.1925062828369684,
+          "held_author_nll": 3.473259760783269
+        },
+        {
+          "step": 50,
+          "train_nll": 1.730023859190495,
+          "held_author_nll": 3.054411274653215
+        },
+        {
+          "step": 75,
+          "train_nll": 1.3152501387354103,
+          "held_author_nll": 2.744151597756606
+        },
+        {
+          "step": 100,
+          "train_nll": 0.7358424905571467,
+          "held_author_nll": 2.6148986651347235
+        }
+      ],
+      "samples": [
+        {
+          "prompt": "akesi li",
+          "text": " li jo e ilo. jan li li jo e ilo. jan seme li jo li",
+          "tokens": 32,
+          "stop": "length"
+        },
+        {
+          "prompt": "toki!",
+          "text": " li li tawa ilo. jan li li jo e ilo. jan seme li jan e",
+          "tokens": 32,
+          "stop": "length"
+        },
+        {
+          "prompt": "jan Seli li jo e ilo. jan Pona li jo e len. jan seme li jo e ilo?\n",
+          "text": "jan Seli.",
+          "tokens": 4,
+          "stop": "eos"
+        }
+      ],
+      "names": "bound",
+      "fixed_train_shape": true,
+      "allocated_peak_MiB": 183.90087890625,
+      "reserved_peak_MiB": 232.0,
+      "wddm_dedicated_sample_peak_MiB": 324.6875,
+      "wddm_samples": 19
+    },
+    "old": {
+      "n": 16,
+      "correct": 0,
+      "all_renamed_pair_correct": 0,
+      "pairs": 8,
+      "eos": 0,
+      "loop": 0,
+      "completion_tokens_per_s": 142.1760676580362,
+      "rows": [
+        {
+          "prompt": "jan Meli li jo e lipu. jan Telo li jo e kili. jan seme li jo e lipu?\n",
+          "answer": "jan Meli.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "lipu",
+          "text": "tawa li li tawa tawa tawa li tawa li li li tawa ",
+          "tokens": 24,
+          "stop": "length",
+          "seconds": 0.1764707000000001,
+          "correct": false
+        },
+        {
+          "prompt": "jan Meli li jo e lipu. jan Telo li jo e kili. jan seme li jo e kili?\n",
+          "answer": "jan Telo.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "kili",
+          "text": "jan li li tawa tawa jan li tawa li li li jan ",
+          "tokens": 24,
+          "stop": "length",
+          "seconds": 0.1709195000000001,
+          "correct": false
+        },
+        {
+          "prompt": "jan Meli li jo e kili. jan Telo li jo e lipu. jan seme li jo e kili?\n",
+          "answer": "jan Meli.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "kili",
+          "text": "jan li li tawa tawa tawa li tawa li li li jan ",
+          "tokens": 24,
+          "stop": "length",
+          "seconds": 0.16672980000000015,
+          "correct": false
+        },
+        {
+          "prompt": "jan Meli li jo e kili. jan Telo li jo e lipu. jan seme li jo e lipu?\n",
+          "answer": "jan Telo.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "lipu",
+          "text": "tawa li li li li tawa tawa tawa li li li tawa ",
+          "tokens": 24,
+          "stop": "length",
+          "seconds": 0.1651378000000001,
+          "correct": false
+        },
+        {
+          "prompt": "jan Telo li jo e lipu. jan Meli li jo e kili. jan seme li jo e lipu?\n",
+          "answer": "jan Telo.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "lipu",
+          "text": "tawa li li tawa tawa tawa li tawa li li li tawa ",
+          "tokens": 24,
+          "stop": "length",
+          "seconds": 0.16841719999999993,
+          "correct": false
+        },
+        {
+          "prompt": "jan Telo li jo e lipu. jan Meli li jo e kili. jan seme li jo e kili?\n",
+          "answer": "jan Meli.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "kili",
+          "text": "jan li li tawa tawa jan li tawa li li li jan ",
+          "tokens": 24,
+          "stop": "length",
+          "seconds": 0.1706004000000001,
+          "correct": false
+        },
+        {
+          "prompt": "jan Telo li jo e kili. jan Meli li jo e lipu. jan seme li jo e kili?\n",
+          "answer": "jan Telo.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "kili",
+          "text": "jan li li tawa tawa tawa li tawa li li li jan ",
+          "tokens": 24,
+          "stop": "length",
+          "seconds": 0.16939910000000014,
+          "correct": false
+        },
+        {
+          "prompt": "jan Telo li jo e kili. jan Meli li jo e lipu. jan seme li jo e lipu?\n",
+          "answer": "jan Meli.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "lipu",
+          "text": "tawa li li li li tawa tawa tawa li li li tawa ",
+          "tokens": 24,
+          "stop": "length",
+          "seconds": 0.1676167999999998,
+          "correct": false
+        },
+        {
+          "prompt": "jan Meli li jo e lipu. jan Telo li jo e kili. jan Meli li pana e lipu tawa jan Telo. jan seme li jo e lipu?\n",
+          "answer": "jan Telo.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "lipu",
+          "text": "tawa li li li li tawa li tawa li li li tawa ",
+          "tokens": 24,
+          "stop": "length",
+          "seconds": 0.17324779999999995,
+          "correct": false
+        },
+        {
+          "prompt": "jan Meli li jo e lipu. jan Telo li jo e kili. jan Meli li pana e lipu tawa jan Telo. jan seme li jo e kili?\n",
+          "answer": "jan Telo.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "kili",
+          "text": "jan li li li tawa tawa li tawa li li li tawa ",
+          "tokens": 24,
+          "stop": "length",
+          "seconds": 0.1653213,
+          "correct": false
+        },
+        {
+          "prompt": "jan Meli li jo e kili. jan Telo li jo e lipu. jan Meli li pana e kili tawa jan Telo. jan seme li jo e kili?\n",
+          "answer": "jan Telo.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "kili",
+          "text": "jan li li li tawa tawa li tawa jan li li tawa ",
+          "tokens": 24,
+          "stop": "length",
+          "seconds": 0.16709260000000015,
+          "correct": false
+        },
+        {
+          "prompt": "jan Meli li jo e kili. jan Telo li jo e lipu. jan Meli li pana e kili tawa jan Telo. jan seme li jo e lipu?\n",
+          "answer": "jan Telo.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "lipu",
+          "text": "tawa li li li li tawa li tawa li li li tawa ",
+          "tokens": 24,
+          "stop": "length",
+          "seconds": 0.16819349999999966,
+          "correct": false
+        },
+        {
+          "prompt": "jan Telo li jo e lipu. jan Meli li jo e kili. jan Telo li pana e lipu tawa jan Meli. jan seme li jo e lipu?\n",
+          "answer": "jan Meli.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "lipu",
+          "text": "tawa li li li li tawa li tawa li li li tawa ",
+          "tokens": 24,
+          "stop": "length",
+          "seconds": 0.1681281999999995,
+          "correct": false
+        },
+        {
+          "prompt": "jan Telo li jo e lipu. jan Meli li jo e kili. jan Telo li pana e lipu tawa jan Meli. jan seme li jo e kili?\n",
+          "answer": "jan Meli.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "kili",
+          "text": "jan li li li tawa tawa li tawa li li li tawa ",
+          "tokens": 24,
+          "stop": "length",
+          "seconds": 0.1656196999999997,
+          "correct": false
+        },
+        {
+          "prompt": "jan Telo li jo e kili. jan Meli li jo e lipu. jan Telo li pana e kili tawa jan Meli. jan seme li jo e kili?\n",
+          "answer": "jan Meli.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "kili",
+          "text": "jan li li li tawa tawa li tawa jan li li tawa ",
+          "tokens": 24,
+          "stop": "length",
+          "seconds": 0.16668030000000034,
+          "correct": false
+        },
+        {
+          "prompt": "jan Telo li jo e kili. jan Meli li jo e lipu. jan Telo li pana e kili tawa jan Meli. jan seme li jo e lipu?\n",
+          "answer": "jan Meli.",
+          "choices": [
+            "jan Meli.",
+            "jan Telo."
+          ],
+          "item": "lipu",
+          "text": "tawa li li li li tawa li tawa li li li tawa ",
+          "tokens": 24,
+          "stop": "length",
+          "seconds": 0.17130180000000017,
+          "correct": false
+        }
+      ],
+      "names": "bound",
+      "reverse_slots": false
+    },
+    "counts": {
+      "correct": 32,
+      "asks_event_1": 16,
+      "valid_name": 64,
+      "stop_eos": 64,
+      "baseline_first_person": 32,
+      "baseline_second_person": 32,
+      "baseline_last_name": 32,
+      "baseline_last_recipient": 48,
+      "pair_correct": 0,
+      "asks_event_2": 16
+    },
+    "outputs": [
+      {
+        "pair": 0,
+        "direction": 0,
+        "text": "jan Meli.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 0,
+        "direction": 1,
+        "text": "jan Meli.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 1,
+        "direction": 0,
+        "text": "jan Meli.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 1,
+        "direction": 1,
+        "text": "jan Meli.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 2,
+        "direction": 0,
+        "text": "jan Meli.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 2,
+        "direction": 1,
+        "text": "jan Meli.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 3,
+        "direction": 0,
+        "text": "jan Meli.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 3,
+        "direction": 1,
+        "text": "jan Meli.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 4,
+        "direction": 0,
+        "text": "jan Meli.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 4,
+        "direction": 1,
+        "text": "jan Meli.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 5,
+        "direction": 0,
+        "text": "jan Meli.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 5,
+        "direction": 1,
+        "text": "jan Meli.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 6,
+        "direction": 0,
+        "text": "jan Meli.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 6,
+        "direction": 1,
+        "text": "jan Meli.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 7,
+        "direction": 0,
+        "text": "jan Meli.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 7,
+        "direction": 1,
+        "text": "jan Meli.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 8,
+        "direction": 0,
+        "text": "jan Meli.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 8,
+        "direction": 1,
+        "text": "jan Meli.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 9,
+        "direction": 0,
+        "text": "jan Meli.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 9,
+        "direction": 1,
+        "text": "jan Meli.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 10,
+        "direction": 0,
+        "text": "jan Meli.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 10,
+        "direction": 1,
+        "text": "jan Meli.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 11,
+        "direction": 0,
+        "text": "jan Meli.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 11,
+        "direction": 1,
+        "text": "jan Meli.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 12,
+        "direction": 0,
+        "text": "jan Meli.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 12,
+        "direction": 1,
+        "text": "jan Meli.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 13,
+        "direction": 0,
+        "text": "jan Meli.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 13,
+        "direction": 1,
+        "text": "jan Meli.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 14,
+        "direction": 0,
+        "text": "jan Meli.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 14,
+        "direction": 1,
+        "text": "jan Meli.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 15,
+        "direction": 0,
+        "text": "jan Meli.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 15,
+        "direction": 1,
+        "text": "jan Meli.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 16,
+        "direction": 0,
+        "text": "jan Meli.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 16,
+        "direction": 1,
+        "text": "jan Meli.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 17,
+        "direction": 0,
+        "text": "jan Meli.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 17,
+        "direction": 1,
+        "text": "jan Meli.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 18,
+        "direction": 0,
+        "text": "jan Meli.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 18,
+        "direction": 1,
+        "text": "jan Meli.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 19,
+        "direction": 0,
+        "text": "jan Meli.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 19,
+        "direction": 1,
+        "text": "jan Meli.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 20,
+        "direction": 0,
+        "text": "jan Meli.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 20,
+        "direction": 1,
+        "text": "jan Meli.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 21,
+        "direction": 0,
+        "text": "jan Meli.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 21,
+        "direction": 1,
+        "text": "jan Meli.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 22,
+        "direction": 0,
+        "text": "jan Meli.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 22,
+        "direction": 1,
+        "text": "jan Meli.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 23,
+        "direction": 0,
+        "text": "jan Meli.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 23,
+        "direction": 1,
+        "text": "jan Meli.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 24,
+        "direction": 0,
+        "text": "jan Meli.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 24,
+        "direction": 1,
+        "text": "jan Meli.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 25,
+        "direction": 0,
+        "text": "jan Meli.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 25,
+        "direction": 1,
+        "text": "jan Meli.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 26,
+        "direction": 0,
+        "text": "jan Meli.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 26,
+        "direction": 1,
+        "text": "jan Meli.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 27,
+        "direction": 0,
+        "text": "jan Meli.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 27,
+        "direction": 1,
+        "text": "jan Meli.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 28,
+        "direction": 0,
+        "text": "jan Meli.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 28,
+        "direction": 1,
+        "text": "jan Meli.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 29,
+        "direction": 0,
+        "text": "jan Meli.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 29,
+        "direction": 1,
+        "text": "jan Meli.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 30,
+        "direction": 0,
+        "text": "jan Meli.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 30,
+        "direction": 1,
+        "text": "jan Meli.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "pair": 31,
+        "direction": 0,
+        "text": "jan Meli.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "pair": 31,
+        "direction": 1,
+        "text": "jan Meli.",
+        "tokens": 4,
+        "stop": "eos",
+        "correct": false
+      }
+    ]
+  }
+]

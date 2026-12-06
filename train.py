@@ -25,6 +25,11 @@ def datasets(mode):
     tasks = list(worlds(["Seli", "Pona", "Kili"], ["ilo", "len", "poki"]))
     if mode == "fit":
         human, tasks = human[:4], tasks[:4]
+    if mode == "transfer":
+        from transfer_pairs import lessons
+        # Whole pairs of static questions selected independently of the evaluation.
+        kept = [t for i,t in enumerate(tasks) if i//2 % 2 == 0]
+        return human + [t["prompt"] + t["answer"] for t in kept] + lessons(), valid
     return human + [t["prompt"] + t["answer"] for t in tasks], valid
 
 
@@ -84,7 +89,7 @@ def generate(net, prompt, device, limit=32, names="char", reverse_slots=False):
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--mode", choices=["fit", "mix"], default="fit")
+    parser.add_argument("--mode", choices=["fit", "mix", "transfer"], default="fit")
     parser.add_argument("--device", choices=["cpu", "cuda"], default="cpu")
     parser.add_argument("--steps", type=int, default=100, help="total optimizer steps, including restored steps")
     parser.add_argument("--seed", type=int, default=41)
