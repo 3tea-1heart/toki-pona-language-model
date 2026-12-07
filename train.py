@@ -22,6 +22,13 @@ def datasets(mode):
     source = json.loads((ROOT / "data/cc0.json").read_text(encoding="utf-8"))
     valid = [r["text"] for r in source if r["author"] == "hecko"]
     human = [r["text"] for r in source if r["author"] != "hecko"]
+    if mode == "both-questions":
+        from transfer_pairs import question_lessons
+        return question_lessons(), valid
+    if mode in ("pair-fit", "transfer-only"):
+        from transfer_pairs import lessons
+        transfer = lessons()
+        return (transfer[:2] if mode == "pair-fit" else transfer), valid
     tasks = list(worlds(["Seli", "Pona", "Kili"], ["ilo", "len", "poki"]))
     if mode == "fit":
         human, tasks = human[:4], tasks[:4]
@@ -39,11 +46,21 @@ def example(text, names="char"):
     return torch.tensor([BOS] + encode(text, entities) + [EOS], dtype=torch.long)
 
 
-def loss(net, rows, device, fixed_shape=False):
+def prediction_targets(seq, objective):
+    targets = seq[:, 1:]
+    if objective == "full":
+        return targets
+    # QA examples use a newline between question and answer; standalone prose has none.
+    newline = seq[:, :-1] == BYTE_BASE + ord("\n")
+    before_answer = newline.any(dim=1, keepdim=True) & (newline.cumsum(dim=1) == 0)
+    return targets.masked_fill(before_answer, PAD)
+
+
+def loss(net, rows, device, fixed_shape=False, objective="full"):
     seq = pad_sequence(rows, batch_first=True, padding_value=PAD).to(device)
     if fixed_shape:
         seq = F.pad(seq, (0, CONTEXT+1-seq.shape[1]), value=PAD)
-    return F.cross_entropy(net(seq[:, :-1]).transpose(1, 2), seq[:, 1:], ignore_index=PAD)
+    return F.cross_entropy(net(seq[:, :-1]).transpose(1, 2), prediction_targets(seq, objective), ignore_index=PAD)
 
 
 @torch.no_grad()
@@ -89,12 +106,15 @@ def generate(net, prompt, device, limit=32, names="char", reverse_slots=False):
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--mode", choices=["fit", "mix", "transfer"], default="fit")
+    parser.add_argument("--mode", choices=["fit", "mix", "transfer", "pair-fit", "transfer-only", "both-questions"], default="fit")
     parser.add_argument("--device", choices=["cpu", "cuda"], default="cpu")
     parser.add_argument("--steps", type=int, default=100, help="total optimizer steps, including restored steps")
     parser.add_argument("--seed", type=int, default=41)
     parser.add_argument("--out", type=Path, default=Path("runs/fit"))
-    parser.add_argument("--resume", action="store_true")
+    source = parser.add_mutually_exclusive_group()
+    source.add_argument("--resume", action="store_true")
+    source.add_argument("--branch-from", type=Path, help="continue a trusted checkpoint in a new output, optionally changing its objective")
+    parser.add_argument("--objective", choices=["full", "qa-answer"], default="full")
     parser.add_argument("--names", choices=["char", "bound"], default="char")
     parser.add_argument("--fixed-train-shape", action="store_true",
                         help="pad both experiment arms to 128 positions per example")
@@ -123,19 +143,23 @@ def main():
     args.out.mkdir(parents=True, exist_ok=True)
     path = args.out / "last.pt"
     start, seen = 0, 0
-    if args.resume:
-        state = torch.load(path, map_location=device)
+    if path.exists() and not args.resume:
+        raise FileExistsError("use a fresh output directory or --resume")
+    if args.resume or args.branch_from:
+        state = torch.load(path if args.resume else args.branch_from, map_location=device)
         if state["identity"] != identity:
             raise ValueError("checkpoint corpus/config mismatch")
+        if args.resume and state.get("objective", "full") != args.objective:
+            raise ValueError("resume requires the same objective; use --branch-from in a new directory")
         net.load_state_dict(state["net"])
         optimizer.load_state_dict(state["optimizer"])
         start, seen = state["step"], state["seen"]
-    elif path.exists():
-        raise FileExistsError("use a fresh output directory or --resume")
     if args.steps <= start:
         parser.error("total steps must exceed checkpoint step")
     started = time.perf_counter()
     seen_at_start = seen
+    supervised = 0
+    target_counts = [int((prediction_targets(t[None], args.objective) != PAD).sum()) for t in train]
     logs = []
     for step in range(start, args.steps + 1):
         if step == start or step % 25 == 0 or step == args.steps:
@@ -143,23 +167,25 @@ def main():
                          "held_author_nll": evaluate(net, val, device)})
         if step != start and (step % 25 == 0 or step == args.steps):
             tmp = path.with_suffix(".tmp")
-            torch.save(dict(net=net.state_dict(), optimizer=optimizer.state_dict(), identity=identity, names=args.names,
+            torch.save(dict(net=net.state_dict(), optimizer=optimizer.state_dict(), identity=identity, names=args.names, objective=args.objective,
                             step=step, seen=seen), tmp)
             os.replace(tmp, path)
         if step == args.steps:
             break
         rng = random.Random(args.seed + step)
-        batch = rng.choices(train, k=8)
+        indices = rng.choices(range(len(train)), k=8)
+        batch = [train[i] for i in indices]
         lr = 0.001 * min(1, (step+1)/5) / math.sqrt(max(1, (step+1)/50))
         optimizer.param_groups[0]["lr"] = lr
         optimizer.zero_grad(set_to_none=True)
-        value = loss(net, batch, device, args.fixed_train_shape)
+        value = loss(net, batch, device, args.fixed_train_shape, args.objective)
         value.backward()
         grad = torch.nn.utils.clip_grad_norm_(net.parameters(), 1., error_if_nonfinite=True)
         optimizer.step()
         if meter.peak is not None and meter.peak * 2**20 > 3_000_000_000:
             raise RuntimeError("sampled GPU allocation exceeded the 3 GB experiment budget")
         seen += sum(len(t)-1 for t in batch)
+        supervised += sum(target_counts[i] for i in indices)
     elapsed = time.perf_counter() - started
     samples = [{"prompt": p, **generate(net, p, device, names=args.names)} for p in
                ["akesi li", "toki!", "jan Seli li jo e ilo. jan Pona li jo e len. jan seme li jo e ilo?\n"]]
@@ -168,7 +194,8 @@ def main():
                   validation_examples=len(val), cumulative_target_tokens=seen,
                   run_seconds=elapsed, run_target_tokens_s=(seen-seen_at_start)/elapsed,
                   start_step=start, lr=lr, grad_norm=float(grad), logs=logs, samples=samples)
-    report.update(names=args.names, fixed_train_shape=args.fixed_train_shape)
+    report.update(names=args.names, fixed_train_shape=args.fixed_train_shape, objective=args.objective,
+                  run_supervised_targets=supervised)
     if device.type == "cuda":
         report.update(allocated_peak_MiB=torch.cuda.max_memory_allocated()/2**20,
                       reserved_peak_MiB=torch.cuda.max_memory_reserved()/2**20)

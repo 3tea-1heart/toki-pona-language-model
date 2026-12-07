@@ -30,9 +30,25 @@ def pairs(names, objects):
         yield pair
 
 
-def lessons():
+def lesson_rows():
     groups = []
     for other in ("len", "poki"):
         groups.extend(pairs(["Seli", "Pona", "Kili"], ["ilo", other]))
     chosen = random.Random(731).sample(groups, 18)
-    return [r["prompt"]+r["answer"] for group in chosen for r in group]
+    return [r for group in chosen for r in group]
+
+
+def lessons():
+    return [r["prompt"]+r["answer"] for r in lesson_rows()]
+
+
+def question_lessons():
+    """Ask about both objects in each original training story, in adjacent rows."""
+    docs = []
+    for r in lesson_rows():
+        story, question = r["prompt"].rsplit("jan seme li jo e ", 1)
+        assert question == r["item"] + "?\n"
+        _, other_item, owner = r["events"][1-r["query"]]
+        docs.extend((r["prompt"]+r["answer"],
+                     f"{story}jan seme li jo e {other_item}?\njan {owner}."))
+    return docs

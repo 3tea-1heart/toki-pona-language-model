@@ -1,0 +1,1647 @@
+[
+  {
+    "arm": "control",
+    "seed": 41,
+    "sha256": "4c63f890a6982be70b97f4fb5e1cf93e874505a92b17d9b7fdbe1f9946698242",
+    "step": 100,
+    "parent": null,
+    "train": {
+      "mode": "mix",
+      "seed": 41,
+      "device": "cuda",
+      "torch": "2.0.0+cu118",
+      "parameters": 2982720,
+      "train_examples": 130,
+      "validation_examples": 24,
+      "cumulative_target_tokens": 26889,
+      "run_seconds": 3.9245622000000004,
+      "run_target_tokens_s": 6851.4648589338185,
+      "start_step": 0,
+      "lr": 0.0007071067811865475,
+      "grad_norm": 1.1226060390472412,
+      "logs": [
+        {
+          "step": 0,
+          "train_nll": 6.364614883267402,
+          "held_author_nll": 6.408095766030825
+        },
+        {
+          "step": 25,
+          "train_nll": 2.1954206679534733,
+          "held_author_nll": 3.455614692889727
+        },
+        {
+          "step": 50,
+          "train_nll": 1.0430309949690724,
+          "held_author_nll": 2.832072704113447
+        },
+        {
+          "step": 75,
+          "train_nll": 0.7431056768040216,
+          "held_author_nll": 2.6401563648994153
+        },
+        {
+          "step": 100,
+          "train_nll": 0.6645848420958576,
+          "held_author_nll": 2.5706326223336733
+        }
+      ],
+      "samples": [
+        {
+          "prompt": "akesi li",
+          "text": " li ni li li pona ni li li ni li li jan seme li jo e",
+          "tokens": 32,
+          "stop": "length"
+        },
+        {
+          "prompt": "toki!",
+          "text": " li li e pona li ni li li ni li li jan seme li jo e",
+          "tokens": 32,
+          "stop": "length"
+        },
+        {
+          "prompt": "jan Seli li jo e ilo. jan Pona li jo e len. jan seme li jo e ilo?\n",
+          "text": "jan Pona.",
+          "tokens": 4,
+          "stop": "eos"
+        }
+      ],
+      "names": "bound",
+      "fixed_train_shape": true,
+      "allocated_peak_MiB": 183.90087890625,
+      "reserved_peak_MiB": 232.0,
+      "wddm_dedicated_sample_peak_MiB": 324.6875,
+      "wddm_samples": 17
+    },
+    "old16": 4,
+    "dev64": {
+      "correct": 0,
+      "asks_event_1": 0,
+      "valid_name": 0,
+      "stop_loop": 64,
+      "baseline_first_person": 32,
+      "baseline_second_person": 32,
+      "baseline_last_name": 32,
+      "baseline_last_recipient": 48,
+      "pair_correct": 0,
+      "asks_event_2": 0
+    },
+    "metrics": {
+      "lesson36_normal": {
+        "correct": 18,
+        "pairs_correct": 0,
+        "sign_flips": 0,
+        "median_abs_gap": 0.27679937332868576,
+        "median_abs_pair_change": 0.011527810245752335,
+        "mean_aligned_pair_change": -0.006661219729317559,
+        "pairs_shift_toward_gold": 6
+      },
+      "lesson36_reverse": {
+        "correct": 18,
+        "pairs_correct": 0,
+        "sign_flips": 0,
+        "median_abs_gap": 0.27566227316856384,
+        "median_abs_pair_change": 0.011531200259923935,
+        "mean_aligned_pair_change": -0.006654224461979336,
+        "pairs_shift_toward_gold": 6
+      },
+      "dev64_normal": {
+        "correct": 32,
+        "pairs_correct": 0,
+        "sign_flips": 0,
+        "median_abs_gap": 0.2682664170861244,
+        "median_abs_pair_change": 0.007400047034025192,
+        "mean_aligned_pair_change": -0.004216468660160899,
+        "pairs_shift_toward_gold": 16
+      },
+      "dev64_reverse": {
+        "correct": 32,
+        "pairs_correct": 0,
+        "sign_flips": 0,
+        "median_abs_gap": 0.2682664170861244,
+        "median_abs_pair_change": 0.007400047034025192,
+        "mean_aligned_pair_change": -0.004216468660160899,
+        "pairs_shift_toward_gold": 16
+      }
+    }
+  },
+  {
+    "arm": "lesson",
+    "seed": 41,
+    "sha256": "da59de55ab1cdf19c9c975468d02c3923c7f4d7e23ab63e6fcde617a067b155d",
+    "step": 100,
+    "parent": null,
+    "train": {
+      "mode": "transfer",
+      "seed": 41,
+      "device": "cuda",
+      "torch": "2.0.0+cu118",
+      "parameters": 2982720,
+      "train_examples": 130,
+      "validation_examples": 24,
+      "cumulative_target_tokens": 34737,
+      "run_seconds": 4.0550497,
+      "run_target_tokens_s": 8566.35616574564,
+      "start_step": 0,
+      "lr": 0.0007071067811865475,
+      "grad_norm": 0.9293261766433716,
+      "logs": [
+        {
+          "step": 0,
+          "train_nll": 6.3913850746936065,
+          "held_author_nll": 6.408095766030825
+        },
+        {
+          "step": 25,
+          "train_nll": 2.687883253895801,
+          "held_author_nll": 3.525972508925658
+        },
+        {
+          "step": 50,
+          "train_nll": 1.6206484743663485,
+          "held_author_nll": 3.0326262909632464
+        },
+        {
+          "step": 75,
+          "train_nll": 0.9003753572941251,
+          "held_author_nll": 2.7961476596502157
+        },
+        {
+          "step": 100,
+          "train_nll": 0.6391519988315613,
+          "held_author_nll": 2.593412474485544
+        }
+      ],
+      "samples": [
+        {
+          "prompt": "akesi li",
+          "text": " li li e li li li li li e e e e e li e e",
+          "tokens": 32,
+          "stop": "length"
+        },
+        {
+          "prompt": "toki!",
+          "text": " li li e e  lon. jan li li jo e ilo tawa jan li pana",
+          "tokens": 32,
+          "stop": "length"
+        },
+        {
+          "prompt": "jan Seli li jo e ilo. jan Pona li jo e len. jan seme li jo e ilo?\n",
+          "text": "jan Seli.",
+          "tokens": 4,
+          "stop": "eos"
+        }
+      ],
+      "names": "bound",
+      "fixed_train_shape": true,
+      "allocated_peak_MiB": 183.90087890625,
+      "reserved_peak_MiB": 232.0,
+      "wddm_dedicated_sample_peak_MiB": 324.6875,
+      "wddm_samples": 18
+    },
+    "old16": 0,
+    "dev64": {
+      "correct": 32,
+      "asks_event_1": 16,
+      "valid_name": 64,
+      "stop_eos": 64,
+      "baseline_first_person": 32,
+      "baseline_second_person": 32,
+      "baseline_last_name": 32,
+      "baseline_last_recipient": 48,
+      "pair_correct": 0,
+      "asks_event_2": 16
+    },
+    "metrics": {
+      "lesson36_normal": {
+        "correct": 18,
+        "pairs_correct": 0,
+        "sign_flips": 0,
+        "median_abs_gap": 0.21286782249808311,
+        "median_abs_pair_change": 0.0006469227373600006,
+        "mean_aligned_pair_change": 0.0011762285398112403,
+        "pairs_shift_toward_gold": 18
+      },
+      "lesson36_reverse": {
+        "correct": 18,
+        "pairs_correct": 0,
+        "sign_flips": 0,
+        "median_abs_gap": 0.21372836083173752,
+        "median_abs_pair_change": 0.0006473585963249207,
+        "mean_aligned_pair_change": 0.0011621732264757156,
+        "pairs_shift_toward_gold": 18
+      },
+      "dev64_normal": {
+        "correct": 32,
+        "pairs_correct": 0,
+        "sign_flips": 0,
+        "median_abs_gap": 0.223542258143425,
+        "median_abs_pair_change": 0.001390606164932251,
+        "mean_aligned_pair_change": 0.001446944079361856,
+        "pairs_shift_toward_gold": 32
+      },
+      "dev64_reverse": {
+        "correct": 32,
+        "pairs_correct": 0,
+        "sign_flips": 0,
+        "median_abs_gap": 0.223542258143425,
+        "median_abs_pair_change": 0.001390606164932251,
+        "mean_aligned_pair_change": 0.001446944079361856,
+        "pairs_shift_toward_gold": 32
+      }
+    }
+  },
+  {
+    "arm": "full",
+    "seed": 41,
+    "sha256": "b76ba0d53573f391e32ad2635a276b6da4bb4df44c06da8437fab759aa3c013b",
+    "step": 300,
+    "parent": "da59de55ab1cdf19c9c975468d02c3923c7f4d7e23ab63e6fcde617a067b155d",
+    "train": {
+      "mode": "transfer",
+      "seed": 41,
+      "device": "cuda",
+      "torch": "2.0.0+cu118",
+      "parameters": 2982720,
+      "train_examples": 130,
+      "validation_examples": 24,
+      "cumulative_target_tokens": 104060,
+      "run_seconds": 7.8361085,
+      "run_target_tokens_s": 8846.610533787274,
+      "start_step": 100,
+      "lr": 0.0004082482904638631,
+      "grad_norm": 1.0453177690505981,
+      "logs": [
+        {
+          "step": 100,
+          "train_nll": 0.6391520025681303,
+          "held_author_nll": 2.593412474485544
+        },
+        {
+          "step": 125,
+          "train_nll": 0.5437648482123126,
+          "held_author_nll": 2.6500317142559933
+        },
+        {
+          "step": 150,
+          "train_nll": 0.5107815332107001,
+          "held_author_nll": 2.715182749124674
+        },
+        {
+          "step": 175,
+          "train_nll": 0.4742549946344228,
+          "held_author_nll": 2.67447071992434
+        },
+        {
+          "step": 200,
+          "train_nll": 0.43622229031336063,
+          "held_author_nll": 2.853033024072647
+        },
+        {
+          "step": 225,
+          "train_nll": 0.4075586624052094,
+          "held_author_nll": 2.884180824114726
+        },
+        {
+          "step": 250,
+          "train_nll": 0.39744629426822,
+          "held_author_nll": 3.016921140597417
+        },
+        {
+          "step": 275,
+          "train_nll": 0.3550794167913503,
+          "held_author_nll": 2.9723149973612566
+        },
+        {
+          "step": 300,
+          "train_nll": 0.3315537170119723,
+          "held_author_nll": 3.0186434401915623
+        }
+      ],
+      "samples": [
+        {
+          "prompt": "akesi li",
+          "text": " lon tawa mi.",
+          "tokens": 7,
+          "stop": "eos"
+        },
+        {
+          "prompt": "toki!",
+          "text": "niMeiili li ala pona ala li pona li pona pona pi li pona li",
+          "tokens": 32,
+          "stop": "length"
+        },
+        {
+          "prompt": "jan Seli li jo e ilo. jan Pona li jo e len. jan seme li jo e ilo?\n",
+          "text": "jan Seli.",
+          "tokens": 4,
+          "stop": "eos"
+        }
+      ],
+      "names": "bound",
+      "fixed_train_shape": true,
+      "objective": "full",
+      "run_supervised_targets": 69323,
+      "allocated_peak_MiB": 218.08935546875,
+      "reserved_peak_MiB": 260.0,
+      "wddm_dedicated_sample_peak_MiB": 352.6875,
+      "wddm_samples": 32
+    },
+    "old16": 0,
+    "dev64": {
+      "correct": 32,
+      "asks_event_1": 16,
+      "valid_name": 64,
+      "stop_eos": 64,
+      "baseline_first_person": 32,
+      "baseline_second_person": 32,
+      "baseline_last_name": 32,
+      "baseline_last_recipient": 48,
+      "pair_correct": 0,
+      "asks_event_2": 16
+    },
+    "metrics": {
+      "lesson36_normal": {
+        "correct": 18,
+        "pairs_correct": 0,
+        "sign_flips": 0,
+        "median_abs_gap": 0.6273376304889098,
+        "median_abs_pair_change": 0.1968132343608886,
+        "mean_aligned_pair_change": 0.14991194071869055,
+        "pairs_shift_toward_gold": 18
+      },
+      "lesson36_reverse": {
+        "correct": 18,
+        "pairs_correct": 0,
+        "sign_flips": 0,
+        "median_abs_gap": 0.6710228540468961,
+        "median_abs_pair_change": 0.19579794420860708,
+        "mean_aligned_pair_change": 0.1515833036844722,
+        "pairs_shift_toward_gold": 18
+      },
+      "dev64_normal": {
+        "correct": 32,
+        "pairs_correct": 0,
+        "sign_flips": 0,
+        "median_abs_gap": 0.6757898553041741,
+        "median_abs_pair_change": 0.12117419030983001,
+        "mean_aligned_pair_change": 0.12089311284944415,
+        "pairs_shift_toward_gold": 32
+      },
+      "dev64_reverse": {
+        "correct": 32,
+        "pairs_correct": 0,
+        "sign_flips": 0,
+        "median_abs_gap": 0.6757898553041741,
+        "median_abs_pair_change": 0.12117419030983001,
+        "mean_aligned_pair_change": 0.12089311284944415,
+        "pairs_shift_toward_gold": 32
+      }
+    }
+  },
+  {
+    "arm": "qa-answer",
+    "seed": 41,
+    "sha256": "d55b9b7ac180dd4695e86313355754f8b700f87a768907fca6bd04b1268c66b7",
+    "step": 300,
+    "parent": "da59de55ab1cdf19c9c975468d02c3923c7f4d7e23ab63e6fcde617a067b155d",
+    "train": {
+      "mode": "transfer",
+      "seed": 41,
+      "device": "cuda",
+      "torch": "2.0.0+cu118",
+      "parameters": 2982720,
+      "train_examples": 130,
+      "validation_examples": 24,
+      "cumulative_target_tokens": 104060,
+      "run_seconds": 8.1403436,
+      "run_target_tokens_s": 8515.979595750725,
+      "start_step": 100,
+      "lr": 0.0004082482904638631,
+      "grad_norm": 2.5355679988861084,
+      "logs": [
+        {
+          "step": 100,
+          "train_nll": 0.6391519988315613,
+          "held_author_nll": 2.593412561600025
+        },
+        {
+          "step": 125,
+          "train_nll": 1.3124895852480418,
+          "held_author_nll": 2.5525921280567463
+        },
+        {
+          "step": 150,
+          "train_nll": 1.2115109920714013,
+          "held_author_nll": 2.604933404005491
+        },
+        {
+          "step": 175,
+          "train_nll": 1.2808150654696824,
+          "held_author_nll": 2.670544829276892
+        },
+        {
+          "step": 200,
+          "train_nll": 1.3644730234400884,
+          "held_author_nll": 2.7482019218114706
+        },
+        {
+          "step": 225,
+          "train_nll": 1.4696758691052294,
+          "held_author_nll": 2.7956833082896013
+        },
+        {
+          "step": 250,
+          "train_nll": 1.4723248240996554,
+          "held_author_nll": 2.9312141821934627
+        },
+        {
+          "step": 275,
+          "train_nll": 1.6948202337628482,
+          "held_author_nll": 2.9823826817365795
+        },
+        {
+          "step": 300,
+          "train_nll": 1.6263619833722882,
+          "held_author_nll": 2.9022943652593174
+        }
+      ],
+      "samples": [
+        {
+          "prompt": "akesi li",
+          "text": " suwi tawa mi.",
+          "tokens": 7,
+          "stop": "eos"
+        },
+        {
+          "prompt": "toki!",
+          "text": " mi li jo e sinpin ni?",
+          "tokens": 13,
+          "stop": "eos"
+        },
+        {
+          "prompt": "jan Seli li jo e ilo. jan Pona li jo e len. jan seme li jo e ilo?\n",
+          "text": "jan Seli.",
+          "tokens": 4,
+          "stop": "eos"
+        }
+      ],
+      "names": "bound",
+      "fixed_train_shape": true,
+      "objective": "qa-answer",
+      "run_supervised_targets": 18464,
+      "allocated_peak_MiB": 218.0966796875,
+      "reserved_peak_MiB": 260.0,
+      "wddm_dedicated_sample_peak_MiB": 352.69140625,
+      "wddm_samples": 32
+    },
+    "old16": 4,
+    "dev64": {
+      "correct": 32,
+      "asks_event_1": 16,
+      "valid_name": 64,
+      "stop_eos": 64,
+      "baseline_first_person": 32,
+      "baseline_second_person": 32,
+      "baseline_last_name": 32,
+      "baseline_last_recipient": 48,
+      "pair_correct": 0,
+      "asks_event_2": 16
+    },
+    "metrics": {
+      "lesson36_normal": {
+        "correct": 18,
+        "pairs_correct": 0,
+        "sign_flips": 0,
+        "median_abs_gap": 0.38451184576842934,
+        "median_abs_pair_change": 0.0009419354610145092,
+        "mean_aligned_pair_change": -0.000877427247663339,
+        "pairs_shift_toward_gold": 0
+      },
+      "lesson36_reverse": {
+        "correct": 18,
+        "pairs_correct": 0,
+        "sign_flips": 0,
+        "median_abs_gap": 0.3844229143578559,
+        "median_abs_pair_change": 0.0009132632985711098,
+        "mean_aligned_pair_change": -0.0008639353198102779,
+        "pairs_shift_toward_gold": 0
+      },
+      "dev64_normal": {
+        "correct": 32,
+        "pairs_correct": 0,
+        "sign_flips": 0,
+        "median_abs_gap": 0.37986925279255956,
+        "median_abs_pair_change": 0.0007229449693113565,
+        "mean_aligned_pair_change": -0.000789530407928396,
+        "pairs_shift_toward_gold": 0
+      },
+      "dev64_reverse": {
+        "correct": 32,
+        "pairs_correct": 0,
+        "sign_flips": 0,
+        "median_abs_gap": 0.37986925279255956,
+        "median_abs_pair_change": 0.0007229449693113565,
+        "mean_aligned_pair_change": -0.000789530407928396,
+        "pairs_shift_toward_gold": 0
+      }
+    }
+  },
+  {
+    "arm": "control",
+    "seed": 42,
+    "sha256": "b05284dfdfdfcea75e73ef492b5e0444626d0e01c2378863274001b3de2149d7",
+    "step": 100,
+    "parent": null,
+    "train": {
+      "mode": "mix",
+      "seed": 42,
+      "device": "cuda",
+      "torch": "2.0.0+cu118",
+      "parameters": 2982720,
+      "train_examples": 130,
+      "validation_examples": 24,
+      "cumulative_target_tokens": 26875,
+      "run_seconds": 3.8645594999999995,
+      "run_target_tokens_s": 6954.2207850597215,
+      "start_step": 0,
+      "lr": 0.0007071067811865475,
+      "grad_norm": 0.9414911866188049,
+      "logs": [
+        {
+          "step": 0,
+          "train_nll": 6.247175674632788,
+          "held_author_nll": 6.194833524410541
+        },
+        {
+          "step": 25,
+          "train_nll": 2.047892789814201,
+          "held_author_nll": 3.237775810406758
+        },
+        {
+          "step": 50,
+          "train_nll": 1.0644681033615604,
+          "held_author_nll": 2.8110105299032653
+        },
+        {
+          "step": 75,
+          "train_nll": 0.7308601202250465,
+          "held_author_nll": 2.6290543528703543
+        },
+        {
+          "step": 100,
+          "train_nll": 0.6676421062238075,
+          "held_author_nll": 2.581258517962236
+        }
+      ],
+      "samples": [
+        {
+          "prompt": "akesi li",
+          "text": " li seme seme li seme?",
+          "tokens": 11,
+          "stop": "eos"
+        },
+        {
+          "prompt": "toki!",
+          "text": "jan li li seme li seme?",
+          "tokens": 12,
+          "stop": "eos"
+        },
+        {
+          "prompt": "jan Seli li jo e ilo. jan Pona li jo e len. jan seme li jo e ilo?\n",
+          "text": "jan Pona.",
+          "tokens": 4,
+          "stop": "eos"
+        }
+      ],
+      "names": "bound",
+      "fixed_train_shape": true,
+      "allocated_peak_MiB": 183.90087890625,
+      "reserved_peak_MiB": 232.0,
+      "wddm_dedicated_sample_peak_MiB": 324.6875,
+      "wddm_samples": 16
+    },
+    "old16": 0,
+    "dev64": {
+      "correct": 0,
+      "asks_event_1": 0,
+      "valid_name": 0,
+      "stop_eos": 64,
+      "baseline_first_person": 32,
+      "baseline_second_person": 32,
+      "baseline_last_name": 32,
+      "baseline_last_recipient": 48,
+      "pair_correct": 0,
+      "asks_event_2": 0
+    },
+    "metrics": {
+      "lesson36_normal": {
+        "correct": 18,
+        "pairs_correct": 0,
+        "sign_flips": 0,
+        "median_abs_gap": 0.541627362370491,
+        "median_abs_pair_change": 0.0009583830833435059,
+        "mean_aligned_pair_change": -0.00010664926634894477,
+        "pairs_shift_toward_gold": 6
+      },
+      "lesson36_reverse": {
+        "correct": 18,
+        "pairs_correct": 0,
+        "sign_flips": 0,
+        "median_abs_gap": 0.5409619510173798,
+        "median_abs_pair_change": 0.0009609758853912354,
+        "mean_aligned_pair_change": -7.923940817515056e-05,
+        "pairs_shift_toward_gold": 6
+      },
+      "dev64_normal": {
+        "correct": 32,
+        "pairs_correct": 0,
+        "sign_flips": 0,
+        "median_abs_gap": 0.5403281450271606,
+        "median_abs_pair_change": 0.001250043511390686,
+        "mean_aligned_pair_change": 0.00033258087933063507,
+        "pairs_shift_toward_gold": 16
+      },
+      "dev64_reverse": {
+        "correct": 32,
+        "pairs_correct": 0,
+        "sign_flips": 0,
+        "median_abs_gap": 0.5403281450271606,
+        "median_abs_pair_change": 0.001250043511390686,
+        "mean_aligned_pair_change": 0.00033258087933063507,
+        "pairs_shift_toward_gold": 16
+      }
+    }
+  },
+  {
+    "arm": "lesson",
+    "seed": 42,
+    "sha256": "381393e1f177b1be417501765f56836899125408e0b5dae95d6e1c65c40e0698",
+    "step": 100,
+    "parent": null,
+    "train": {
+      "mode": "transfer",
+      "seed": 42,
+      "device": "cuda",
+      "torch": "2.0.0+cu118",
+      "parameters": 2982720,
+      "train_examples": 130,
+      "validation_examples": 24,
+      "cumulative_target_tokens": 34723,
+      "run_seconds": 3.8785953,
+      "run_target_tokens_s": 8952.467920538138,
+      "start_step": 0,
+      "lr": 0.0007071067811865475,
+      "grad_norm": 0.7188942432403564,
+      "logs": [
+        {
+          "step": 0,
+          "train_nll": 6.278217224042965,
+          "held_author_nll": 6.1948336014380825
+        },
+        {
+          "step": 25,
+          "train_nll": 2.115420237164994,
+          "held_author_nll": 3.313513299593559
+        },
+        {
+          "step": 50,
+          "train_nll": 1.579359424528222,
+          "held_author_nll": 2.9426563762701474
+        },
+        {
+          "step": 75,
+          "train_nll": 0.8469826341630726,
+          "held_author_nll": 2.7830422250124123
+        },
+        {
+          "step": 100,
+          "train_nll": 0.6110022654622554,
+          "held_author_nll": 2.610185851959082
+        }
+      ],
+      "samples": [
+        {
+          "prompt": "akesi li",
+          "text": " li jo e li lon. jan seme li toki. jan seme li jo e ilo",
+          "tokens": 32,
+          "stop": "length"
+        },
+        {
+          "prompt": "toki!",
+          "text": "jan li li jo e ilo. jan  li jo e ilo. jan seme li jo",
+          "tokens": 32,
+          "stop": "length"
+        },
+        {
+          "prompt": "jan Seli li jo e ilo. jan Pona li jo e len. jan seme li jo e ilo?\n",
+          "text": "jan Seli.",
+          "tokens": 4,
+          "stop": "eos"
+        }
+      ],
+      "names": "bound",
+      "fixed_train_shape": true,
+      "allocated_peak_MiB": 183.90087890625,
+      "reserved_peak_MiB": 232.0,
+      "wddm_dedicated_sample_peak_MiB": 324.6875,
+      "wddm_samples": 17
+    },
+    "old16": 1,
+    "dev64": {
+      "correct": 32,
+      "asks_event_1": 16,
+      "valid_name": 64,
+      "stop_eos": 64,
+      "baseline_first_person": 32,
+      "baseline_second_person": 32,
+      "baseline_last_name": 32,
+      "baseline_last_recipient": 48,
+      "pair_correct": 0,
+      "asks_event_2": 16
+    },
+    "metrics": {
+      "lesson36_normal": {
+        "correct": 18,
+        "pairs_correct": 0,
+        "sign_flips": 0,
+        "median_abs_gap": 0.39782201033085585,
+        "median_abs_pair_change": 0.0011751959100365639,
+        "mean_aligned_pair_change": 0.0014364660407106082,
+        "pairs_shift_toward_gold": 16
+      },
+      "lesson36_reverse": {
+        "correct": 18,
+        "pairs_correct": 0,
+        "sign_flips": 0,
+        "median_abs_gap": 0.3972148485481739,
+        "median_abs_pair_change": 0.001188879832625389,
+        "mean_aligned_pair_change": 0.001416573507918252,
+        "pairs_shift_toward_gold": 16
+      },
+      "dev64_normal": {
+        "correct": 32,
+        "pairs_correct": 0,
+        "sign_flips": 0,
+        "median_abs_gap": 0.41247917246073484,
+        "median_abs_pair_change": 0.0006565535441040993,
+        "mean_aligned_pair_change": 0.0005620291922241449,
+        "pairs_shift_toward_gold": 24
+      },
+      "dev64_reverse": {
+        "correct": 32,
+        "pairs_correct": 0,
+        "sign_flips": 0,
+        "median_abs_gap": 0.41247917246073484,
+        "median_abs_pair_change": 0.0006565535441040993,
+        "mean_aligned_pair_change": 0.0005620291922241449,
+        "pairs_shift_toward_gold": 24
+      }
+    }
+  },
+  {
+    "arm": "full",
+    "seed": 42,
+    "sha256": "d582f1e9ae4ee6c40f16a34f22a4b21b547fe97a80bac6fd8d82409de51225a3",
+    "step": 300,
+    "parent": "381393e1f177b1be417501765f56836899125408e0b5dae95d6e1c65c40e0698",
+    "train": {
+      "mode": "transfer",
+      "seed": 42,
+      "device": "cuda",
+      "torch": "2.0.0+cu118",
+      "parameters": 2982720,
+      "train_examples": 130,
+      "validation_examples": 24,
+      "cumulative_target_tokens": 104075,
+      "run_seconds": 7.5093765,
+      "run_target_tokens_s": 9235.387252190645,
+      "start_step": 100,
+      "lr": 0.0004082482904638631,
+      "grad_norm": 1.14125394821167,
+      "logs": [
+        {
+          "step": 100,
+          "train_nll": 0.6110022591355647,
+          "held_author_nll": 2.610185801065885
+        },
+        {
+          "step": 125,
+          "train_nll": 0.5229413345469393,
+          "held_author_nll": 2.609870371451745
+        },
+        {
+          "step": 150,
+          "train_nll": 0.4933127342115421,
+          "held_author_nll": 2.629480117559433
+        },
+        {
+          "step": 175,
+          "train_nll": 0.45887127056359606,
+          "held_author_nll": 2.635715706531818
+        },
+        {
+          "step": 200,
+          "train_nll": 0.420451214519443,
+          "held_author_nll": 2.885027102782176
+        },
+        {
+          "step": 225,
+          "train_nll": 0.39623589033753553,
+          "held_author_nll": 2.8361682094060456
+        },
+        {
+          "step": 250,
+          "train_nll": 0.367349972155937,
+          "held_author_nll": 2.847344920726923
+        },
+        {
+          "step": 275,
+          "train_nll": 0.3377975836462563,
+          "held_author_nll": 2.827804946899414
+        },
+        {
+          "step": 300,
+          "train_nll": 0.30786936476309174,
+          "held_author_nll": 3.015290666085023
+        }
+      ],
+      "samples": [
+        {
+          "prompt": "akesi li",
+          "text": " lon seme tawa mi.",
+          "tokens": 9,
+          "stop": "eos"
+        },
+        {
+          "prompt": "toki!",
+          "text": "jan li jo e poki.",
+          "tokens": 10,
+          "stop": "eos"
+        },
+        {
+          "prompt": "jan Seli li jo e ilo. jan Pona li jo e len. jan seme li jo e ilo?\n",
+          "text": "jan Seli.",
+          "tokens": 4,
+          "stop": "eos"
+        }
+      ],
+      "names": "bound",
+      "fixed_train_shape": true,
+      "objective": "full",
+      "run_supervised_targets": 69352,
+      "allocated_peak_MiB": 218.08935546875,
+      "reserved_peak_MiB": 260.0,
+      "wddm_dedicated_sample_peak_MiB": 352.69140625,
+      "wddm_samples": 30
+    },
+    "old16": 4,
+    "dev64": {
+      "correct": 30,
+      "asks_event_1": 14,
+      "valid_name": 64,
+      "stop_eos": 64,
+      "baseline_first_person": 32,
+      "baseline_second_person": 32,
+      "baseline_last_name": 32,
+      "baseline_last_recipient": 48,
+      "pair_correct": 0,
+      "asks_event_2": 16
+    },
+    "metrics": {
+      "lesson36_normal": {
+        "correct": 18,
+        "pairs_correct": 0,
+        "sign_flips": 0,
+        "median_abs_gap": 0.0957956297788769,
+        "median_abs_pair_change": 0.06577943975571543,
+        "mean_aligned_pair_change": -0.04634824568509228,
+        "pairs_shift_toward_gold": 2
+      },
+      "lesson36_reverse": {
+        "correct": 18,
+        "pairs_correct": 0,
+        "sign_flips": 0,
+        "median_abs_gap": 0.15124277013819665,
+        "median_abs_pair_change": 0.05848787329159677,
+        "mean_aligned_pair_change": -0.042427933606733054,
+        "pairs_shift_toward_gold": 2
+      },
+      "dev64_normal": {
+        "correct": 30,
+        "pairs_correct": 0,
+        "sign_flips": 2,
+        "median_abs_gap": 0.11913605744484812,
+        "median_abs_pair_change": 0.031363449757918715,
+        "mean_aligned_pair_change": -0.03381961058767047,
+        "pairs_shift_toward_gold": 2
+      },
+      "dev64_reverse": {
+        "correct": 30,
+        "pairs_correct": 0,
+        "sign_flips": 2,
+        "median_abs_gap": 0.11913605744484812,
+        "median_abs_pair_change": 0.031363449757918715,
+        "mean_aligned_pair_change": -0.03381961058767047,
+        "pairs_shift_toward_gold": 2
+      }
+    }
+  },
+  {
+    "arm": "qa-answer",
+    "seed": 42,
+    "sha256": "61be91a873dd5aea4ec63e047d0b97ec8e2a85bf09ebb81060e1f28a3fd55a9e",
+    "step": 300,
+    "parent": "381393e1f177b1be417501765f56836899125408e0b5dae95d6e1c65c40e0698",
+    "train": {
+      "mode": "transfer",
+      "seed": 42,
+      "device": "cuda",
+      "torch": "2.0.0+cu118",
+      "parameters": 2982720,
+      "train_examples": 130,
+      "validation_examples": 24,
+      "cumulative_target_tokens": 104075,
+      "run_seconds": 7.638293600000001,
+      "run_target_tokens_s": 9079.514827762054,
+      "start_step": 100,
+      "lr": 0.0004082482904638631,
+      "grad_norm": 3.2245802879333496,
+      "logs": [
+        {
+          "step": 100,
+          "train_nll": 0.6110022613010763,
+          "held_author_nll": 2.6101858038168686
+        },
+        {
+          "step": 125,
+          "train_nll": 0.906473280527925,
+          "held_author_nll": 2.634978304001001
+        },
+        {
+          "step": 150,
+          "train_nll": 1.347963188804905,
+          "held_author_nll": 2.762063728387539
+        },
+        {
+          "step": 175,
+          "train_nll": 0.9683739415471934,
+          "held_author_nll": 2.6152688356546254
+        },
+        {
+          "step": 200,
+          "train_nll": 1.257057164698335,
+          "held_author_nll": 2.6371238612211667
+        },
+        {
+          "step": 225,
+          "train_nll": 1.3901943308481233,
+          "held_author_nll": 2.7723176447244793
+        },
+        {
+          "step": 250,
+          "train_nll": 1.111759832408528,
+          "held_author_nll": 2.8770682146916022
+        },
+        {
+          "step": 275,
+          "train_nll": 1.3792232659705919,
+          "held_author_nll": 2.786130448946586
+        },
+        {
+          "step": 300,
+          "train_nll": 1.5716094737167563,
+          "held_author_nll": 2.8455618450274835
+        }
+      ],
+      "samples": [
+        {
+          "prompt": "akesi li",
+          "text": " musi taso.",
+          "tokens": 5,
+          "stop": "eos"
+        },
+        {
+          "prompt": "toki!",
+          "text": "jan li lon taso li la ni la li pona li ken lukin ni.",
+          "tokens": 28,
+          "stop": "eos"
+        },
+        {
+          "prompt": "jan Seli li jo e ilo. jan Pona li jo e len. jan seme li jo e ilo?\n",
+          "text": "jan Seli.",
+          "tokens": 4,
+          "stop": "eos"
+        }
+      ],
+      "names": "bound",
+      "fixed_train_shape": true,
+      "objective": "qa-answer",
+      "run_supervised_targets": 18493,
+      "allocated_peak_MiB": 218.0966796875,
+      "reserved_peak_MiB": 260.0,
+      "wddm_dedicated_sample_peak_MiB": 352.6875,
+      "wddm_samples": 31
+    },
+    "old16": 8,
+    "dev64": {
+      "correct": 32,
+      "asks_event_1": 16,
+      "valid_name": 64,
+      "stop_eos": 64,
+      "baseline_first_person": 32,
+      "baseline_second_person": 32,
+      "baseline_last_name": 32,
+      "baseline_last_recipient": 48,
+      "pair_correct": 0,
+      "asks_event_2": 16
+    },
+    "metrics": {
+      "lesson36_normal": {
+        "correct": 18,
+        "pairs_correct": 0,
+        "sign_flips": 0,
+        "median_abs_gap": 0.30885246850084513,
+        "median_abs_pair_change": 0.0008258797461166978,
+        "mean_aligned_pair_change": -0.0002424718372316824,
+        "pairs_shift_toward_gold": 6
+      },
+      "lesson36_reverse": {
+        "correct": 18,
+        "pairs_correct": 0,
+        "sign_flips": 0,
+        "median_abs_gap": 0.30817847105208784,
+        "median_abs_pair_change": 0.000841079861856997,
+        "mean_aligned_pair_change": -0.0002533722694756256,
+        "pairs_shift_toward_gold": 6
+      },
+      "dev64_normal": {
+        "correct": 32,
+        "pairs_correct": 0,
+        "sign_flips": 0,
+        "median_abs_gap": 0.31022379000205547,
+        "median_abs_pair_change": 0.0008148546330630779,
+        "mean_aligned_pair_change": -2.624229819048196e-05,
+        "pairs_shift_toward_gold": 16
+      },
+      "dev64_reverse": {
+        "correct": 32,
+        "pairs_correct": 0,
+        "sign_flips": 0,
+        "median_abs_gap": 0.31022379000205547,
+        "median_abs_pair_change": 0.0008148546330630779,
+        "mean_aligned_pair_change": -2.624229819048196e-05,
+        "pairs_shift_toward_gold": 16
+      }
+    }
+  },
+  {
+    "arm": "control",
+    "seed": 43,
+    "sha256": "cd07f073b4402a17d6c30c7e99df6d76ac4a1de6b1d11285e2e7c0bf032f1773",
+    "step": 100,
+    "parent": null,
+    "train": {
+      "mode": "mix",
+      "seed": 43,
+      "device": "cuda",
+      "torch": "2.0.0+cu118",
+      "parameters": 2982720,
+      "train_examples": 130,
+      "validation_examples": 24,
+      "cumulative_target_tokens": 26880,
+      "run_seconds": 3.8025371,
+      "run_target_tokens_s": 7068.964560529863,
+      "start_step": 0,
+      "lr": 0.0007071067811865475,
+      "grad_norm": 0.7498273849487305,
+      "logs": [
+        {
+          "step": 0,
+          "train_nll": 6.225566890179545,
+          "held_author_nll": 6.169835151158846
+        },
+        {
+          "step": 25,
+          "train_nll": 2.15062744613598,
+          "held_author_nll": 3.3898816246252794
+        },
+        {
+          "step": 50,
+          "train_nll": 1.6356278722223845,
+          "held_author_nll": 3.1292738112119527
+        },
+        {
+          "step": 75,
+          "train_nll": 0.8622332532032134,
+          "held_author_nll": 2.7447786088173207
+        },
+        {
+          "step": 100,
+          "train_nll": 0.7383990808614125,
+          "held_author_nll": 2.634750562447768
+        }
+      ],
+      "samples": [
+        {
+          "prompt": "akesi li",
+          "text": " li li seme li jo seme li li e    jo seme li jo e ",
+          "tokens": 32,
+          "stop": "length"
+        },
+        {
+          "prompt": "toki!",
+          "text": " li li li pona li pona li li  e len.    jo ",
+          "tokens": 32,
+          "stop": "length"
+        },
+        {
+          "prompt": "jan Seli li jo e ilo. jan Pona li jo e len. jan seme li jo e ilo?\n",
+          "text": "jan Pona.",
+          "tokens": 4,
+          "stop": "eos"
+        }
+      ],
+      "names": "bound",
+      "fixed_train_shape": true,
+      "allocated_peak_MiB": 183.90087890625,
+      "reserved_peak_MiB": 232.0,
+      "wddm_dedicated_sample_peak_MiB": 324.69140625,
+      "wddm_samples": 17
+    },
+    "old16": 0,
+    "dev64": {
+      "correct": 0,
+      "asks_event_1": 0,
+      "valid_name": 0,
+      "stop_length": 31,
+      "baseline_first_person": 32,
+      "baseline_second_person": 32,
+      "baseline_last_name": 32,
+      "baseline_last_recipient": 48,
+      "pair_correct": 0,
+      "stop_eos": 33,
+      "asks_event_2": 0
+    },
+    "metrics": {
+      "lesson36_normal": {
+        "correct": 18,
+        "pairs_correct": 0,
+        "sign_flips": 0,
+        "median_abs_gap": 0.15188152343034744,
+        "median_abs_pair_change": 0.002184845507144928,
+        "mean_aligned_pair_change": -0.003595685379372703,
+        "pairs_shift_toward_gold": 0
+      },
+      "lesson36_reverse": {
+        "correct": 18,
+        "pairs_correct": 0,
+        "sign_flips": 0,
+        "median_abs_gap": 0.15480689704418182,
+        "median_abs_pair_change": 0.0021718069911003113,
+        "mean_aligned_pair_change": -0.0036151347060998282,
+        "pairs_shift_toward_gold": 0
+      },
+      "dev64_normal": {
+        "correct": 32,
+        "pairs_correct": 0,
+        "sign_flips": 0,
+        "median_abs_gap": 0.15494711697101593,
+        "median_abs_pair_change": 0.0043345242738723755,
+        "mean_aligned_pair_change": -0.0043500547762960196,
+        "pairs_shift_toward_gold": 0
+      },
+      "dev64_reverse": {
+        "correct": 32,
+        "pairs_correct": 0,
+        "sign_flips": 0,
+        "median_abs_gap": 0.15494711697101593,
+        "median_abs_pair_change": 0.0043345242738723755,
+        "mean_aligned_pair_change": -0.0043500547762960196,
+        "pairs_shift_toward_gold": 0
+      }
+    }
+  },
+  {
+    "arm": "lesson",
+    "seed": 43,
+    "sha256": "91609b700d53aadca963b21c0882bf5b8bef2140080acc12da2690ac6152d8b9",
+    "step": 100,
+    "parent": null,
+    "train": {
+      "mode": "transfer",
+      "seed": 43,
+      "device": "cuda",
+      "torch": "2.0.0+cu118",
+      "parameters": 2982720,
+      "train_examples": 130,
+      "validation_examples": 24,
+      "cumulative_target_tokens": 34692,
+      "run_seconds": 4.3308203999999995,
+      "run_target_tokens_s": 8010.491499485872,
+      "start_step": 0,
+      "lr": 0.0007071067811865475,
+      "grad_norm": 1.4224114418029785,
+      "logs": [
+        {
+          "step": 0,
+          "train_nll": 6.1986067708220105,
+          "held_author_nll": 6.169835151158846
+        },
+        {
+          "step": 25,
+          "train_nll": 2.1925062828369684,
+          "held_author_nll": 3.473259760783269
+        },
+        {
+          "step": 50,
+          "train_nll": 1.730023859190495,
+          "held_author_nll": 3.054411274653215
+        },
+        {
+          "step": 75,
+          "train_nll": 1.3152501387354103,
+          "held_author_nll": 2.744151597756606
+        },
+        {
+          "step": 100,
+          "train_nll": 0.7358424905571467,
+          "held_author_nll": 2.6148986651347235
+        }
+      ],
+      "samples": [
+        {
+          "prompt": "akesi li",
+          "text": " li jo e ilo. jan li li jo e ilo. jan seme li jo li",
+          "tokens": 32,
+          "stop": "length"
+        },
+        {
+          "prompt": "toki!",
+          "text": " li li tawa ilo. jan li li jo e ilo. jan seme li jan e",
+          "tokens": 32,
+          "stop": "length"
+        },
+        {
+          "prompt": "jan Seli li jo e ilo. jan Pona li jo e len. jan seme li jo e ilo?\n",
+          "text": "jan Seli.",
+          "tokens": 4,
+          "stop": "eos"
+        }
+      ],
+      "names": "bound",
+      "fixed_train_shape": true,
+      "allocated_peak_MiB": 183.90087890625,
+      "reserved_peak_MiB": 232.0,
+      "wddm_dedicated_sample_peak_MiB": 324.6875,
+      "wddm_samples": 19
+    },
+    "old16": 0,
+    "dev64": {
+      "correct": 32,
+      "asks_event_1": 16,
+      "valid_name": 64,
+      "stop_eos": 64,
+      "baseline_first_person": 32,
+      "baseline_second_person": 32,
+      "baseline_last_name": 32,
+      "baseline_last_recipient": 48,
+      "pair_correct": 0,
+      "asks_event_2": 16
+    },
+    "metrics": {
+      "lesson36_normal": {
+        "correct": 18,
+        "pairs_correct": 0,
+        "sign_flips": 0,
+        "median_abs_gap": 0.1258540116250515,
+        "median_abs_pair_change": 0.000978320837020874,
+        "mean_aligned_pair_change": -0.0005104682511753506,
+        "pairs_shift_toward_gold": 6
+      },
+      "lesson36_reverse": {
+        "correct": 18,
+        "pairs_correct": 0,
+        "sign_flips": 0,
+        "median_abs_gap": 0.12762395292520523,
+        "median_abs_pair_change": 0.0009486302733421326,
+        "mean_aligned_pair_change": -0.00048189651634958055,
+        "pairs_shift_toward_gold": 6
+      },
+      "dev64_normal": {
+        "correct": 32,
+        "pairs_correct": 0,
+        "sign_flips": 0,
+        "median_abs_gap": 0.12715033814311028,
+        "median_abs_pair_change": 0.0008022971451282501,
+        "mean_aligned_pair_change": -0.00026793545112013817,
+        "pairs_shift_toward_gold": 16
+      },
+      "dev64_reverse": {
+        "correct": 32,
+        "pairs_correct": 0,
+        "sign_flips": 0,
+        "median_abs_gap": 0.12715033814311028,
+        "median_abs_pair_change": 0.0008022971451282501,
+        "mean_aligned_pair_change": -0.00026793545112013817,
+        "pairs_shift_toward_gold": 16
+      }
+    }
+  },
+  {
+    "arm": "full",
+    "seed": 43,
+    "sha256": "ce58080f0f8c250682f5fc3cbffc843c8ee75da710e06cc979f8f3fdea473c77",
+    "step": 300,
+    "parent": "91609b700d53aadca963b21c0882bf5b8bef2140080acc12da2690ac6152d8b9",
+    "train": {
+      "mode": "transfer",
+      "seed": 43,
+      "device": "cuda",
+      "torch": "2.0.0+cu118",
+      "parameters": 2982720,
+      "train_examples": 130,
+      "validation_examples": 24,
+      "cumulative_target_tokens": 104135,
+      "run_seconds": 7.6798568,
+      "run_target_tokens_s": 9042.225891503602,
+      "start_step": 100,
+      "lr": 0.0004082482904638631,
+      "grad_norm": 0.3536466360092163,
+      "logs": [
+        {
+          "step": 100,
+          "train_nll": 0.7358424912365228,
+          "held_author_nll": 2.614898790762975
+        },
+        {
+          "step": 125,
+          "train_nll": 0.5789560893764479,
+          "held_author_nll": 2.5927226813939903
+        },
+        {
+          "step": 150,
+          "train_nll": 0.5234083434246739,
+          "held_author_nll": 2.6178677742297833
+        },
+        {
+          "step": 175,
+          "train_nll": 0.485813562591906,
+          "held_author_nll": 2.696626262939893
+        },
+        {
+          "step": 200,
+          "train_nll": 0.45337096154424406,
+          "held_author_nll": 2.858157063906009
+        },
+        {
+          "step": 225,
+          "train_nll": 0.433936710986089,
+          "held_author_nll": 2.9706287471147683
+        },
+        {
+          "step": 250,
+          "train_nll": 0.4031123032234443,
+          "held_author_nll": 2.9245471798456633
+        },
+        {
+          "step": 275,
+          "train_nll": 0.377984821785802,
+          "held_author_nll": 2.8708828664742985
+        },
+        {
+          "step": 300,
+          "train_nll": 0.3586114851577093,
+          "held_author_nll": 3.054510881809088
+        }
+      ],
+      "samples": [
+        {
+          "prompt": "akesi li",
+          "text": " lon jo e jan li lon lon. aaaaaaaaseme li li e ",
+          "tokens": 32,
+          "stop": "length"
+        },
+        {
+          "prompt": "toki!",
+          "text": " mi toki ala.",
+          "tokens": 7,
+          "stop": "eos"
+        },
+        {
+          "prompt": "jan Seli li jo e ilo. jan Pona li jo e len. jan seme li jo e ilo?\n",
+          "text": "jan Seli.",
+          "tokens": 4,
+          "stop": "eos"
+        }
+      ],
+      "names": "bound",
+      "fixed_train_shape": true,
+      "objective": "full",
+      "run_supervised_targets": 69443,
+      "allocated_peak_MiB": 218.08935546875,
+      "reserved_peak_MiB": 260.0,
+      "wddm_dedicated_sample_peak_MiB": 352.6875,
+      "wddm_samples": 31
+    },
+    "old16": 0,
+    "dev64": {
+      "correct": 31,
+      "asks_event_1": 15,
+      "valid_name": 64,
+      "stop_eos": 64,
+      "baseline_first_person": 32,
+      "baseline_second_person": 32,
+      "baseline_last_name": 32,
+      "baseline_last_recipient": 48,
+      "pair_correct": 0,
+      "asks_event_2": 16
+    },
+    "metrics": {
+      "lesson36_normal": {
+        "correct": 18,
+        "pairs_correct": 0,
+        "sign_flips": 0,
+        "median_abs_gap": 0.05030793120386079,
+        "median_abs_pair_change": 0.0017375500174239278,
+        "mean_aligned_pair_change": -0.00554038545427223,
+        "pairs_shift_toward_gold": 0
+      },
+      "lesson36_reverse": {
+        "correct": 18,
+        "pairs_correct": 0,
+        "sign_flips": 0,
+        "median_abs_gap": 0.04256448469823226,
+        "median_abs_pair_change": 0.00169043691130355,
+        "mean_aligned_pair_change": -0.0055335961903134985,
+        "pairs_shift_toward_gold": 0
+      },
+      "dev64_normal": {
+        "correct": 32,
+        "pairs_correct": 0,
+        "sign_flips": 0,
+        "median_abs_gap": 0.03173855144996196,
+        "median_abs_pair_change": 0.007396694563794881,
+        "mean_aligned_pair_change": -0.007468263404007303,
+        "pairs_shift_toward_gold": 0
+      },
+      "dev64_reverse": {
+        "correct": 32,
+        "pairs_correct": 0,
+        "sign_flips": 0,
+        "median_abs_gap": 0.03173855144996196,
+        "median_abs_pair_change": 0.007396694563794881,
+        "mean_aligned_pair_change": -0.007468263404007303,
+        "pairs_shift_toward_gold": 0
+      }
+    }
+  },
+  {
+    "arm": "qa-answer",
+    "seed": 43,
+    "sha256": "7935d7260e71b6a0cb5fd7ba80cd7d1ce9beee1aab7d5b3ed5c241a8c8d2927d",
+    "step": 300,
+    "parent": "91609b700d53aadca963b21c0882bf5b8bef2140080acc12da2690ac6152d8b9",
+    "train": {
+      "mode": "transfer",
+      "seed": 43,
+      "device": "cuda",
+      "torch": "2.0.0+cu118",
+      "parameters": 2982720,
+      "train_examples": 130,
+      "validation_examples": 24,
+      "cumulative_target_tokens": 104135,
+      "run_seconds": 7.547578400000001,
+      "run_target_tokens_s": 9200.699392536286,
+      "start_step": 100,
+      "lr": 0.0004082482904638631,
+      "grad_norm": 1.995844841003418,
+      "logs": [
+        {
+          "step": 100,
+          "train_nll": 0.7358424921706651,
+          "held_author_nll": 2.614898790762975
+        },
+        {
+          "step": 125,
+          "train_nll": 1.4350465786000606,
+          "held_author_nll": 2.5846323613937083
+        },
+        {
+          "step": 150,
+          "train_nll": 1.7064608232951652,
+          "held_author_nll": 2.519172614354354
+        },
+        {
+          "step": 175,
+          "train_nll": 1.1268546158781247,
+          "held_author_nll": 2.6864728143581975
+        },
+        {
+          "step": 200,
+          "train_nll": 1.4786635232842191,
+          "held_author_nll": 2.7504520654678344
+        },
+        {
+          "step": 225,
+          "train_nll": 1.600840552025147,
+          "held_author_nll": 2.896778419843087
+        },
+        {
+          "step": 250,
+          "train_nll": 1.5050996448562703,
+          "held_author_nll": 2.8081682906701015
+        },
+        {
+          "step": 275,
+          "train_nll": 1.401853190313358,
+          "held_author_nll": 2.890589133134255
+        },
+        {
+          "step": 300,
+          "train_nll": 1.4948539466806956,
+          "held_author_nll": 3.00939702804272
+        }
+      ],
+      "samples": [
+        {
+          "prompt": "akesi li",
+          "text": " suwi tawa ni li mi.",
+          "tokens": 11,
+          "stop": "eos"
+        },
+        {
+          "prompt": "toki!",
+          "text": " li ken e ni e mi.",
+          "tokens": 13,
+          "stop": "eos"
+        },
+        {
+          "prompt": "jan Seli li jo e ilo. jan Pona li jo e len. jan seme li jo e ilo?\n",
+          "text": "jan Seli.",
+          "tokens": 4,
+          "stop": "eos"
+        }
+      ],
+      "names": "bound",
+      "fixed_train_shape": true,
+      "objective": "qa-answer",
+      "run_supervised_targets": 18473,
+      "allocated_peak_MiB": 218.0966796875,
+      "reserved_peak_MiB": 260.0,
+      "wddm_dedicated_sample_peak_MiB": 352.6875,
+      "wddm_samples": 30
+    },
+    "old16": 0,
+    "dev64": {
+      "correct": 32,
+      "asks_event_1": 16,
+      "valid_name": 64,
+      "stop_eos": 64,
+      "baseline_first_person": 32,
+      "baseline_second_person": 32,
+      "baseline_last_name": 32,
+      "baseline_last_recipient": 48,
+      "pair_correct": 0,
+      "asks_event_2": 16
+    },
+    "metrics": {
+      "lesson36_normal": {
+        "correct": 18,
+        "pairs_correct": 0,
+        "sign_flips": 0,
+        "median_abs_gap": 0.22419267799705267,
+        "median_abs_pair_change": 0.0006722788093611598,
+        "mean_aligned_pair_change": 0.0006999271119841271,
+        "pairs_shift_toward_gold": 18
+      },
+      "lesson36_reverse": {
+        "correct": 18,
+        "pairs_correct": 0,
+        "sign_flips": 0,
+        "median_abs_gap": 0.22286340792197734,
+        "median_abs_pair_change": 0.0006099492311477661,
+        "mean_aligned_pair_change": 0.000679031596519053,
+        "pairs_shift_toward_gold": 18
+      },
+      "dev64_normal": {
+        "correct": 32,
+        "pairs_correct": 0,
+        "sign_flips": 0,
+        "median_abs_gap": 0.22147726989351213,
+        "median_abs_pair_change": 0.0006778220413252711,
+        "mean_aligned_pair_change": 0.0007270070127560757,
+        "pairs_shift_toward_gold": 32
+      },
+      "dev64_reverse": {
+        "correct": 32,
+        "pairs_correct": 0,
+        "sign_flips": 0,
+        "median_abs_gap": 0.22147726989351213,
+        "median_abs_pair_change": 0.0006778220413252711,
+        "mean_aligned_pair_change": 0.0007270070127560757,
+        "pairs_shift_toward_gold": 32
+      }
+    }
+  }
+]

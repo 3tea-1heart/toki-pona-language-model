@@ -23,7 +23,7 @@
 
 ## 预算和发布
 
-第五轮已完成。接续时先读 docs/transfer-v2.md。复用 runs/entity-v1 的 bound 对照和 runs/transfer-v2/lesson-* 的三个实验检查点，先测两种答案的条件对数概率与配对分差。保留旧评测；本轮 64 题是开发诊断，禁止作为新的训练材料。当前不扩大参数。
+第六轮已完成。先读 docs/objective-v3.md、experiments/objective-v3/protocol.md。六个第五轮权重已做候选分差诊断，第 100→300 步两路对照均未完整答对一对。专项双问题组 runs/objective-v3/both-questions-{41,42,43} 在未见组合上均为换方向 16/32 对、换问题 0/16 对。下一项保持 3M 和相同种子、步数、故事及训练词元预算，比较总有 ilo 的教材与交叉使用 ilo/kiwen 的教材。先核查已见组合中收件人不同时的双问正确数，继续留出 len+poki，不得将 64 道开发题、独立人类文本或 context-v0.1 引入训练。保留每个种子的失败输出，暂缓扩大参数和接入 DSH。
 
 日常训练及部署以整个模型进程专用显存低于 3,000,000,000 字节为目标。Windows 交叉记录 WDDM 采样、PyTorch allocated/reserved、总显存及采样频率。峰值只能按相应测量口径声称。超预算先缩上下文和 micro-batch，再试累积梯度或 CPU。长期训练、付费服务和云 GPU 单独授权。
 

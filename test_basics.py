@@ -4,12 +4,37 @@ import torch
 from model import Model
 from tokenizer import encode, decode, warnings, TO_ID, ENTITY_BASE
 from worlds import worlds
-from train import example, loss
+from train import example, loss, prediction_targets
 from tokenizer import person_names
-from transfer_pairs import pairs, lessons
+from transfer_pairs import pairs, lessons, question_lessons
 
 
 class Basics(unittest.TestCase):
+    def test_answer_targets(self):
+        from tokenizer import EOS, PAD
+        from torch.nn.utils.rnn import pad_sequence
+        seq = pad_sequence([example("jan Meli li toki.\njan Meli.", "bound"), example("toki!")],
+                           batch_first=True, padding_value=PAD)
+        targets = prediction_targets(seq, "qa-answer")
+        self.assertEqual(targets[0][targets[0] != PAD].tolist(), encode("jan Meli.", ["Meli"])+[EOS])
+        self.assertEqual(targets[1][targets[1] != PAD].tolist(), encode("toki!")+[EOS])
+
+    def test_complete_answer_logp(self):
+        from answer_margins import scores
+        from tokenizer import BOS, EOS
+        net = Model().eval()
+        prompt = "jan Meli en jan Telo li lon.\n"
+        table = person_names(prompt)
+        actual = scores(net, prompt, False)
+        with torch.no_grad():
+            for i, name in enumerate(table):
+                prefix = [BOS]+encode(prompt, table)
+                expected = 0.
+                for token in encode(f"jan {name}.", table)+[EOS]:
+                    expected += net(torch.tensor([prefix]))[0,-1].log_softmax(-1)[token].item()
+                    prefix.append(token)
+                self.assertAlmostEqual(expected, actual[i], places=4)
+
     def test_roundtrip(self):
         for text in ["", "jan Niko li jo e 10.\r\n", "# nimi\n\n- **kala**", "a akesi kalama",
                      "🌱 東京 Ālice 𝟜", "a\u0301", "jan ABC-12", "<eos>", "unlisted", "jan jan"]:
@@ -82,6 +107,19 @@ class Basics(unittest.TestCase):
         for doc in lessons():
             self.assertIn("ilo", re.findall(r"li pana e (\w+)", doc))
             self.assertLessEqual(len(example(doc))-1, 128)
+
+    def test_same_story_two_questions(self):
+        docs = question_lessons()
+        self.assertEqual(docs[::2], lessons())
+        for original, other in zip(docs[::2], docs[1::2]):
+            first, q1 = original.rsplit("jan seme", 1)
+            second, q2 = other.rsplit("jan seme", 1)
+            self.assertEqual(first, second)
+            self.assertNotEqual(q1.split("?")[0], q2.split("?")[0])
+            owners = {item:who for item,who in re.findall(r"li pana e (\w+) tawa jan (\w+)\.", first)}
+            for question in (q1, q2):
+                item, name = re.fullmatch(r" li jo e (\w+)\?\njan (\w+)\.", question).groups()
+                self.assertEqual(owners[item], name)
 
 
 if __name__ == "__main__":
