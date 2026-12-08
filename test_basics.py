@@ -121,6 +121,21 @@ class Basics(unittest.TestCase):
                 item, name = re.fullmatch(r" li jo e (\w+)\?\njan (\w+)\.", question).groups()
                 self.assertEqual(owners[item], name)
 
+    def test_crossed_items_preserve_training_budget_and_stories(self):
+        from transfer_pairs import crossed_item_lessons
+        baseline, crossed = question_lessons(), crossed_item_lessons()
+        self.assertEqual(len(crossed), 72)
+        self.assertEqual(len(set(baseline)), len(set(crossed)))
+        self.assertEqual(sum("kiwen" in doc for doc in crossed), 36)
+        for original, variant in zip(baseline, crossed):
+            self.assertEqual(variant.replace("kiwen", "ilo"), original)
+            self.assertEqual(len(example(original, "bound")), len(example(variant, "bound")))
+            items = re.findall(r"li pana e (\w+)", variant)
+            self.assertEqual(len(set(items) & {"ilo", "kiwen"}), 1)
+            self.assertEqual(len(set(items) & {"len", "poki"}), 1)
+        for start in range(0, len(crossed), 4):
+            self.assertEqual(len({"kiwen" in doc for doc in crossed[start:start+4]}), 1)
+
 
 if __name__ == "__main__":
     unittest.main()

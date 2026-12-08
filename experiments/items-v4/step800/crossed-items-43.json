@@ -1,0 +1,3103 @@
+{
+  "mode": "crossed-items",
+  "seed": 43,
+  "checkpoint_sha256": "c237fc21aa1f51896b0036cdedc504db4bbf9b1b498e1baafa7b5f5f299d8fcc",
+  "training_report": {
+    "mode": "crossed-items",
+    "seed": 43,
+    "device": "cuda",
+    "torch": "2.0.0+cu118",
+    "parameters": 2982720,
+    "train_examples": 72,
+    "validation_examples": 24,
+    "cumulative_target_tokens": 512000,
+    "run_seconds": 25.9678807,
+    "run_target_tokens_s": 9858.33241293349,
+    "start_step": 400,
+    "lr": 0.00025,
+    "grad_norm": 0.0009068229119293392,
+    "logs": [
+      {
+        "step": 400,
+        "train_nll": 8.108019457923042,
+        "held_author_nll": 10.408909845352174
+      },
+      {
+        "step": 425,
+        "train_nll": 8.140873856014675,
+        "held_author_nll": 11.155841933763945
+      },
+      {
+        "step": 450,
+        "train_nll": 8.09197449684143,
+        "held_author_nll": 10.561942241742061
+      },
+      {
+        "step": 475,
+        "train_nll": 8.006300369898478,
+        "held_author_nll": 11.48005083157466
+      },
+      {
+        "step": 500,
+        "train_nll": 6.229298300213284,
+        "held_author_nll": 10.931258313472455
+      },
+      {
+        "step": 525,
+        "train_nll": 6.606579860051473,
+        "held_author_nll": 9.482637117459223
+      },
+      {
+        "step": 550,
+        "train_nll": 6.908524062898424,
+        "held_author_nll": 10.755799807035006
+      },
+      {
+        "step": 575,
+        "train_nll": 7.029881238937378,
+        "held_author_nll": 11.229431051474352
+      },
+      {
+        "step": 600,
+        "train_nll": 7.132769505182902,
+        "held_author_nll": 12.22398188664363
+      },
+      {
+        "step": 625,
+        "train_nll": 6.939043098025852,
+        "held_author_nll": 12.883024960297805
+      },
+      {
+        "step": 650,
+        "train_nll": 7.268922064039442,
+        "held_author_nll": 12.407168951401344
+      },
+      {
+        "step": 675,
+        "train_nll": 7.390883896085951,
+        "held_author_nll": 13.36006768483382
+      },
+      {
+        "step": 700,
+        "train_nll": 7.7463001410166425,
+        "held_author_nll": 12.96571255830618
+      },
+      {
+        "step": 725,
+        "train_nll": 7.979606760872735,
+        "held_author_nll": 13.23104953949268
+      },
+      {
+        "step": 750,
+        "train_nll": 8.188551372951931,
+        "held_author_nll": 13.546647191047668
+      },
+      {
+        "step": 775,
+        "train_nll": 8.401383346981472,
+        "held_author_nll": 13.824943322401781
+      },
+      {
+        "step": 800,
+        "train_nll": 8.65548923280504,
+        "held_author_nll": 14.187122255105239
+      }
+    ],
+    "samples": [
+      {
+        "prompt": "akesi li",
+        "text": " jan jan   jan  jan jan jan jan jan jan jan jan jan",
+        "tokens": 27,
+        "stop": "loop"
+      },
+      {
+        "prompt": "toki!",
+        "text": "jan   jan   jan jan jan jan  jan jan jan jan jan jan jan jan",
+        "tokens": 32,
+        "stop": "length"
+      },
+      {
+        "prompt": "jan Seli li jo e ilo. jan Pona li jo e len. jan seme li jo e ilo?\n",
+        "text": "jan Seli.",
+        "tokens": 4,
+        "stop": "eos"
+      }
+    ],
+    "names": "bound",
+    "fixed_train_shape": true,
+    "objective": "qa-answer",
+    "run_supervised_targets": 16000,
+    "parent_sha256": "d5744cbd0b5ca7830ab66099eaae1131b641cba501ac6d9a82ad973e18133bbf",
+    "allocated_peak_MiB": 218.0966796875,
+    "reserved_peak_MiB": 260.0,
+    "wddm_dedicated_sample_peak_MiB": 352.6875,
+    "wddm_samples": 104
+  },
+  "train_correct": 72,
+  "train_questions": {
+    "both_correct": 18,
+    "stories": 18
+  },
+  "training": [
+    {
+      "prompt": "jan Kili en jan Pona li lon. jan Kili li pana e poki tawa jan Pona. jan Kili li pana e kiwen tawa jan Pona. jan Kili li toki. jan seme li jo e poki?\n",
+      "gold": "jan Pona.",
+      "text": "jan Pona.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Kili en jan Pona li lon. jan Kili li pana e poki tawa jan Pona. jan Kili li pana e kiwen tawa jan Pona. jan Kili li toki. jan seme li jo e kiwen?\n",
+      "gold": "jan Pona.",
+      "text": "jan Pona.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Kili en jan Pona li lon. jan Pona li pana e poki tawa jan Kili. jan Kili li pana e kiwen tawa jan Pona. jan Kili li toki. jan seme li jo e poki?\n",
+      "gold": "jan Kili.",
+      "text": "jan Kili.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Kili en jan Pona li lon. jan Pona li pana e poki tawa jan Kili. jan Kili li pana e kiwen tawa jan Pona. jan Kili li toki. jan seme li jo e kiwen?\n",
+      "gold": "jan Pona.",
+      "text": "jan Pona.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Seli en jan Kili li lon. jan Seli li pana e kiwen tawa jan Kili. jan Seli li pana e len tawa jan Kili. jan Kili li toki. jan seme li jo e kiwen?\n",
+      "gold": "jan Kili.",
+      "text": "jan Kili.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Seli en jan Kili li lon. jan Seli li pana e kiwen tawa jan Kili. jan Seli li pana e len tawa jan Kili. jan Kili li toki. jan seme li jo e len?\n",
+      "gold": "jan Kili.",
+      "text": "jan Kili.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Seli en jan Kili li lon. jan Kili li pana e kiwen tawa jan Seli. jan Seli li pana e len tawa jan Kili. jan Kili li toki. jan seme li jo e kiwen?\n",
+      "gold": "jan Seli.",
+      "text": "jan Seli.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Seli en jan Kili li lon. jan Kili li pana e kiwen tawa jan Seli. jan Seli li pana e len tawa jan Kili. jan Kili li toki. jan seme li jo e len?\n",
+      "gold": "jan Kili.",
+      "text": "jan Kili.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Kili en jan Pona li lon. jan Kili li pana e ilo tawa jan Pona. jan Pona li pana e poki tawa jan Kili. jan Kili li toki. jan seme li jo e ilo?\n",
+      "gold": "jan Pona.",
+      "text": "jan Pona.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Kili en jan Pona li lon. jan Kili li pana e ilo tawa jan Pona. jan Pona li pana e poki tawa jan Kili. jan Kili li toki. jan seme li jo e poki?\n",
+      "gold": "jan Kili.",
+      "text": "jan Kili.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Kili en jan Pona li lon. jan Pona li pana e ilo tawa jan Kili. jan Pona li pana e poki tawa jan Kili. jan Kili li toki. jan seme li jo e ilo?\n",
+      "gold": "jan Kili.",
+      "text": "jan Kili.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Kili en jan Pona li lon. jan Pona li pana e ilo tawa jan Kili. jan Pona li pana e poki tawa jan Kili. jan Kili li toki. jan seme li jo e poki?\n",
+      "gold": "jan Kili.",
+      "text": "jan Kili.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Pona en jan Seli li lon. jan Pona li pana e poki tawa jan Seli. jan Pona li pana e kiwen tawa jan Seli. jan Seli li toki. jan seme li jo e poki?\n",
+      "gold": "jan Seli.",
+      "text": "jan Seli.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Pona en jan Seli li lon. jan Pona li pana e poki tawa jan Seli. jan Pona li pana e kiwen tawa jan Seli. jan Seli li toki. jan seme li jo e kiwen?\n",
+      "gold": "jan Seli.",
+      "text": "jan Seli.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Pona en jan Seli li lon. jan Seli li pana e poki tawa jan Pona. jan Pona li pana e kiwen tawa jan Seli. jan Seli li toki. jan seme li jo e poki?\n",
+      "gold": "jan Pona.",
+      "text": "jan Pona.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Pona en jan Seli li lon. jan Seli li pana e poki tawa jan Pona. jan Pona li pana e kiwen tawa jan Seli. jan Seli li toki. jan seme li jo e kiwen?\n",
+      "gold": "jan Seli.",
+      "text": "jan Seli.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Seli en jan Kili li lon. jan Seli li pana e len tawa jan Kili. jan Kili li pana e ilo tawa jan Seli. jan Seli li toki. jan seme li jo e len?\n",
+      "gold": "jan Kili.",
+      "text": "jan Kili.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Seli en jan Kili li lon. jan Seli li pana e len tawa jan Kili. jan Kili li pana e ilo tawa jan Seli. jan Seli li toki. jan seme li jo e ilo?\n",
+      "gold": "jan Seli.",
+      "text": "jan Seli.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Seli en jan Kili li lon. jan Kili li pana e len tawa jan Seli. jan Kili li pana e ilo tawa jan Seli. jan Seli li toki. jan seme li jo e len?\n",
+      "gold": "jan Seli.",
+      "text": "jan Seli.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Seli en jan Kili li lon. jan Kili li pana e len tawa jan Seli. jan Kili li pana e ilo tawa jan Seli. jan Seli li toki. jan seme li jo e ilo?\n",
+      "gold": "jan Seli.",
+      "text": "jan Seli.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Seli en jan Pona li lon. jan Seli li pana e ilo tawa jan Pona. jan Seli li pana e len tawa jan Pona. jan Pona li toki. jan seme li jo e ilo?\n",
+      "gold": "jan Pona.",
+      "text": "jan Pona.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Seli en jan Pona li lon. jan Seli li pana e ilo tawa jan Pona. jan Seli li pana e len tawa jan Pona. jan Pona li toki. jan seme li jo e len?\n",
+      "gold": "jan Pona.",
+      "text": "jan Pona.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Seli en jan Pona li lon. jan Pona li pana e ilo tawa jan Seli. jan Seli li pana e len tawa jan Pona. jan Pona li toki. jan seme li jo e ilo?\n",
+      "gold": "jan Seli.",
+      "text": "jan Seli.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Seli en jan Pona li lon. jan Pona li pana e ilo tawa jan Seli. jan Seli li pana e len tawa jan Pona. jan Pona li toki. jan seme li jo e len?\n",
+      "gold": "jan Pona.",
+      "text": "jan Pona.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Seli en jan Pona li lon. jan Seli li pana e ilo tawa jan Pona. jan Pona li pana e poki tawa jan Seli. jan Pona li toki. jan seme li jo e ilo?\n",
+      "gold": "jan Pona.",
+      "text": "jan Pona.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Seli en jan Pona li lon. jan Seli li pana e ilo tawa jan Pona. jan Pona li pana e poki tawa jan Seli. jan Pona li toki. jan seme li jo e poki?\n",
+      "gold": "jan Seli.",
+      "text": "jan Seli.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Seli en jan Pona li lon. jan Pona li pana e ilo tawa jan Seli. jan Pona li pana e poki tawa jan Seli. jan Pona li toki. jan seme li jo e ilo?\n",
+      "gold": "jan Seli.",
+      "text": "jan Seli.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Seli en jan Pona li lon. jan Pona li pana e ilo tawa jan Seli. jan Pona li pana e poki tawa jan Seli. jan Pona li toki. jan seme li jo e poki?\n",
+      "gold": "jan Seli.",
+      "text": "jan Seli.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Seli en jan Kili li lon. jan Seli li pana e ilo tawa jan Kili. jan Seli li pana e poki tawa jan Kili. jan Kili li toki. jan seme li jo e ilo?\n",
+      "gold": "jan Kili.",
+      "text": "jan Kili.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Seli en jan Kili li lon. jan Seli li pana e ilo tawa jan Kili. jan Seli li pana e poki tawa jan Kili. jan Kili li toki. jan seme li jo e poki?\n",
+      "gold": "jan Kili.",
+      "text": "jan Kili.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Seli en jan Kili li lon. jan Kili li pana e ilo tawa jan Seli. jan Seli li pana e poki tawa jan Kili. jan Kili li toki. jan seme li jo e ilo?\n",
+      "gold": "jan Seli.",
+      "text": "jan Seli.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Seli en jan Kili li lon. jan Kili li pana e ilo tawa jan Seli. jan Seli li pana e poki tawa jan Kili. jan Kili li toki. jan seme li jo e poki?\n",
+      "gold": "jan Kili.",
+      "text": "jan Kili.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Seli en jan Kili li lon. jan Seli li pana e len tawa jan Kili. jan Seli li pana e kiwen tawa jan Kili. jan Kili li toki. jan seme li jo e len?\n",
+      "gold": "jan Kili.",
+      "text": "jan Kili.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Seli en jan Kili li lon. jan Seli li pana e len tawa jan Kili. jan Seli li pana e kiwen tawa jan Kili. jan Kili li toki. jan seme li jo e kiwen?\n",
+      "gold": "jan Kili.",
+      "text": "jan Kili.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Seli en jan Kili li lon. jan Kili li pana e len tawa jan Seli. jan Seli li pana e kiwen tawa jan Kili. jan Kili li toki. jan seme li jo e len?\n",
+      "gold": "jan Seli.",
+      "text": "jan Seli.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Seli en jan Kili li lon. jan Kili li pana e len tawa jan Seli. jan Seli li pana e kiwen tawa jan Kili. jan Kili li toki. jan seme li jo e kiwen?\n",
+      "gold": "jan Kili.",
+      "text": "jan Kili.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Kili en jan Seli li lon. jan Seli li pana e poki tawa jan Kili. jan Kili li pana e ilo tawa jan Seli. jan Seli li toki. jan seme li jo e ilo?\n",
+      "gold": "jan Seli.",
+      "text": "jan Seli.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Kili en jan Seli li lon. jan Seli li pana e poki tawa jan Kili. jan Kili li pana e ilo tawa jan Seli. jan Seli li toki. jan seme li jo e poki?\n",
+      "gold": "jan Kili.",
+      "text": "jan Kili.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Kili en jan Seli li lon. jan Seli li pana e poki tawa jan Kili. jan Seli li pana e ilo tawa jan Kili. jan Seli li toki. jan seme li jo e ilo?\n",
+      "gold": "jan Kili.",
+      "text": "jan Kili.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Kili en jan Seli li lon. jan Seli li pana e poki tawa jan Kili. jan Seli li pana e ilo tawa jan Kili. jan Seli li toki. jan seme li jo e poki?\n",
+      "gold": "jan Kili.",
+      "text": "jan Kili.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Pona en jan Seli li lon. jan Pona li pana e kiwen tawa jan Seli. jan Seli li pana e poki tawa jan Pona. jan Pona li toki. jan seme li jo e kiwen?\n",
+      "gold": "jan Seli.",
+      "text": "jan Seli.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Pona en jan Seli li lon. jan Pona li pana e kiwen tawa jan Seli. jan Seli li pana e poki tawa jan Pona. jan Pona li toki. jan seme li jo e poki?\n",
+      "gold": "jan Pona.",
+      "text": "jan Pona.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Pona en jan Seli li lon. jan Seli li pana e kiwen tawa jan Pona. jan Seli li pana e poki tawa jan Pona. jan Pona li toki. jan seme li jo e kiwen?\n",
+      "gold": "jan Pona.",
+      "text": "jan Pona.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Pona en jan Seli li lon. jan Seli li pana e kiwen tawa jan Pona. jan Seli li pana e poki tawa jan Pona. jan Pona li toki. jan seme li jo e poki?\n",
+      "gold": "jan Pona.",
+      "text": "jan Pona.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Seli en jan Pona li lon. jan Seli li pana e ilo tawa jan Pona. jan Seli li pana e poki tawa jan Pona. jan Pona li toki. jan seme li jo e ilo?\n",
+      "gold": "jan Pona.",
+      "text": "jan Pona.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Seli en jan Pona li lon. jan Seli li pana e ilo tawa jan Pona. jan Seli li pana e poki tawa jan Pona. jan Pona li toki. jan seme li jo e poki?\n",
+      "gold": "jan Pona.",
+      "text": "jan Pona.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Seli en jan Pona li lon. jan Pona li pana e ilo tawa jan Seli. jan Seli li pana e poki tawa jan Pona. jan Pona li toki. jan seme li jo e ilo?\n",
+      "gold": "jan Seli.",
+      "text": "jan Seli.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Seli en jan Pona li lon. jan Pona li pana e ilo tawa jan Seli. jan Seli li pana e poki tawa jan Pona. jan Pona li toki. jan seme li jo e poki?\n",
+      "gold": "jan Pona.",
+      "text": "jan Pona.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Pona en jan Kili li lon. jan Pona li pana e kiwen tawa jan Kili. jan Pona li pana e poki tawa jan Kili. jan Kili li toki. jan seme li jo e poki?\n",
+      "gold": "jan Kili.",
+      "text": "jan Kili.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Pona en jan Kili li lon. jan Pona li pana e kiwen tawa jan Kili. jan Pona li pana e poki tawa jan Kili. jan Kili li toki. jan seme li jo e kiwen?\n",
+      "gold": "jan Kili.",
+      "text": "jan Kili.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Pona en jan Kili li lon. jan Pona li pana e kiwen tawa jan Kili. jan Kili li pana e poki tawa jan Pona. jan Kili li toki. jan seme li jo e poki?\n",
+      "gold": "jan Pona.",
+      "text": "jan Pona.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Pona en jan Kili li lon. jan Pona li pana e kiwen tawa jan Kili. jan Kili li pana e poki tawa jan Pona. jan Kili li toki. jan seme li jo e kiwen?\n",
+      "gold": "jan Kili.",
+      "text": "jan Kili.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Kili en jan Seli li lon. jan Kili li pana e kiwen tawa jan Seli. jan Seli li pana e len tawa jan Kili. jan Seli li toki. jan seme li jo e kiwen?\n",
+      "gold": "jan Seli.",
+      "text": "jan Seli.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Kili en jan Seli li lon. jan Kili li pana e kiwen tawa jan Seli. jan Seli li pana e len tawa jan Kili. jan Seli li toki. jan seme li jo e len?\n",
+      "gold": "jan Kili.",
+      "text": "jan Kili.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Kili en jan Seli li lon. jan Seli li pana e kiwen tawa jan Kili. jan Seli li pana e len tawa jan Kili. jan Seli li toki. jan seme li jo e kiwen?\n",
+      "gold": "jan Kili.",
+      "text": "jan Kili.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Kili en jan Seli li lon. jan Seli li pana e kiwen tawa jan Kili. jan Seli li pana e len tawa jan Kili. jan Seli li toki. jan seme li jo e len?\n",
+      "gold": "jan Kili.",
+      "text": "jan Kili.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Pona en jan Seli li lon. jan Seli li pana e kiwen tawa jan Pona. jan Pona li pana e poki tawa jan Seli. jan Pona li toki. jan seme li jo e poki?\n",
+      "gold": "jan Seli.",
+      "text": "jan Seli.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Pona en jan Seli li lon. jan Seli li pana e kiwen tawa jan Pona. jan Pona li pana e poki tawa jan Seli. jan Pona li toki. jan seme li jo e kiwen?\n",
+      "gold": "jan Pona.",
+      "text": "jan Pona.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Pona en jan Seli li lon. jan Seli li pana e kiwen tawa jan Pona. jan Seli li pana e poki tawa jan Pona. jan Pona li toki. jan seme li jo e poki?\n",
+      "gold": "jan Pona.",
+      "text": "jan Pona.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Pona en jan Seli li lon. jan Seli li pana e kiwen tawa jan Pona. jan Seli li pana e poki tawa jan Pona. jan Pona li toki. jan seme li jo e kiwen?\n",
+      "gold": "jan Pona.",
+      "text": "jan Pona.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Pona en jan Seli li lon. jan Pona li pana e poki tawa jan Seli. jan Pona li pana e ilo tawa jan Seli. jan Pona li toki. jan seme li jo e ilo?\n",
+      "gold": "jan Seli.",
+      "text": "jan Seli.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Pona en jan Seli li lon. jan Pona li pana e poki tawa jan Seli. jan Pona li pana e ilo tawa jan Seli. jan Pona li toki. jan seme li jo e poki?\n",
+      "gold": "jan Seli.",
+      "text": "jan Seli.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Pona en jan Seli li lon. jan Pona li pana e poki tawa jan Seli. jan Seli li pana e ilo tawa jan Pona. jan Pona li toki. jan seme li jo e ilo?\n",
+      "gold": "jan Pona.",
+      "text": "jan Pona.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Pona en jan Seli li lon. jan Pona li pana e poki tawa jan Seli. jan Seli li pana e ilo tawa jan Pona. jan Pona li toki. jan seme li jo e poki?\n",
+      "gold": "jan Seli.",
+      "text": "jan Seli.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Kili en jan Seli li lon. jan Kili li pana e ilo tawa jan Seli. jan Kili li pana e len tawa jan Seli. jan Kili li toki. jan seme li jo e len?\n",
+      "gold": "jan Seli.",
+      "text": "jan Seli.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Kili en jan Seli li lon. jan Kili li pana e ilo tawa jan Seli. jan Kili li pana e len tawa jan Seli. jan Kili li toki. jan seme li jo e ilo?\n",
+      "gold": "jan Seli.",
+      "text": "jan Seli.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Kili en jan Seli li lon. jan Kili li pana e ilo tawa jan Seli. jan Seli li pana e len tawa jan Kili. jan Kili li toki. jan seme li jo e len?\n",
+      "gold": "jan Kili.",
+      "text": "jan Kili.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Kili en jan Seli li lon. jan Kili li pana e ilo tawa jan Seli. jan Seli li pana e len tawa jan Kili. jan Kili li toki. jan seme li jo e ilo?\n",
+      "gold": "jan Seli.",
+      "text": "jan Seli.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Kili en jan Seli li lon. jan Seli li pana e kiwen tawa jan Kili. jan Kili li pana e len tawa jan Seli. jan Seli li toki. jan seme li jo e len?\n",
+      "gold": "jan Seli.",
+      "text": "jan Seli.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Kili en jan Seli li lon. jan Seli li pana e kiwen tawa jan Kili. jan Kili li pana e len tawa jan Seli. jan Seli li toki. jan seme li jo e kiwen?\n",
+      "gold": "jan Kili.",
+      "text": "jan Kili.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Kili en jan Seli li lon. jan Seli li pana e kiwen tawa jan Kili. jan Seli li pana e len tawa jan Kili. jan Seli li toki. jan seme li jo e len?\n",
+      "gold": "jan Kili.",
+      "text": "jan Kili.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Kili en jan Seli li lon. jan Seli li pana e kiwen tawa jan Kili. jan Seli li pana e len tawa jan Kili. jan Seli li toki. jan seme li jo e kiwen?\n",
+      "gold": "jan Kili.",
+      "text": "jan Kili.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    }
+  ],
+  "probes": {
+    "len+poki": {
+      "correct": 46,
+      "direction_pairs": 14,
+      "questions": {
+        "both_correct": 0,
+        "stories": 16
+      },
+      "first_agree": 34,
+      "last_agree": 62,
+      "encoded_prompts_seen": 0,
+      "rows": [
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": false
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": false
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": false
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": false
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": false
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": false
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": false
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": false
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": false
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": false
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": false
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": false
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": false
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": false
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": false
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": false
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": false
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": false
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        }
+      ]
+    },
+    "ilo+len": {
+      "correct": 62,
+      "direction_pairs": 30,
+      "questions": {
+        "both_correct": 14,
+        "stories": 16
+      },
+      "first_agree": 46,
+      "last_agree": 50,
+      "encoded_prompts_seen": 12,
+      "rows": [
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": false
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": false
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        }
+      ]
+    },
+    "ilo+poki": {
+      "correct": 64,
+      "direction_pairs": 32,
+      "questions": {
+        "both_correct": 16,
+        "stories": 16
+      },
+      "first_agree": 48,
+      "last_agree": 48,
+      "encoded_prompts_seen": 20,
+      "rows": [
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        }
+      ]
+    },
+    "kiwen+len": {
+      "correct": 62,
+      "direction_pairs": 30,
+      "questions": {
+        "both_correct": 14,
+        "stories": 16
+      },
+      "first_agree": 46,
+      "last_agree": 50,
+      "encoded_prompts_seen": 14,
+      "rows": [
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": false
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": false
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        }
+      ]
+    },
+    "kiwen+poki": {
+      "correct": 64,
+      "direction_pairs": 32,
+      "questions": {
+        "both_correct": 16,
+        "stories": 16
+      },
+      "first_agree": 48,
+      "last_agree": 48,
+      "encoded_prompts_seen": 18,
+      "rows": [
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        }
+      ]
+    },
+    "ilo+kiwen": {
+      "correct": 48,
+      "direction_pairs": 16,
+      "questions": {
+        "both_correct": 0,
+        "stories": 16
+      },
+      "first_agree": 48,
+      "last_agree": 48,
+      "encoded_prompts_seen": 0,
+      "rows": [
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": false
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": false
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": false
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": false
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": false
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": false
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": false
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": false
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": false
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": false
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": false
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": false
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": false
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": false
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": false
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": false
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        }
+      ]
+    }
+  }
+}

@@ -52,3 +52,16 @@ def question_lessons():
         docs.extend((r["prompt"]+r["answer"],
                      f"{story}jan seme li jo e {other_item}?\njan {owner}."))
     return docs
+
+
+# Frozen groups of four rows (two transfer directions, two questions per direction).
+# Keep repeated stories together and balance replacements within each object order.
+KIWEN_GROUPS = frozenset((0, 1, 3, 8, 10, 12, 13, 14, 17))
+
+
+def crossed_item_lessons():
+    docs = question_lessons()
+    for group in KIWEN_GROUPS:
+        for index in range(4 * group, 4 * group + 4):
+            docs[index] = docs[index].replace("e ilo", "e kiwen")
+    return docs

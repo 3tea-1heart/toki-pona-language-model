@@ -22,6 +22,9 @@ def datasets(mode):
     source = json.loads((ROOT / "data/cc0.json").read_text(encoding="utf-8"))
     valid = [r["text"] for r in source if r["author"] == "hecko"]
     human = [r["text"] for r in source if r["author"] != "hecko"]
+    if mode == "crossed-items":
+        from transfer_pairs import crossed_item_lessons
+        return crossed_item_lessons(), valid
     if mode == "both-questions":
         from transfer_pairs import question_lessons
         return question_lessons(), valid
@@ -106,7 +109,7 @@ def generate(net, prompt, device, limit=32, names="char", reverse_slots=False):
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--mode", choices=["fit", "mix", "transfer", "pair-fit", "transfer-only", "both-questions"], default="fit")
+    parser.add_argument("--mode", choices=["fit", "mix", "transfer", "pair-fit", "transfer-only", "both-questions", "crossed-items"], default="fit")
     parser.add_argument("--device", choices=["cpu", "cuda"], default="cpu")
     parser.add_argument("--steps", type=int, default=100, help="total optimizer steps, including restored steps")
     parser.add_argument("--seed", type=int, default=41)
@@ -196,6 +199,8 @@ def main():
                   start_step=start, lr=lr, grad_norm=float(grad), logs=logs, samples=samples)
     report.update(names=args.names, fixed_train_shape=args.fixed_train_shape, objective=args.objective,
                   run_supervised_targets=supervised)
+    if args.branch_from:
+        report["parent_sha256"] = hashlib.sha256(args.branch_from.read_bytes()).hexdigest()
     if device.type == "cuda":
         report.update(allocated_peak_MiB=torch.cuda.max_memory_allocated()/2**20,
                       reserved_peak_MiB=torch.cuda.max_memory_reserved()/2**20)

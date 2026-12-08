@@ -23,7 +23,7 @@
 
 ## 预算和发布
 
-第六轮已完成。先读 docs/objective-v3.md、experiments/objective-v3/protocol.md。六个第五轮权重已做候选分差诊断，第 100→300 步两路对照均未完整答对一对。专项双问题组 runs/objective-v3/both-questions-{41,42,43} 在未见组合上均为换方向 16/32 对、换问题 0/16 对。下一项保持 3M 和相同种子、步数、故事及训练词元预算，比较总有 ilo 的教材与交叉使用 ilo/kiwen 的教材。先核查已见组合中收件人不同时的双问正确数，继续留出 len+poki，不得将 64 道开发题、独立人类文本或 context-v0.1 引入训练。保留每个种子的失败输出，暂缓扩大参数和接入 DSH。
+第七轮已完成。先读 docs/items-v4.md、experiments/items-v4/protocol.md。新组从头 400 步，另将两组分别等量续到 800 步；恢复点在 runs/items-v4/step800/{both-questions,crossed-items}-{41,42,43}。800 步交叉组已见两问均对为 0、18、18 /18，len+poki 为 0、0、0 /16。下一项保持 3M，设计同词频、同故事和同预算的搭配对照：一组让 ilo、len、lipu 两两同场，另一组中物品可分为两类且每篇各取一件。训练前核查完整的物品配对、词频、答案平衡和两组相同的有效词元数。继续留出 len+poki 和 ilo+kiwen；不得将开发题、独立人类文本或 context-v0.1 引入训练。保留每个种子的失败输出，暂缓扩大参数和接入 DSH。
 
 日常训练及部署以整个模型进程专用显存低于 3,000,000,000 字节为目标。Windows 交叉记录 WDDM 采样、PyTorch allocated/reserved、总显存及采样频率。峰值只能按相应测量口径声称。超预算先缩上下文和 micro-batch，再试累积梯度或 CPU。长期训练、付费服务和云 GPU 单独授权。
 
