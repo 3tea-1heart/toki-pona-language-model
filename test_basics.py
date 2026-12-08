@@ -10,6 +10,40 @@ from transfer_pairs import pairs, lessons, question_lessons
 
 
 class Basics(unittest.TestCase):
+    def test_graph_curriculum(self):
+        from collections import Counter
+        from graph_lessons import MODES, batch_indices, edges, graph_lessons
+        from tokenizer import person_names
+        arms = [graph_lessons(mode) for mode in MODES]
+        tokens = []
+        for mode, docs in zip(MODES, arms):
+            self.assertEqual(len(docs), 144)
+            counts = Counter()
+            actual = set()
+            for i in range(0, 144, 8):
+                answers = Counter()
+                for doc in docs[i:i+8]:
+                    prompt, gold = doc.rsplit("\n", 1)
+                    facts = re.findall(r"li pana e (\w+) tawa jan (\w+)\.", prompt)
+                    query = re.search(r"seme li jo e (\w+)\?$", prompt)[1]
+                    self.assertEqual(gold, f"jan {dict(facts)[query]}.")
+                    answers[person_names(prompt).index(gold[4:-1])] += 1
+                    counts.update([word for word,_ in facts]+[query])
+                    actual.add(frozenset(word for word,_ in facts))
+                    self.assertLessEqual(len(example(doc)) - 1, 128)
+                self.assertEqual(answers, {0:4, 1:4})
+            self.assertEqual(actual, {frozenset(p) for p in edges(mode)})
+            self.assertEqual(len(actual), 9)
+            self.assertTrue(actual.isdisjoint(map(frozenset, (("len","poki"),("ilo","kiwen")))))
+            self.assertEqual(set(counts.values()), {72})
+            tokens.append(counts)
+        self.assertEqual(tokens[0], tokens[1])
+        for left,right in zip(*arms):
+            self.assertEqual(re.sub(r"(?<=e )\w+", "_", left), re.sub(r"(?<=e )\w+", "_", right))
+            self.assertEqual(len(example(left,"bound")), len(example(right,"bound")))
+        for seed in (41,42,43):
+            self.assertEqual(sorted(i for s in range(18) for i in batch_indices(s,seed)),list(range(144)))
+
     def test_answer_targets(self):
         from tokenizer import EOS, PAD
         from torch.nn.utils.rnn import pad_sequence

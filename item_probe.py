@@ -10,6 +10,7 @@ from model import Model
 from tokenizer import encode, person_names
 from train import datasets, generate
 from transfer_pairs import pairs
+from graph_lessons import MODES as GRAPH_MODES
 
 
 PROBES = (("len", "poki"), ("ilo", "len"), ("ilo", "poki"),
@@ -44,18 +45,18 @@ def different_owner_scores(rows):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("run", type=Path, help="directory with last.pt and its training report")
-    parser.add_argument("--step", type=int, choices=(400, 800), default=400)
+    parser.add_argument("--step", type=int, choices=(400, 720, 800), default=400)
     parser.add_argument("--parent-result", type=Path, help="400-step probe JSON for a locally retrained parent")
     parser.add_argument("--device", choices=["cpu", "cuda"], default="cpu")
     parser.add_argument("--out", type=Path, required=True)
     args = parser.parse_args()
     torch.set_num_threads(4)
-    start = args.step - 400
+    start = 400 if args.step == 800 else 0
     report = read(args.run / f"report-{start}-{args.step}.json")
     mode, seed = report["mode"], report["seed"]
-    assert mode in {"both-questions", "crossed-items"}
-    previous = next(r for r in read(Path("experiments/objective-v3/fit.json"))
-                    if r["mode"] == "both-questions" and r["seed"] == seed)
+    graph = mode in GRAPH_MODES
+    assert graph == (args.step == 720)
+    assert graph or mode in {"both-questions", "crossed-items"}
     cp = args.run / "last.pt"
     digest = hashlib.sha256(cp.read_bytes()).hexdigest()
     original_control = mode == "both-questions" and start == 0
@@ -63,11 +64,18 @@ def main():
         parent = read(args.parent_result or Path("experiments/items-v4") / f"{mode}-{seed}.json")
         assert parent["mode"] == mode and parent["seed"] == seed
         assert parent["checkpoint_sha256"] == report["parent_sha256"]
-    for key in ("parameters", "train_examples", "names", "objective", "fixed_train_shape",
-                "run_supervised_targets"):
-        assert report[key] == previous["training_report"][key], key
+    if graph:
+        assert (report["parameters"], report["train_examples"], report["run_supervised_targets"],
+                report["cumulative_target_tokens"]) == (2982720, 144, 28800, 460800)
+        assert report["fixed_train_shape"] and report["names"] == "bound" and report["objective"] == "qa-answer"
+    else:
+        previous = next(r for r in read(Path("experiments/objective-v3/fit.json"))
+                        if r["mode"] == "both-questions" and r["seed"] == seed)
+        for key in ("parameters", "train_examples", "names", "objective", "fixed_train_shape",
+                    "run_supervised_targets"):
+            assert report[key] == previous["training_report"][key], key
+        assert report["cumulative_target_tokens"] == previous["training_report"]["cumulative_target_tokens"] * (args.step // 400)
     assert report["start_step"] == start
-    assert report["cumulative_target_tokens"] == previous["training_report"]["cumulative_target_tokens"] * (args.step // 400)
     state = torch.load(cp, map_location=args.device)
     assert state["names"] == "bound" and state["step"] == args.step and state["objective"] == "qa-answer"
     net = Model().to(args.device).eval()
@@ -90,7 +98,7 @@ def main():
     if original_control and digest == previous["sha256"]:
         assert (seen["both_correct"], seen["stories"]) == (
             previous["unique_train_question_pairs_correct"], previous["unique_train_question_pairs"])
-    for items in PROBES:
+    for items in ((PROBES[0], PROBES[-1]) if graph else PROBES):
         rows, scoring = [], []
         first_agree = last_agree = duplicates = 0
         for group in pairs(["Meli", "Telo"], items):
@@ -108,6 +116,8 @@ def main():
                      questions=different_owner_scores(scoring), first_agree=first_agree, last_agree=last_agree,
                      encoded_prompts_seen=duplicates, rows=rows)
         assert len(rows) == 64 and stats["questions"]["stories"] == 16
+        if graph:
+            assert duplicates == 0
         if items == PROBES[0]:
             frozen = read(Path("experiments/transfer-v2/cases.json"))
             assert [(p, a) for p,a,_ in scoring] == [(r["prompt"],r["answer"]) for r in frozen]

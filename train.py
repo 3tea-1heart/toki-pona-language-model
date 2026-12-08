@@ -13,6 +13,7 @@ from model import Model, CONFIGS
 from tokenizer import BOS, EOS, PAD, encode, decode, WORD_BASE, WORDS, BYTE_BASE, END_NAME, ENTITY_BASE, person_names
 from worlds import worlds
 from gpu_meter import GPUMeter
+from graph_lessons import MODES as GRAPH_MODES, graph_lessons, batch_indices
 
 ROOT = Path(__file__).resolve().parent
 CONTEXT = 128
@@ -22,6 +23,8 @@ def datasets(mode):
     source = json.loads((ROOT / "data/cc0.json").read_text(encoding="utf-8"))
     valid = [r["text"] for r in source if r["author"] == "hecko"]
     human = [r["text"] for r in source if r["author"] != "hecko"]
+    if mode in GRAPH_MODES:
+        return graph_lessons(mode), valid
     if mode == "crossed-items":
         from transfer_pairs import crossed_item_lessons
         return crossed_item_lessons(), valid
@@ -109,7 +112,7 @@ def generate(net, prompt, device, limit=32, names="char", reverse_slots=False):
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--mode", choices=["fit", "mix", "transfer", "pair-fit", "transfer-only", "both-questions", "crossed-items"], default="fit")
+    parser.add_argument("--mode", choices=["fit", "mix", "transfer", "pair-fit", "transfer-only", "both-questions", "crossed-items", *GRAPH_MODES], default="fit")
     parser.add_argument("--device", choices=["cpu", "cuda"], default="cpu")
     parser.add_argument("--steps", type=int, default=100, help="total optimizer steps, including restored steps")
     parser.add_argument("--seed", type=int, default=41)
@@ -137,6 +140,8 @@ def main():
     train = [example(t, args.names) for t in train]
     val = [example(t) for t in val]
     train = [x for x in train if len(x)-1 <= CONTEXT]
+    if args.mode in GRAPH_MODES and len(train) != 144:
+        raise ValueError("graph modes require all 144 rows to fit the context")
     val = [x for x in val if len(x)-1 <= CONTEXT]
     identity = hashlib.sha256(repr((WORDS,CONFIGS["3M"],[x.tolist() for x in train],args.seed,args.mode)).encode()).hexdigest()
     if args.fixed_train_shape or args.names != "char":
@@ -176,7 +181,7 @@ def main():
         if step == args.steps:
             break
         rng = random.Random(args.seed + step)
-        indices = rng.choices(range(len(train)), k=8)
+        indices = batch_indices(step, args.seed) if args.mode in GRAPH_MODES else rng.choices(range(len(train)), k=8)
         batch = [train[i] for i in indices]
         lr = 0.001 * min(1, (step+1)/5) / math.sqrt(max(1, (step+1)/50))
         optimizer.param_groups[0]["lr"] = lr
