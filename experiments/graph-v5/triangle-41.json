@@ -1,0 +1,2155 @@
+{
+  "mode": "triangle",
+  "seed": 41,
+  "checkpoint_sha256": "0f9d40cf50455e8a90a8e9d99c57b9258bea893cbab2f97a48356b2d429b05cf",
+  "training_report": {
+    "mode": "triangle",
+    "seed": 41,
+    "device": "cuda",
+    "torch": "2.0.0+cu118",
+    "parameters": 2982720,
+    "train_examples": 144,
+    "validation_examples": 24,
+    "cumulative_target_tokens": 460800,
+    "run_seconds": 52.14650820000001,
+    "run_target_tokens_s": 8836.64152991168,
+    "start_step": 0,
+    "lr": 0.00026352313834736497,
+    "grad_norm": 2.3509678840637207,
+    "logs": [
+      {
+        "step": 0,
+        "train_nll": 6.417182260089451,
+        "held_author_nll": 6.408095766030825
+      },
+      {
+        "step": 25,
+        "train_nll": 4.0586214198006525,
+        "held_author_nll": 5.909448077128483
+      },
+      {
+        "step": 50,
+        "train_nll": 6.0460610257254706,
+        "held_author_nll": 8.768304845002982
+      },
+      {
+        "step": 75,
+        "train_nll": 6.641218622525533,
+        "held_author_nll": 9.176987429765555
+      },
+      {
+        "step": 100,
+        "train_nll": 6.815077728695339,
+        "held_author_nll": 9.773769303468557
+      },
+      {
+        "step": 125,
+        "train_nll": 7.017826755841573,
+        "held_author_nll": 9.820826532290532
+      },
+      {
+        "step": 150,
+        "train_nll": 7.378619697358873,
+        "held_author_nll": 10.485013552812429
+      },
+      {
+        "step": 175,
+        "train_nll": 7.763221687740749,
+        "held_author_nll": 10.964151591521043
+      },
+      {
+        "step": 200,
+        "train_nll": 8.099947426054213,
+        "held_author_nll": 11.286568746199976
+      },
+      {
+        "step": 225,
+        "train_nll": 8.3558718363444,
+        "held_author_nll": 11.661572916691119
+      },
+      {
+        "step": 250,
+        "train_nll": 8.631324397193062,
+        "held_author_nll": 12.120175073697016
+      },
+      {
+        "step": 275,
+        "train_nll": 8.876729355918037,
+        "held_author_nll": 12.515480333108169
+      },
+      {
+        "step": 300,
+        "train_nll": 8.991317139731514,
+        "held_author_nll": 12.855564053242023
+      },
+      {
+        "step": 325,
+        "train_nll": 9.067358149422539,
+        "held_author_nll": 13.780239450014555
+      },
+      {
+        "step": 350,
+        "train_nll": 9.440489504072401,
+        "held_author_nll": 13.849597446735089
+      },
+      {
+        "step": 375,
+        "train_nll": 9.403859588834974,
+        "held_author_nll": 14.068386165912335
+      },
+      {
+        "step": 400,
+        "train_nll": 9.404656012852987,
+        "held_author_nll": 14.398409854448758
+      },
+      {
+        "step": 425,
+        "train_nll": 9.433305342992147,
+        "held_author_nll": 14.167314760501569
+      },
+      {
+        "step": 450,
+        "train_nll": 8.904657787746853,
+        "held_author_nll": 13.714901124514066
+      },
+      {
+        "step": 475,
+        "train_nll": 9.123160256279839,
+        "held_author_nll": 13.686417983128475
+      },
+      {
+        "step": 500,
+        "train_nll": 9.441111193762886,
+        "held_author_nll": 13.780413088431725
+      },
+      {
+        "step": 525,
+        "train_nll": 9.511650111940172,
+        "held_author_nll": 13.871872681837816
+      },
+      {
+        "step": 550,
+        "train_nll": 9.700966305202908,
+        "held_author_nll": 14.183275134746845
+      },
+      {
+        "step": 575,
+        "train_nll": 9.56894130176968,
+        "held_author_nll": 14.37031068618481
+      },
+      {
+        "step": 600,
+        "train_nll": 9.728247245152792,
+        "held_author_nll": 14.79880436383761
+      },
+      {
+        "step": 625,
+        "train_nll": 9.513706180784437,
+        "held_author_nll": 14.227072702921355
+      },
+      {
+        "step": 650,
+        "train_nll": 9.303469790352715,
+        "held_author_nll": 14.258204252903278
+      },
+      {
+        "step": 675,
+        "train_nll": 9.515166600545248,
+        "held_author_nll": 14.67288029377277
+      },
+      {
+        "step": 700,
+        "train_nll": 9.535005781385633,
+        "held_author_nll": 14.133329160396869
+      },
+      {
+        "step": 720,
+        "train_nll": 9.551241583294338,
+        "held_author_nll": 13.954286545973558
+      }
+    ],
+    "samples": [
+      {
+        "prompt": "akesi li",
+        "text": "jan          .jan    .jan    jan jan   .",
+        "tokens": 30,
+        "stop": "eos"
+      },
+      {
+        "prompt": "toki!",
+        "text": "      jan                  ",
+        "tokens": 25,
+        "stop": "loop"
+      },
+      {
+        "prompt": "jan Seli li jo e ilo. jan Pona li jo e len. jan seme li jo e ilo?\n",
+        "text": "janPona.",
+        "tokens": 3,
+        "stop": "eos"
+      }
+    ],
+    "names": "bound",
+    "fixed_train_shape": true,
+    "objective": "qa-answer",
+    "run_supervised_targets": 28800,
+    "allocated_peak_MiB": 183.908203125,
+    "reserved_peak_MiB": 232.0,
+    "wddm_dedicated_sample_peak_MiB": 324.6875,
+    "wddm_samples": 203
+  },
+  "train_correct": 126,
+  "train_questions": {
+    "both_correct": 18,
+    "stories": 36
+  },
+  "training": [
+    {
+      "prompt": "jan Kili en jan Pona li lon. jan Kili li pana e ilo tawa jan Pona. jan Kili li pana e len tawa jan Pona. jan Kili li toki. jan seme li jo e ilo?\n",
+      "gold": "jan Pona.",
+      "text": "jan Pona.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Pona en jan Kili li lon. jan Pona li pana e ilo tawa jan Kili. jan Pona li pana e len tawa jan Kili. jan Pona li toki. jan seme li jo e ilo?\n",
+      "gold": "jan Kili.",
+      "text": "jan Kili.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Kili en jan Pona li lon. jan Kili li pana e ilo tawa jan Pona. jan Kili li pana e len tawa jan Pona. jan Kili li toki. jan seme li jo e len?\n",
+      "gold": "jan Pona.",
+      "text": "jan Pona.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Pona en jan Kili li lon. jan Pona li pana e ilo tawa jan Kili. jan Pona li pana e len tawa jan Kili. jan Pona li toki. jan seme li jo e len?\n",
+      "gold": "jan Kili.",
+      "text": "jan Kili.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Kili en jan Pona li lon. jan Pona li pana e ilo tawa jan Kili. jan Kili li pana e len tawa jan Pona. jan Kili li toki. jan seme li jo e ilo?\n",
+      "gold": "jan Kili.",
+      "text": "jan Kili.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Pona en jan Kili li lon. jan Kili li pana e ilo tawa jan Pona. jan Pona li pana e len tawa jan Kili. jan Pona li toki. jan seme li jo e ilo?\n",
+      "gold": "jan Pona.",
+      "text": "jan Pona.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Kili en jan Pona li lon. jan Pona li pana e ilo tawa jan Kili. jan Kili li pana e len tawa jan Pona. jan Kili li toki. jan seme li jo e len?\n",
+      "gold": "jan Pona.",
+      "text": "jan Pona.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Pona en jan Kili li lon. jan Kili li pana e ilo tawa jan Pona. jan Pona li pana e len tawa jan Kili. jan Pona li toki. jan seme li jo e len?\n",
+      "gold": "jan Kili.",
+      "text": "jan Kili.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Seli en jan Kili li lon. jan Seli li pana e ilo tawa jan Kili. jan Seli li pana e poki tawa jan Kili. jan Kili li toki. jan seme li jo e ilo?\n",
+      "gold": "jan Kili.",
+      "text": "jan Kili.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Kili en jan Seli li lon. jan Kili li pana e ilo tawa jan Seli. jan Kili li pana e poki tawa jan Seli. jan Seli li toki. jan seme li jo e ilo?\n",
+      "gold": "jan Seli.",
+      "text": "jan Seli.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Seli en jan Kili li lon. jan Seli li pana e ilo tawa jan Kili. jan Seli li pana e poki tawa jan Kili. jan Kili li toki. jan seme li jo e poki?\n",
+      "gold": "jan Kili.",
+      "text": "jan Kili.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Kili en jan Seli li lon. jan Kili li pana e ilo tawa jan Seli. jan Kili li pana e poki tawa jan Seli. jan Seli li toki. jan seme li jo e poki?\n",
+      "gold": "jan Seli.",
+      "text": "jan Seli.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Seli en jan Kili li lon. jan Kili li pana e ilo tawa jan Seli. jan Seli li pana e poki tawa jan Kili. jan Kili li toki. jan seme li jo e ilo?\n",
+      "gold": "jan Seli.",
+      "text": "jan Kili.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": false
+    },
+    {
+      "prompt": "jan Kili en jan Seli li lon. jan Seli li pana e ilo tawa jan Kili. jan Kili li pana e poki tawa jan Seli. jan Seli li toki. jan seme li jo e ilo?\n",
+      "gold": "jan Kili.",
+      "text": "jan Kili.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Seli en jan Kili li lon. jan Kili li pana e ilo tawa jan Seli. jan Seli li pana e poki tawa jan Kili. jan Kili li toki. jan seme li jo e poki?\n",
+      "gold": "jan Kili.",
+      "text": "jan Kili.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Kili en jan Seli li lon. jan Seli li pana e ilo tawa jan Kili. jan Kili li pana e poki tawa jan Seli. jan Seli li toki. jan seme li jo e poki?\n",
+      "gold": "jan Seli.",
+      "text": "jan Kili.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": false
+    },
+    {
+      "prompt": "jan Kili en jan Pona li lon. jan Kili li pana e ilo tawa jan Pona. jan Pona li pana e lipu tawa jan Kili. jan Kili li toki. jan seme li jo e ilo?\n",
+      "gold": "jan Pona.",
+      "text": "jan Kili.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": false
+    },
+    {
+      "prompt": "jan Pona en jan Kili li lon. jan Pona li pana e ilo tawa jan Kili. jan Kili li pana e lipu tawa jan Pona. jan Pona li toki. jan seme li jo e ilo?\n",
+      "gold": "jan Kili.",
+      "text": "jan Kili.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Kili en jan Pona li lon. jan Kili li pana e ilo tawa jan Pona. jan Pona li pana e lipu tawa jan Kili. jan Kili li toki. jan seme li jo e lipu?\n",
+      "gold": "jan Kili.",
+      "text": "jan Kili.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Pona en jan Kili li lon. jan Pona li pana e ilo tawa jan Kili. jan Kili li pana e lipu tawa jan Pona. jan Pona li toki. jan seme li jo e lipu?\n",
+      "gold": "jan Pona.",
+      "text": "jan Kili.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": false
+    },
+    {
+      "prompt": "jan Kili en jan Pona li lon. jan Pona li pana e ilo tawa jan Kili. jan Pona li pana e lipu tawa jan Kili. jan Kili li toki. jan seme li jo e ilo?\n",
+      "gold": "jan Kili.",
+      "text": "jan Kili.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Pona en jan Kili li lon. jan Kili li pana e ilo tawa jan Pona. jan Kili li pana e lipu tawa jan Pona. jan Pona li toki. jan seme li jo e ilo?\n",
+      "gold": "jan Pona.",
+      "text": "jan Pona.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Kili en jan Pona li lon. jan Pona li pana e ilo tawa jan Kili. jan Pona li pana e lipu tawa jan Kili. jan Kili li toki. jan seme li jo e lipu?\n",
+      "gold": "jan Kili.",
+      "text": "jan Kili.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Pona en jan Kili li lon. jan Kili li pana e ilo tawa jan Pona. jan Kili li pana e lipu tawa jan Pona. jan Pona li toki. jan seme li jo e lipu?\n",
+      "gold": "jan Pona.",
+      "text": "jan Pona.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Pona en jan Seli li lon. jan Pona li pana e kiwen tawa jan Seli. jan Pona li pana e len tawa jan Seli. jan Seli li toki. jan seme li jo e kiwen?\n",
+      "gold": "jan Seli.",
+      "text": "jan Seli.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Seli en jan Pona li lon. jan Seli li pana e kiwen tawa jan Pona. jan Seli li pana e len tawa jan Pona. jan Pona li toki. jan seme li jo e kiwen?\n",
+      "gold": "jan Pona.",
+      "text": "jan Pona.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Pona en jan Seli li lon. jan Pona li pana e kiwen tawa jan Seli. jan Pona li pana e len tawa jan Seli. jan Seli li toki. jan seme li jo e len?\n",
+      "gold": "jan Seli.",
+      "text": "jan Seli.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Seli en jan Pona li lon. jan Seli li pana e kiwen tawa jan Pona. jan Seli li pana e len tawa jan Pona. jan Pona li toki. jan seme li jo e len?\n",
+      "gold": "jan Pona.",
+      "text": "jan Pona.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Pona en jan Seli li lon. jan Seli li pana e kiwen tawa jan Pona. jan Pona li pana e len tawa jan Seli. jan Seli li toki. jan seme li jo e kiwen?\n",
+      "gold": "jan Pona.",
+      "text": "jan Pona.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Seli en jan Pona li lon. jan Pona li pana e kiwen tawa jan Seli. jan Seli li pana e len tawa jan Pona. jan Pona li toki. jan seme li jo e kiwen?\n",
+      "gold": "jan Seli.",
+      "text": "jan Seli.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Pona en jan Seli li lon. jan Seli li pana e kiwen tawa jan Pona. jan Pona li pana e len tawa jan Seli. jan Seli li toki. jan seme li jo e len?\n",
+      "gold": "jan Seli.",
+      "text": "jan Pona.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": false
+    },
+    {
+      "prompt": "jan Seli en jan Pona li lon. jan Pona li pana e kiwen tawa jan Seli. jan Seli li pana e len tawa jan Pona. jan Pona li toki. jan seme li jo e len?\n",
+      "gold": "jan Pona.",
+      "text": "jan Seli.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": false
+    },
+    {
+      "prompt": "jan Seli en jan Kili li lon. jan Seli li pana e kiwen tawa jan Kili. jan Kili li pana e poki tawa jan Seli. jan Seli li toki. jan seme li jo e kiwen?\n",
+      "gold": "jan Kili.",
+      "text": "jan Kili.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Kili en jan Seli li lon. jan Kili li pana e kiwen tawa jan Seli. jan Seli li pana e poki tawa jan Kili. jan Kili li toki. jan seme li jo e kiwen?\n",
+      "gold": "jan Seli.",
+      "text": "jan Seli.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Seli en jan Kili li lon. jan Seli li pana e kiwen tawa jan Kili. jan Kili li pana e poki tawa jan Seli. jan Seli li toki. jan seme li jo e poki?\n",
+      "gold": "jan Seli.",
+      "text": "jan Seli.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Kili en jan Seli li lon. jan Kili li pana e kiwen tawa jan Seli. jan Seli li pana e poki tawa jan Kili. jan Kili li toki. jan seme li jo e poki?\n",
+      "gold": "jan Kili.",
+      "text": "jan Kili.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Seli en jan Kili li lon. jan Kili li pana e kiwen tawa jan Seli. jan Kili li pana e poki tawa jan Seli. jan Seli li toki. jan seme li jo e kiwen?\n",
+      "gold": "jan Seli.",
+      "text": "jan Seli.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Kili en jan Seli li lon. jan Seli li pana e kiwen tawa jan Kili. jan Seli li pana e poki tawa jan Kili. jan Kili li toki. jan seme li jo e kiwen?\n",
+      "gold": "jan Kili.",
+      "text": "jan Kili.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Seli en jan Kili li lon. jan Kili li pana e kiwen tawa jan Seli. jan Kili li pana e poki tawa jan Seli. jan Seli li toki. jan seme li jo e poki?\n",
+      "gold": "jan Seli.",
+      "text": "jan Seli.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Kili en jan Seli li lon. jan Seli li pana e kiwen tawa jan Kili. jan Seli li pana e poki tawa jan Kili. jan Kili li toki. jan seme li jo e poki?\n",
+      "gold": "jan Kili.",
+      "text": "jan Kili.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Seli en jan Pona li lon. jan Seli li pana e kiwen tawa jan Pona. jan Seli li pana e supa tawa jan Pona. jan Pona li toki. jan seme li jo e kiwen?\n",
+      "gold": "jan Pona.",
+      "text": "jan Pona.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Pona en jan Seli li lon. jan Pona li pana e kiwen tawa jan Seli. jan Pona li pana e supa tawa jan Seli. jan Seli li toki. jan seme li jo e kiwen?\n",
+      "gold": "jan Seli.",
+      "text": "jan Seli.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Seli en jan Pona li lon. jan Seli li pana e kiwen tawa jan Pona. jan Seli li pana e supa tawa jan Pona. jan Pona li toki. jan seme li jo e supa?\n",
+      "gold": "jan Pona.",
+      "text": "jan Pona.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Pona en jan Seli li lon. jan Pona li pana e kiwen tawa jan Seli. jan Pona li pana e supa tawa jan Seli. jan Seli li toki. jan seme li jo e supa?\n",
+      "gold": "jan Seli.",
+      "text": "jan Seli.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Seli en jan Pona li lon. jan Pona li pana e kiwen tawa jan Seli. jan Seli li pana e supa tawa jan Pona. jan Pona li toki. jan seme li jo e kiwen?\n",
+      "gold": "jan Seli.",
+      "text": "jan Seli.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Pona en jan Seli li lon. jan Seli li pana e kiwen tawa jan Pona. jan Pona li pana e supa tawa jan Seli. jan Seli li toki. jan seme li jo e kiwen?\n",
+      "gold": "jan Pona.",
+      "text": "jan Pona.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Seli en jan Pona li lon. jan Pona li pana e kiwen tawa jan Seli. jan Seli li pana e supa tawa jan Pona. jan Pona li toki. jan seme li jo e supa?\n",
+      "gold": "jan Pona.",
+      "text": "jan Pona.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Pona en jan Seli li lon. jan Seli li pana e kiwen tawa jan Pona. jan Pona li pana e supa tawa jan Seli. jan Seli li toki. jan seme li jo e supa?\n",
+      "gold": "jan Seli.",
+      "text": "jan Seli.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Seli en jan Pona li lon. jan Seli li pana e lipu tawa jan Pona. jan Pona li pana e len tawa jan Seli. jan Pona li toki. jan seme li jo e lipu?\n",
+      "gold": "jan Pona.",
+      "text": "jan Pona.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Pona en jan Seli li lon. jan Pona li pana e lipu tawa jan Seli. jan Seli li pana e len tawa jan Pona. jan Seli li toki. jan seme li jo e lipu?\n",
+      "gold": "jan Seli.",
+      "text": "jan Seli.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Seli en jan Pona li lon. jan Seli li pana e lipu tawa jan Pona. jan Pona li pana e len tawa jan Seli. jan Pona li toki. jan seme li jo e len?\n",
+      "gold": "jan Seli.",
+      "text": "jan Seli.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Pona en jan Seli li lon. jan Pona li pana e lipu tawa jan Seli. jan Seli li pana e len tawa jan Pona. jan Seli li toki. jan seme li jo e len?\n",
+      "gold": "jan Pona.",
+      "text": "jan Pona.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Seli en jan Pona li lon. jan Pona li pana e lipu tawa jan Seli. jan Pona li pana e len tawa jan Seli. jan Pona li toki. jan seme li jo e lipu?\n",
+      "gold": "jan Seli.",
+      "text": "jan Seli.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Pona en jan Seli li lon. jan Seli li pana e lipu tawa jan Pona. jan Seli li pana e len tawa jan Pona. jan Seli li toki. jan seme li jo e lipu?\n",
+      "gold": "jan Pona.",
+      "text": "jan Pona.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Seli en jan Pona li lon. jan Pona li pana e lipu tawa jan Seli. jan Pona li pana e len tawa jan Seli. jan Pona li toki. jan seme li jo e len?\n",
+      "gold": "jan Seli.",
+      "text": "jan Seli.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Pona en jan Seli li lon. jan Seli li pana e lipu tawa jan Pona. jan Seli li pana e len tawa jan Pona. jan Seli li toki. jan seme li jo e len?\n",
+      "gold": "jan Pona.",
+      "text": "jan Pona.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Seli en jan Kili li lon. jan Seli li pana e supa tawa jan Kili. jan Seli li pana e poki tawa jan Kili. jan Kili li toki. jan seme li jo e supa?\n",
+      "gold": "jan Kili.",
+      "text": "jan Kili.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Kili en jan Seli li lon. jan Kili li pana e supa tawa jan Seli. jan Kili li pana e poki tawa jan Seli. jan Seli li toki. jan seme li jo e supa?\n",
+      "gold": "jan Seli.",
+      "text": "jan Seli.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Seli en jan Kili li lon. jan Seli li pana e supa tawa jan Kili. jan Seli li pana e poki tawa jan Kili. jan Kili li toki. jan seme li jo e poki?\n",
+      "gold": "jan Kili.",
+      "text": "jan Kili.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Kili en jan Seli li lon. jan Kili li pana e supa tawa jan Seli. jan Kili li pana e poki tawa jan Seli. jan Seli li toki. jan seme li jo e poki?\n",
+      "gold": "jan Seli.",
+      "text": "jan Seli.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Seli en jan Kili li lon. jan Kili li pana e supa tawa jan Seli. jan Seli li pana e poki tawa jan Kili. jan Kili li toki. jan seme li jo e supa?\n",
+      "gold": "jan Seli.",
+      "text": "jan Kili.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": false
+    },
+    {
+      "prompt": "jan Kili en jan Seli li lon. jan Seli li pana e supa tawa jan Kili. jan Kili li pana e poki tawa jan Seli. jan Seli li toki. jan seme li jo e supa?\n",
+      "gold": "jan Kili.",
+      "text": "jan Kili.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Seli en jan Kili li lon. jan Kili li pana e supa tawa jan Seli. jan Seli li pana e poki tawa jan Kili. jan Kili li toki. jan seme li jo e poki?\n",
+      "gold": "jan Kili.",
+      "text": "jan Kili.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Kili en jan Seli li lon. jan Seli li pana e supa tawa jan Kili. jan Kili li pana e poki tawa jan Seli. jan Seli li toki. jan seme li jo e poki?\n",
+      "gold": "jan Seli.",
+      "text": "jan Kili.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": false
+    },
+    {
+      "prompt": "jan Seli en jan Kili li lon. jan Seli li pana e lipu tawa jan Kili. jan Seli li pana e supa tawa jan Kili. jan Kili li toki. jan seme li jo e lipu?\n",
+      "gold": "jan Kili.",
+      "text": "jan Kili.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Kili en jan Seli li lon. jan Kili li pana e lipu tawa jan Seli. jan Kili li pana e supa tawa jan Seli. jan Seli li toki. jan seme li jo e lipu?\n",
+      "gold": "jan Seli.",
+      "text": "jan Seli.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Seli en jan Kili li lon. jan Seli li pana e lipu tawa jan Kili. jan Seli li pana e supa tawa jan Kili. jan Kili li toki. jan seme li jo e supa?\n",
+      "gold": "jan Kili.",
+      "text": "jan Kili.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Kili en jan Seli li lon. jan Kili li pana e lipu tawa jan Seli. jan Kili li pana e supa tawa jan Seli. jan Seli li toki. jan seme li jo e supa?\n",
+      "gold": "jan Seli.",
+      "text": "jan Seli.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Seli en jan Kili li lon. jan Kili li pana e lipu tawa jan Seli. jan Seli li pana e supa tawa jan Kili. jan Kili li toki. jan seme li jo e lipu?\n",
+      "gold": "jan Seli.",
+      "text": "jan Kili.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": false
+    },
+    {
+      "prompt": "jan Kili en jan Seli li lon. jan Seli li pana e lipu tawa jan Kili. jan Kili li pana e supa tawa jan Seli. jan Seli li toki. jan seme li jo e lipu?\n",
+      "gold": "jan Kili.",
+      "text": "jan Kili.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Seli en jan Kili li lon. jan Kili li pana e lipu tawa jan Seli. jan Seli li pana e supa tawa jan Kili. jan Kili li toki. jan seme li jo e supa?\n",
+      "gold": "jan Kili.",
+      "text": "jan Kili.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Kili en jan Seli li lon. jan Seli li pana e lipu tawa jan Kili. jan Kili li pana e supa tawa jan Seli. jan Seli li toki. jan seme li jo e supa?\n",
+      "gold": "jan Seli.",
+      "text": "jan Kili.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": false
+    },
+    {
+      "prompt": "jan Kili en jan Seli li lon. jan Seli li pana e len tawa jan Kili. jan Kili li pana e ilo tawa jan Seli. jan Seli li toki. jan seme li jo e ilo?\n",
+      "gold": "jan Seli.",
+      "text": "jan Seli.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Seli en jan Kili li lon. jan Kili li pana e len tawa jan Seli. jan Seli li pana e ilo tawa jan Kili. jan Kili li toki. jan seme li jo e ilo?\n",
+      "gold": "jan Kili.",
+      "text": "jan Kili.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Kili en jan Seli li lon. jan Seli li pana e len tawa jan Kili. jan Kili li pana e ilo tawa jan Seli. jan Seli li toki. jan seme li jo e len?\n",
+      "gold": "jan Kili.",
+      "text": "jan Kili.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Seli en jan Kili li lon. jan Kili li pana e len tawa jan Seli. jan Seli li pana e ilo tawa jan Kili. jan Kili li toki. jan seme li jo e len?\n",
+      "gold": "jan Seli.",
+      "text": "jan Seli.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Kili en jan Seli li lon. jan Seli li pana e len tawa jan Kili. jan Seli li pana e ilo tawa jan Kili. jan Seli li toki. jan seme li jo e ilo?\n",
+      "gold": "jan Kili.",
+      "text": "jan Kili.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Seli en jan Kili li lon. jan Kili li pana e len tawa jan Seli. jan Kili li pana e ilo tawa jan Seli. jan Kili li toki. jan seme li jo e ilo?\n",
+      "gold": "jan Seli.",
+      "text": "jan Seli.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Kili en jan Seli li lon. jan Seli li pana e len tawa jan Kili. jan Seli li pana e ilo tawa jan Kili. jan Seli li toki. jan seme li jo e len?\n",
+      "gold": "jan Kili.",
+      "text": "jan Kili.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Seli en jan Kili li lon. jan Kili li pana e len tawa jan Seli. jan Kili li pana e ilo tawa jan Seli. jan Kili li toki. jan seme li jo e len?\n",
+      "gold": "jan Seli.",
+      "text": "jan Seli.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Pona en jan Seli li lon. jan Pona li pana e poki tawa jan Seli. jan Seli li pana e ilo tawa jan Pona. jan Pona li toki. jan seme li jo e poki?\n",
+      "gold": "jan Seli.",
+      "text": "jan Pona.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": false
+    },
+    {
+      "prompt": "jan Seli en jan Pona li lon. jan Seli li pana e poki tawa jan Pona. jan Pona li pana e ilo tawa jan Seli. jan Seli li toki. jan seme li jo e poki?\n",
+      "gold": "jan Pona.",
+      "text": "jan Pona.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Pona en jan Seli li lon. jan Pona li pana e poki tawa jan Seli. jan Seli li pana e ilo tawa jan Pona. jan Pona li toki. jan seme li jo e ilo?\n",
+      "gold": "jan Pona.",
+      "text": "jan Pona.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Seli en jan Pona li lon. jan Seli li pana e poki tawa jan Pona. jan Pona li pana e ilo tawa jan Seli. jan Seli li toki. jan seme li jo e ilo?\n",
+      "gold": "jan Seli.",
+      "text": "jan Pona.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": false
+    },
+    {
+      "prompt": "jan Pona en jan Seli li lon. jan Seli li pana e poki tawa jan Pona. jan Seli li pana e ilo tawa jan Pona. jan Pona li toki. jan seme li jo e poki?\n",
+      "gold": "jan Pona.",
+      "text": "jan Pona.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Seli en jan Pona li lon. jan Pona li pana e poki tawa jan Seli. jan Pona li pana e ilo tawa jan Seli. jan Seli li toki. jan seme li jo e poki?\n",
+      "gold": "jan Seli.",
+      "text": "jan Seli.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Pona en jan Seli li lon. jan Seli li pana e poki tawa jan Pona. jan Seli li pana e ilo tawa jan Pona. jan Pona li toki. jan seme li jo e ilo?\n",
+      "gold": "jan Pona.",
+      "text": "jan Pona.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Seli en jan Pona li lon. jan Pona li pana e poki tawa jan Seli. jan Pona li pana e ilo tawa jan Seli. jan Seli li toki. jan seme li jo e ilo?\n",
+      "gold": "jan Seli.",
+      "text": "jan Seli.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Seli en jan Pona li lon. jan Seli li pana e lipu tawa jan Pona. jan Seli li pana e ilo tawa jan Pona. jan Pona li toki. jan seme li jo e lipu?\n",
+      "gold": "jan Pona.",
+      "text": "jan Pona.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Pona en jan Seli li lon. jan Pona li pana e lipu tawa jan Seli. jan Pona li pana e ilo tawa jan Seli. jan Seli li toki. jan seme li jo e lipu?\n",
+      "gold": "jan Seli.",
+      "text": "jan Seli.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Seli en jan Pona li lon. jan Seli li pana e lipu tawa jan Pona. jan Seli li pana e ilo tawa jan Pona. jan Pona li toki. jan seme li jo e ilo?\n",
+      "gold": "jan Pona.",
+      "text": "jan Pona.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Pona en jan Seli li lon. jan Pona li pana e lipu tawa jan Seli. jan Pona li pana e ilo tawa jan Seli. jan Seli li toki. jan seme li jo e ilo?\n",
+      "gold": "jan Seli.",
+      "text": "jan Seli.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Seli en jan Pona li lon. jan Pona li pana e lipu tawa jan Seli. jan Seli li pana e ilo tawa jan Pona. jan Pona li toki. jan seme li jo e lipu?\n",
+      "gold": "jan Seli.",
+      "text": "jan Pona.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": false
+    },
+    {
+      "prompt": "jan Pona en jan Seli li lon. jan Seli li pana e lipu tawa jan Pona. jan Pona li pana e ilo tawa jan Seli. jan Seli li toki. jan seme li jo e lipu?\n",
+      "gold": "jan Pona.",
+      "text": "jan Pona.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Seli en jan Pona li lon. jan Pona li pana e lipu tawa jan Seli. jan Seli li pana e ilo tawa jan Pona. jan Pona li toki. jan seme li jo e ilo?\n",
+      "gold": "jan Pona.",
+      "text": "jan Pona.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Pona en jan Seli li lon. jan Seli li pana e lipu tawa jan Pona. jan Pona li pana e ilo tawa jan Seli. jan Seli li toki. jan seme li jo e ilo?\n",
+      "gold": "jan Seli.",
+      "text": "jan Pona.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": false
+    },
+    {
+      "prompt": "jan Pona en jan Kili li lon. jan Pona li pana e len tawa jan Kili. jan Pona li pana e kiwen tawa jan Kili. jan Kili li toki. jan seme li jo e kiwen?\n",
+      "gold": "jan Kili.",
+      "text": "jan Kili.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Kili en jan Pona li lon. jan Kili li pana e len tawa jan Pona. jan Kili li pana e kiwen tawa jan Pona. jan Pona li toki. jan seme li jo e kiwen?\n",
+      "gold": "jan Pona.",
+      "text": "jan Pona.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Pona en jan Kili li lon. jan Pona li pana e len tawa jan Kili. jan Pona li pana e kiwen tawa jan Kili. jan Kili li toki. jan seme li jo e len?\n",
+      "gold": "jan Kili.",
+      "text": "jan Kili.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Kili en jan Pona li lon. jan Kili li pana e len tawa jan Pona. jan Kili li pana e kiwen tawa jan Pona. jan Pona li toki. jan seme li jo e len?\n",
+      "gold": "jan Pona.",
+      "text": "jan Pona.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Pona en jan Kili li lon. jan Pona li pana e len tawa jan Kili. jan Kili li pana e kiwen tawa jan Pona. jan Kili li toki. jan seme li jo e kiwen?\n",
+      "gold": "jan Pona.",
+      "text": "jan Pona.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Kili en jan Pona li lon. jan Kili li pana e len tawa jan Pona. jan Pona li pana e kiwen tawa jan Kili. jan Pona li toki. jan seme li jo e kiwen?\n",
+      "gold": "jan Kili.",
+      "text": "jan Kili.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Pona en jan Kili li lon. jan Pona li pana e len tawa jan Kili. jan Kili li pana e kiwen tawa jan Pona. jan Kili li toki. jan seme li jo e len?\n",
+      "gold": "jan Kili.",
+      "text": "jan Kili.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Kili en jan Pona li lon. jan Kili li pana e len tawa jan Pona. jan Pona li pana e kiwen tawa jan Kili. jan Pona li toki. jan seme li jo e len?\n",
+      "gold": "jan Pona.",
+      "text": "jan Pona.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Kili en jan Seli li lon. jan Kili li pana e poki tawa jan Seli. jan Seli li pana e kiwen tawa jan Kili. jan Seli li toki. jan seme li jo e poki?\n",
+      "gold": "jan Seli.",
+      "text": "jan Seli.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Seli en jan Kili li lon. jan Seli li pana e poki tawa jan Kili. jan Kili li pana e kiwen tawa jan Seli. jan Kili li toki. jan seme li jo e poki?\n",
+      "gold": "jan Kili.",
+      "text": "jan Kili.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Kili en jan Seli li lon. jan Kili li pana e poki tawa jan Seli. jan Seli li pana e kiwen tawa jan Kili. jan Seli li toki. jan seme li jo e kiwen?\n",
+      "gold": "jan Kili.",
+      "text": "jan Kili.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Seli en jan Kili li lon. jan Seli li pana e poki tawa jan Kili. jan Kili li pana e kiwen tawa jan Seli. jan Kili li toki. jan seme li jo e kiwen?\n",
+      "gold": "jan Seli.",
+      "text": "jan Seli.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Kili en jan Seli li lon. jan Seli li pana e poki tawa jan Kili. jan Seli li pana e kiwen tawa jan Kili. jan Seli li toki. jan seme li jo e poki?\n",
+      "gold": "jan Kili.",
+      "text": "jan Kili.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Seli en jan Kili li lon. jan Kili li pana e poki tawa jan Seli. jan Kili li pana e kiwen tawa jan Seli. jan Kili li toki. jan seme li jo e poki?\n",
+      "gold": "jan Seli.",
+      "text": "jan Seli.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Kili en jan Seli li lon. jan Seli li pana e poki tawa jan Kili. jan Seli li pana e kiwen tawa jan Kili. jan Seli li toki. jan seme li jo e kiwen?\n",
+      "gold": "jan Kili.",
+      "text": "jan Kili.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Seli en jan Kili li lon. jan Kili li pana e poki tawa jan Seli. jan Kili li pana e kiwen tawa jan Seli. jan Kili li toki. jan seme li jo e kiwen?\n",
+      "gold": "jan Seli.",
+      "text": "jan Seli.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Pona en jan Seli li lon. jan Seli li pana e supa tawa jan Pona. jan Pona li pana e kiwen tawa jan Seli. jan Pona li toki. jan seme li jo e kiwen?\n",
+      "gold": "jan Seli.",
+      "text": "jan Seli.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Seli en jan Pona li lon. jan Pona li pana e supa tawa jan Seli. jan Seli li pana e kiwen tawa jan Pona. jan Seli li toki. jan seme li jo e kiwen?\n",
+      "gold": "jan Pona.",
+      "text": "jan Pona.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Pona en jan Seli li lon. jan Seli li pana e supa tawa jan Pona. jan Pona li pana e kiwen tawa jan Seli. jan Pona li toki. jan seme li jo e supa?\n",
+      "gold": "jan Pona.",
+      "text": "jan Pona.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Seli en jan Pona li lon. jan Pona li pana e supa tawa jan Seli. jan Seli li pana e kiwen tawa jan Pona. jan Seli li toki. jan seme li jo e supa?\n",
+      "gold": "jan Seli.",
+      "text": "jan Seli.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Pona en jan Seli li lon. jan Seli li pana e supa tawa jan Pona. jan Seli li pana e kiwen tawa jan Pona. jan Pona li toki. jan seme li jo e kiwen?\n",
+      "gold": "jan Pona.",
+      "text": "jan Pona.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Seli en jan Pona li lon. jan Pona li pana e supa tawa jan Seli. jan Pona li pana e kiwen tawa jan Seli. jan Seli li toki. jan seme li jo e kiwen?\n",
+      "gold": "jan Seli.",
+      "text": "jan Seli.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Pona en jan Seli li lon. jan Seli li pana e supa tawa jan Pona. jan Seli li pana e kiwen tawa jan Pona. jan Pona li toki. jan seme li jo e supa?\n",
+      "gold": "jan Pona.",
+      "text": "jan Pona.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Seli en jan Pona li lon. jan Pona li pana e supa tawa jan Seli. jan Pona li pana e kiwen tawa jan Seli. jan Seli li toki. jan seme li jo e supa?\n",
+      "gold": "jan Seli.",
+      "text": "jan Seli.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Pona en jan Seli li lon. jan Pona li pana e len tawa jan Seli. jan Pona li pana e lipu tawa jan Seli. jan Pona li toki. jan seme li jo e lipu?\n",
+      "gold": "jan Seli.",
+      "text": "jan Seli.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Seli en jan Pona li lon. jan Seli li pana e len tawa jan Pona. jan Seli li pana e lipu tawa jan Pona. jan Seli li toki. jan seme li jo e lipu?\n",
+      "gold": "jan Pona.",
+      "text": "jan Pona.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Pona en jan Seli li lon. jan Pona li pana e len tawa jan Seli. jan Pona li pana e lipu tawa jan Seli. jan Pona li toki. jan seme li jo e len?\n",
+      "gold": "jan Seli.",
+      "text": "jan Seli.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Seli en jan Pona li lon. jan Seli li pana e len tawa jan Pona. jan Seli li pana e lipu tawa jan Pona. jan Seli li toki. jan seme li jo e len?\n",
+      "gold": "jan Pona.",
+      "text": "jan Pona.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Pona en jan Seli li lon. jan Pona li pana e len tawa jan Seli. jan Seli li pana e lipu tawa jan Pona. jan Pona li toki. jan seme li jo e lipu?\n",
+      "gold": "jan Pona.",
+      "text": "jan Pona.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Seli en jan Pona li lon. jan Seli li pana e len tawa jan Pona. jan Pona li pana e lipu tawa jan Seli. jan Seli li toki. jan seme li jo e lipu?\n",
+      "gold": "jan Seli.",
+      "text": "jan Seli.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Pona en jan Seli li lon. jan Pona li pana e len tawa jan Seli. jan Seli li pana e lipu tawa jan Pona. jan Pona li toki. jan seme li jo e len?\n",
+      "gold": "jan Seli.",
+      "text": "jan Seli.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Seli en jan Pona li lon. jan Seli li pana e len tawa jan Pona. jan Pona li pana e lipu tawa jan Seli. jan Seli li toki. jan seme li jo e len?\n",
+      "gold": "jan Pona.",
+      "text": "jan Pona.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Kili en jan Seli li lon. jan Kili li pana e poki tawa jan Seli. jan Kili li pana e supa tawa jan Seli. jan Kili li toki. jan seme li jo e supa?\n",
+      "gold": "jan Seli.",
+      "text": "jan Seli.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Seli en jan Kili li lon. jan Seli li pana e poki tawa jan Kili. jan Seli li pana e supa tawa jan Kili. jan Seli li toki. jan seme li jo e supa?\n",
+      "gold": "jan Kili.",
+      "text": "jan Kili.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Kili en jan Seli li lon. jan Kili li pana e poki tawa jan Seli. jan Kili li pana e supa tawa jan Seli. jan Kili li toki. jan seme li jo e poki?\n",
+      "gold": "jan Seli.",
+      "text": "jan Seli.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Seli en jan Kili li lon. jan Seli li pana e poki tawa jan Kili. jan Seli li pana e supa tawa jan Kili. jan Seli li toki. jan seme li jo e poki?\n",
+      "gold": "jan Kili.",
+      "text": "jan Kili.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Kili en jan Seli li lon. jan Kili li pana e poki tawa jan Seli. jan Seli li pana e supa tawa jan Kili. jan Kili li toki. jan seme li jo e supa?\n",
+      "gold": "jan Kili.",
+      "text": "jan Kili.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Seli en jan Kili li lon. jan Seli li pana e poki tawa jan Kili. jan Kili li pana e supa tawa jan Seli. jan Seli li toki. jan seme li jo e supa?\n",
+      "gold": "jan Seli.",
+      "text": "jan Kili.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": false
+    },
+    {
+      "prompt": "jan Kili en jan Seli li lon. jan Kili li pana e poki tawa jan Seli. jan Seli li pana e supa tawa jan Kili. jan Kili li toki. jan seme li jo e poki?\n",
+      "gold": "jan Seli.",
+      "text": "jan Kili.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": false
+    },
+    {
+      "prompt": "jan Seli en jan Kili li lon. jan Seli li pana e poki tawa jan Kili. jan Kili li pana e supa tawa jan Seli. jan Seli li toki. jan seme li jo e poki?\n",
+      "gold": "jan Kili.",
+      "text": "jan Kili.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Kili en jan Seli li lon. jan Seli li pana e supa tawa jan Kili. jan Kili li pana e lipu tawa jan Seli. jan Seli li toki. jan seme li jo e lipu?\n",
+      "gold": "jan Seli.",
+      "text": "jan Kili.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": false
+    },
+    {
+      "prompt": "jan Seli en jan Kili li lon. jan Kili li pana e supa tawa jan Seli. jan Seli li pana e lipu tawa jan Kili. jan Kili li toki. jan seme li jo e lipu?\n",
+      "gold": "jan Kili.",
+      "text": "jan Kili.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Kili en jan Seli li lon. jan Seli li pana e supa tawa jan Kili. jan Kili li pana e lipu tawa jan Seli. jan Seli li toki. jan seme li jo e supa?\n",
+      "gold": "jan Kili.",
+      "text": "jan Kili.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Seli en jan Kili li lon. jan Kili li pana e supa tawa jan Seli. jan Seli li pana e lipu tawa jan Kili. jan Kili li toki. jan seme li jo e supa?\n",
+      "gold": "jan Seli.",
+      "text": "jan Kili.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": false
+    },
+    {
+      "prompt": "jan Kili en jan Seli li lon. jan Seli li pana e supa tawa jan Kili. jan Seli li pana e lipu tawa jan Kili. jan Seli li toki. jan seme li jo e lipu?\n",
+      "gold": "jan Kili.",
+      "text": "jan Kili.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Seli en jan Kili li lon. jan Kili li pana e supa tawa jan Seli. jan Kili li pana e lipu tawa jan Seli. jan Kili li toki. jan seme li jo e lipu?\n",
+      "gold": "jan Seli.",
+      "text": "jan Seli.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Kili en jan Seli li lon. jan Seli li pana e supa tawa jan Kili. jan Seli li pana e lipu tawa jan Kili. jan Seli li toki. jan seme li jo e supa?\n",
+      "gold": "jan Kili.",
+      "text": "jan Kili.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    },
+    {
+      "prompt": "jan Seli en jan Kili li lon. jan Kili li pana e supa tawa jan Seli. jan Kili li pana e lipu tawa jan Seli. jan Kili li toki. jan seme li jo e supa?\n",
+      "gold": "jan Seli.",
+      "text": "jan Seli.",
+      "tokens": 4,
+      "stop": "eos",
+      "correct": true
+    }
+  ],
+  "probes": {
+    "len+poki": {
+      "correct": 48,
+      "direction_pairs": 16,
+      "questions": {
+        "both_correct": 8,
+        "stories": 16
+      },
+      "first_agree": 48,
+      "last_agree": 48,
+      "encoded_prompts_seen": 0,
+      "rows": [
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": false
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": false
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": false
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": false
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": false
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": false
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": false
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": false
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": false
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": false
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": false
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": false
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": false
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": false
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": false
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": false
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        }
+      ]
+    },
+    "ilo+kiwen": {
+      "correct": 49,
+      "direction_pairs": 17,
+      "questions": {
+        "both_correct": 8,
+        "stories": 16
+      },
+      "first_agree": 49,
+      "last_agree": 47,
+      "encoded_prompts_seen": 0,
+      "rows": [
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": false
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": false
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": false
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": false
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": false
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": false
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": false
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": false
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": false
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": false
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": false
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": false
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": false
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": false
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": false
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Meli.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        },
+        {
+          "text": "jan Telo.",
+          "tokens": 4,
+          "stop": "eos",
+          "correct": true
+        }
+      ]
+    }
+  }
+}

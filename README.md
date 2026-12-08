@@ -61,6 +61,7 @@ python benchmark.py runs/mix/last.pt --out runs/mix/benchmark.json
 | [名字绑定](docs/entity-experiment.md)与[转手对照](docs/transfer-v2.md) | 转手实验的三个种子在 64 道平衡题上都达到 32 道正确，但每个模型都只报一个名字，32 对题没有一对全答对。 |
 | [第六轮训练与双问题诊断](docs/objective-v3.md) | 完成 15 次 3M 短训练。双问题教材组三次均答对 48/64 道开发题；固定故事、改问另一件物品时，物品归属不同的 16 段故事中，能两问都答对的均为 0 段。 |
 | [第七轮物品搭配与续训](docs/items-v4.md) | 把一半教材中的工具换成石头，并将两组等量续到 800 步。新组有两个种子答对全部 72 条教材，三个种子在留出的衣物和容器组合上均为 0/16 个问题对。 |
+| [第八轮训练策略](docs/graph-v5.md) | 改用同批对照问答，在词频相同的两种教材上训练。衣物和容器两问都对的成绩分别为 0、6、6 对和 8、6、0 对（各 16 对），教材搭配的优势随种子变化。 |
 | [独立 Qwen3 对照](experiments/context-v0.1/README.md) | 用现成模型检查选项偏差；[研究分支](https://github.com/3tea-1heart/toki-pona-language-model/tree/research/qwen-context-holdout-v02/experiments/claim-check-v0.4)另有选句与证据核对实验。 |
 
 为什么同时报告「逐题」和「成对」？例如问 `jan seme li jo e len?`（谁拿着衣物），把一句话从「Meli 把衣物交给 Telo」改成「Telo 把衣物交给 Meli」，答案也应该反过来。一个始终答 Telo 的模型也能在平衡题上拿一半，但同一对从不会全对。转手实验里，「只答最后一次交接的收件人」这一简单规则得到 48/64、16/32 对，超过第五轮的三个模型。第六轮的双问题教材组三次都追平了这条规则，详情见上表。
