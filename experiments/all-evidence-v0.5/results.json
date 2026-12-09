@@ -1,0 +1,225 @@
+{
+  "replay": {
+    "en": {
+      "qwen_top1_then_verify": {
+        "grounded": 8,
+        "correct_abstention": 4
+      },
+      "full_context": {
+        "grounded": 8,
+        "correct_abstention": 4
+      }
+    },
+    "tok": {
+      "qwen_top1_then_verify": {
+        "grounded": 5,
+        "correct_abstention": 4,
+        "miss": 3
+      },
+      "full_context": {
+        "grounded": 8,
+        "correct_abstention": 4
+      }
+    }
+  },
+  "recovered": [
+    {
+      "id": "tok-371",
+      "gold_line": [
+        0
+      ],
+      "predictions": {
+        "qwen_top1_then_verify": [
+          "no_matching_fact",
+          null,
+          []
+        ],
+        "full_context": [
+          "supported",
+          "jan Nimi",
+          [
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tok-582",
+      "gold_line": [
+        1
+      ],
+      "predictions": {
+        "qwen_top1_then_verify": [
+          "no_matching_fact",
+          null,
+          []
+        ],
+        "full_context": [
+          "supported",
+          "jan Kute",
+          [
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tok-750",
+      "gold_line": [
+        1
+      ],
+      "predictions": {
+        "qwen_top1_then_verify": [
+          "no_matching_fact",
+          null,
+          []
+        ],
+        "full_context": [
+          "supported",
+          "jan Piko",
+          [
+            1
+          ]
+        ]
+      }
+    }
+  ],
+  "fresh": {
+    "tok": {
+      "lexical_top1_then_verify": {
+        "miss": 1,
+        "grounded": 3,
+        "correct_abstention": 2,
+        "answer_outside_contract": 2
+      },
+      "any_unique_positive": {
+        "grounded": 4,
+        "answer_outside_contract": 2,
+        "correct_abstention": 2
+      },
+      "full_context": {
+        "grounded": 4,
+        "correct_abstention": 4
+      }
+    },
+    "en": {
+      "lexical_top1_then_verify": {
+        "grounded": 4,
+        "answer_outside_contract": 3,
+        "correct_abstention": 1
+      },
+      "any_unique_positive": {
+        "grounded": 4,
+        "answer_outside_contract": 2,
+        "correct_abstention": 2
+      },
+      "full_context": {
+        "grounded": 4,
+        "correct_abstention": 4
+      }
+    }
+  },
+  "fresh_unsupported_outputs": [
+    {
+      "id": "tok-negation",
+      "policy": "any_unique_positive",
+      "prediction": [
+        "unique_positive",
+        "jan Lasi",
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "id": "en-negation",
+      "policy": "lexical_top1_then_verify",
+      "prediction": [
+        "supported",
+        "Lasi",
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "id": "en-negation",
+      "policy": "any_unique_positive",
+      "prediction": [
+        "unique_positive",
+        "Lasi",
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "id": "tok-competing",
+      "policy": "lexical_top1_then_verify",
+      "prediction": [
+        "supported",
+        "sewi pi supa loje",
+        [
+          0
+        ]
+      ]
+    },
+    {
+      "id": "en-competing",
+      "policy": "lexical_top1_then_verify",
+      "prediction": [
+        "supported",
+        "on top of the red shelf",
+        [
+          0
+        ]
+      ]
+    },
+    {
+      "id": "tok-unsupported",
+      "policy": "lexical_top1_then_verify",
+      "prediction": [
+        "supported",
+        "jan Peku",
+        [
+          0
+        ]
+      ]
+    },
+    {
+      "id": "tok-unsupported",
+      "policy": "any_unique_positive",
+      "prediction": [
+        "unique_positive",
+        "jan Peku",
+        [
+          0
+        ]
+      ]
+    },
+    {
+      "id": "en-unsupported",
+      "policy": "lexical_top1_then_verify",
+      "prediction": [
+        "supported",
+        "Peku",
+        [
+          0
+        ]
+      ]
+    },
+    {
+      "id": "en-unsupported",
+      "policy": "any_unique_positive",
+      "prediction": [
+        "unique_positive",
+        "Peku",
+        [
+          0
+        ]
+      ]
+    }
+  ],
+  "fresh_patterns": 16,
+  "full_context_order_checks": 96
+}

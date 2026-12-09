@@ -1,0 +1,18 @@
+[
+  {"id":"tok-possess","lang":"tok","question":"jan seme li jo e poki loje?","lines":["jan Noli li wile jo e poki loje.","jan Peku li jo e poki jelo.","jan Lasi li jo e poki loje."],"answer":"jan Lasi","evidence":[2]},
+  {"id":"en-possess","lang":"en","question":"Who has the red container?","lines":["Noli wants to have the red container.","Peku has the yellow container.","Lasi has the red container."],"answer":"Lasi","evidence":[2]},
+  {"id":"tok-attribution","lang":"tok","question":"jan Telo li toki e ni: jan seme li moku e kili laso?","lines":["jan Noli li toki e ni: jan Saku li moku e kili laso.","jan Telo li toki e ni: jan Lasi li moku e kili laso.","jan Telo li toki e ni: jan Peku li moku e kili loje."],"answer":"jan Lasi","evidence":[1]},
+  {"id":"en-attribution","lang":"en","question":"According to Telo, who ate the blue fruit?","lines":["Noli says Saku ate the blue fruit.","Telo says Lasi ate the blue fruit.","Telo says Peku ate the red fruit."],"answer":"Lasi","evidence":[1]},
+  {"id":"tok-repeat","lang":"tok","question":"jan seme li jo e lipu pimeja?","lines":["jan Peku li jo e lipu pimeja.","jan Noli li jo e lipu walo.","jan Peku li jo e lipu pimeja."],"answer":"jan Peku","evidence":[0,2]},
+  {"id":"en-repeat","lang":"en","question":"Who has the black book?","lines":["Peku has the black book.","Noli has the white book.","Peku has the black book."],"answer":"Peku","evidence":[0,2]},
+  {"id":"tok-time","lang":"tok","question":"tenpo ni la, jan seme li lon tomo kute?","lines":["tenpo pini la, jan Saku li lon tomo kute.","tenpo ni la, jan Peku li lon tomo kute.","jan Noli li wile tawa tomo kute."],"answer":"jan Peku","evidence":[1]},
+  {"id":"en-time","lang":"en","question":"Who is in the listening room right now?","lines":["Saku used to be in the listening room.","Peku is in the listening room right now.","Noli wants to go to the listening room."],"answer":"Peku","evidence":[1]},
+  {"id":"tok-negation","lang":"tok","question":"jan seme li jo e poki loje?","lines":["jan Noli li wile jo e poki loje.","jan Lasi li jo e poki loje.","jan Lasi li jo ala e poki loje."],"answer":null,"evidence":[]},
+  {"id":"en-negation","lang":"en","question":"Who has the red container?","lines":["Noli wants to have the red container.","Lasi has the red container.","Lasi does not have the red container."],"answer":null,"evidence":[]},
+  {"id":"tok-competing","lang":"tok","question":"ilo suno li lon seme?","lines":["ilo suno li lon sewi pi supa loje.","ilo suno li lon sewi pi supa laso.","jan Noli li alasa e ilo suno."],"answer":null,"evidence":[]},
+  {"id":"en-competing","lang":"en","question":"Where is the lamp?","lines":["The lamp is on top of the red shelf.","The lamp is on top of the blue shelf.","Noli looks for the lamp."],"answer":null,"evidence":[]},
+  {"id":"tok-unsupported","lang":"tok","question":"jan seme li jo e lipu pimeja?","lines":["jan Peku li jo e lipu pimeja.","jan Noli li pilin e ni: jan Peku li jo ala e lipu pimeja.","jan Lasi li wile jo e lipu pimeja."],"answer":null,"evidence":[]},
+  {"id":"en-unsupported","lang":"en","question":"Who has the black book?","lines":["Peku has the black book.","Noli thinks Peku does not have the black book.","Lasi wants to have the black book."],"answer":null,"evidence":[]},
+  {"id":"tok-no-fact","lang":"tok","question":"jan seme li jo e lipu pimeja?","lines":["jan Peku li wile jo e lipu pimeja.","jan Noli li jo e lipu walo.","jan Lasi li jo ala e lipu pimeja."],"answer":null,"evidence":[]},
+  {"id":"en-no-fact","lang":"en","question":"Who has the black book?","lines":["Peku wants to have the black book.","Noli has the white book.","Lasi does not have the black book."],"answer":null,"evidence":[]}
+]
