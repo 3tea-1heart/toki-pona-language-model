@@ -1,0 +1,188 @@
+[
+  {
+    "input": "experiments/graph-v5/two-classes-41.json",
+    "mode": "two-classes",
+    "seed": 41,
+    "primary": {
+      "total": 48,
+      "sameOwnerCorrect": 32,
+      "shortcutAgreement": 48,
+      "shortcutCorrect": 48,
+      "questionOnly": 0,
+      "speakerOnly": 8,
+      "speakerOnlyInvariant": 16,
+      "questionAndSpeaker": 0,
+      "questionSpeakerAndEventOrder": 0,
+      "eventOrderOnly": 8,
+      "eventOrderOnlyInvariant": 16
+    },
+    "secondary": {
+      "total": 48,
+      "sameOwnerCorrect": 32,
+      "shortcutAgreement": 40,
+      "shortcutCorrect": 48,
+      "questionOnly": 4,
+      "speakerOnly": 4,
+      "speakerOnlyInvariant": 8,
+      "questionAndSpeaker": 0,
+      "questionSpeakerAndEventOrder": 0,
+      "eventOrderOnly": 8,
+      "eventOrderOnlyInvariant": 16
+    }
+  },
+  {
+    "input": "experiments/graph-v5/two-classes-42.json",
+    "mode": "two-classes",
+    "seed": 42,
+    "primary": {
+      "total": 53,
+      "sameOwnerCorrect": 32,
+      "shortcutAgreement": 53,
+      "shortcutCorrect": 48,
+      "questionOnly": 6,
+      "speakerOnly": 8,
+      "speakerOnlyInvariant": 11,
+      "questionAndSpeaker": 1,
+      "questionSpeakerAndEventOrder": 0,
+      "eventOrderOnly": 9,
+      "eventOrderOnlyInvariant": 13
+    },
+    "secondary": {
+      "total": 48,
+      "sameOwnerCorrect": 32,
+      "shortcutAgreement": 36,
+      "shortcutCorrect": 48,
+      "questionOnly": 6,
+      "speakerOnly": 2,
+      "speakerOnlyInvariant": 4,
+      "questionAndSpeaker": 0,
+      "questionSpeakerAndEventOrder": 0,
+      "eventOrderOnly": 6,
+      "eventOrderOnlyInvariant": 12
+    }
+  },
+  {
+    "input": "experiments/graph-v5/two-classes-43.json",
+    "mode": "two-classes",
+    "seed": 43,
+    "primary": {
+      "total": 50,
+      "sameOwnerCorrect": 32,
+      "shortcutAgreement": 58,
+      "shortcutCorrect": 48,
+      "questionOnly": 6,
+      "speakerOnly": 4,
+      "speakerOnlyInvariant": 6,
+      "questionAndSpeaker": 0,
+      "questionSpeakerAndEventOrder": 0,
+      "eventOrderOnly": 6,
+      "eventOrderOnlyInvariant": 10
+    },
+    "secondary": {
+      "total": 51,
+      "sameOwnerCorrect": 32,
+      "shortcutAgreement": 35,
+      "shortcutCorrect": 48,
+      "questionOnly": 8,
+      "speakerOnly": 3,
+      "speakerOnlyInvariant": 3,
+      "questionAndSpeaker": 0,
+      "questionSpeakerAndEventOrder": 0,
+      "eventOrderOnly": 9,
+      "eventOrderOnlyInvariant": 15
+    }
+  },
+  {
+    "input": "experiments/graph-v5/triangle-41.json",
+    "mode": "triangle",
+    "seed": 41,
+    "primary": {
+      "total": 48,
+      "sameOwnerCorrect": 32,
+      "shortcutAgreement": 64,
+      "shortcutCorrect": 48,
+      "questionOnly": 8,
+      "speakerOnly": 0,
+      "speakerOnlyInvariant": 0,
+      "questionAndSpeaker": 0,
+      "questionSpeakerAndEventOrder": 0,
+      "eventOrderOnly": 8,
+      "eventOrderOnlyInvariant": 16
+    },
+    "secondary": {
+      "total": 49,
+      "sameOwnerCorrect": 32,
+      "shortcutAgreement": 33,
+      "shortcutCorrect": 48,
+      "questionOnly": 8,
+      "speakerOnly": 1,
+      "speakerOnlyInvariant": 1,
+      "questionAndSpeaker": 0,
+      "questionSpeakerAndEventOrder": 0,
+      "eventOrderOnly": 8,
+      "eventOrderOnlyInvariant": 15
+    }
+  },
+  {
+    "input": "experiments/graph-v5/triangle-42.json",
+    "mode": "triangle",
+    "seed": 42,
+    "primary": {
+      "total": 49,
+      "sameOwnerCorrect": 32,
+      "shortcutAgreement": 59,
+      "shortcutCorrect": 48,
+      "questionOnly": 6,
+      "speakerOnly": 3,
+      "speakerOnlyInvariant": 5,
+      "questionAndSpeaker": 0,
+      "questionSpeakerAndEventOrder": 0,
+      "eventOrderOnly": 6,
+      "eventOrderOnlyInvariant": 11
+    },
+    "secondary": {
+      "total": 48,
+      "sameOwnerCorrect": 32,
+      "shortcutAgreement": 36,
+      "shortcutCorrect": 48,
+      "questionOnly": 6,
+      "speakerOnly": 2,
+      "speakerOnlyInvariant": 4,
+      "questionAndSpeaker": 0,
+      "questionSpeakerAndEventOrder": 0,
+      "eventOrderOnly": 6,
+      "eventOrderOnlyInvariant": 12
+    }
+  },
+  {
+    "input": "experiments/graph-v5/triangle-43.json",
+    "mode": "triangle",
+    "seed": 43,
+    "primary": {
+      "total": 48,
+      "sameOwnerCorrect": 32,
+      "shortcutAgreement": 48,
+      "shortcutCorrect": 48,
+      "questionOnly": 0,
+      "speakerOnly": 7,
+      "speakerOnlyInvariant": 14,
+      "questionAndSpeaker": 0,
+      "questionSpeakerAndEventOrder": 0,
+      "eventOrderOnly": 7,
+      "eventOrderOnlyInvariant": 14
+    },
+    "secondary": {
+      "total": 48,
+      "sameOwnerCorrect": 32,
+      "shortcutAgreement": 40,
+      "shortcutCorrect": 48,
+      "questionOnly": 4,
+      "speakerOnly": 4,
+      "speakerOnlyInvariant": 8,
+      "questionAndSpeaker": 0,
+      "questionSpeakerAndEventOrder": 0,
+      "eventOrderOnly": 5,
+      "eventOrderOnlyInvariant": 10
+    }
+  }
+]
