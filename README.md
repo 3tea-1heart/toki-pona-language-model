@@ -66,6 +66,11 @@ python benchmark.py runs/mix/last.pt --out runs/mix/benchmark.json
 
 为什么同时报告「逐题」和「成对」？例如问 `jan seme li jo e len?`（谁拿着衣物），把一句话从「Meli 把衣物交给 Telo」改成「Telo 把衣物交给 Meli」，答案也应该反过来。一个始终答 Telo 的模型也能在平衡题上拿一半，但同一对从不会全对。转手实验里，「只答最后一次交接的收件人」这一简单规则得到 48/64、16/32 对，超过第五轮的三个模型。第六轮的双问题教材组三次都追平了这条规则，详情见上表。
 
+### 后续核查：原生模型与证据核对分开看
+
+- [原生模型 · 说话者对照](https://github.com/3tea-1heart/toki-pona-language-model/blob/224fee0a012e1de2939a74d9f62b6a1ba22d0f13/experiments/native-speaker-audit/README.md)：重算六份既有输出。衣物与容器不换主人、只换最后开口的人时，一个种子的答案在 16 对上全部改变。两种物品组合均无任何八题组全对。这是同模板诊断，不是泛化成绩。
+- [Qwen3 保存输出 · 整段证据核对](https://github.com/3tea-1heart/toki-pona-language-model/blob/323bf6a2f8f25c4c8d614deff5830a8cd8edb637/experiments/all-evidence-v0.5/README.md)：用同一个规则核对器读整段，旧开发集的道本语有据答案从 5/8 到 8/8，原来 8 道英／道本语应拒答题仍全部拒答。没有重新运行 Qwen3、训练原生模型或把核对器合并到主线。
+
 先验证模型能否跟住一个从没见过的名字和一次物品转手，再考虑扩大模型。道本语聊天、象形文字（sitelen pona）、可选中日英翻译和 DeepSeek Harness 接入是[后续规划](docs/project-plan.md)，不是当前功能。
 
 [评测协议](docs/benchmark.md) · [调研与第三方清单](docs/research.md) · [教学与教师提示词](docs/prompts.md) · [开发交接](AGENTS.md) · [数据来源与许可](DATA_LICENSES.md) · [代码 MIT 许可](LICENSE)
