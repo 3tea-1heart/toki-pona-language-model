@@ -1,0 +1,131 @@
+{
+  "mode": "dialogue",
+  "seed": 41,
+  "device": "cuda",
+  "torch": "2.0.0+cu118",
+  "parameters": 9508160,
+  "train_examples": 3200,
+  "validation_examples": 24,
+  "cumulative_target_tokens": 138712,
+  "run_seconds": 18.2828188,
+  "run_target_tokens_s": 7587.0138799384695,
+  "start_step": 0,
+  "lr": 0.00035355339059327376,
+  "grad_norm": 0.7746292948722839,
+  "logs": [
+    {
+      "step": 0,
+      "train_nll": 6.382554063849301,
+      "held_author_nll": 6.440142941474915
+    },
+    {
+      "step": 25,
+      "train_nll": 2.347961616167421,
+      "held_author_nll": 4.113082848603909
+    },
+    {
+      "step": 50,
+      "train_nll": 2.828153819793757,
+      "held_author_nll": 4.164918023806352
+    },
+    {
+      "step": 75,
+      "train_nll": 2.5370951560995043,
+      "held_author_nll": 4.52294380573126
+    },
+    {
+      "step": 100,
+      "train_nll": 2.7464351600005377,
+      "held_author_nll": 4.417411130208236
+    },
+    {
+      "step": 125,
+      "train_nll": 3.293673443227625,
+      "held_author_nll": 5.093372440338134
+    },
+    {
+      "step": 150,
+      "train_nll": 3.203774258859415,
+      "held_author_nll": 4.61874824487246
+    },
+    {
+      "step": 175,
+      "train_nll": 3.2099102302704696,
+      "held_author_nll": 5.499190790836628
+    },
+    {
+      "step": 200,
+      "train_nll": 3.6382582696743815,
+      "held_author_nll": 5.6982468348283035
+    },
+    {
+      "step": 225,
+      "train_nll": 3.8925218195976243,
+      "held_author_nll": 6.256403795572427
+    },
+    {
+      "step": 250,
+      "train_nll": 3.7641995007202875,
+      "held_author_nll": 6.221358191967011
+    },
+    {
+      "step": 275,
+      "train_nll": 3.7958428111765024,
+      "held_author_nll": 6.139291900854844
+    },
+    {
+      "step": 300,
+      "train_nll": 3.644350166599755,
+      "held_author_nll": 6.107350296240586
+    },
+    {
+      "step": 325,
+      "train_nll": 3.8200277908192692,
+      "held_author_nll": 5.908089886261867
+    },
+    {
+      "step": 350,
+      "train_nll": 4.066343195739132,
+      "held_author_nll": 5.991524068208841
+    },
+    {
+      "step": 375,
+      "train_nll": 3.872420624623133,
+      "held_author_nll": 5.743519915067233
+    },
+    {
+      "step": 400,
+      "train_nll": 3.7867641121203546,
+      "held_author_nll": 5.749319432331966
+    }
+  ],
+  "samples": [
+    {
+      "prompt": "akesi li",
+      "text": " seme?",
+      "tokens": 3,
+      "stop": "eos"
+    },
+    {
+      "prompt": "toki!",
+      "text": " sina pilin!",
+      "tokens": 5,
+      "stop": "eos"
+    },
+    {
+      "prompt": "jan Seli li jo e ilo. jan Pona li jo e len. jan seme li jo e ilo?\n",
+      "text": "pona.",
+      "tokens": 2,
+      "stop": "eos"
+    }
+  ],
+  "names": "char",
+  "size": "10M",
+  "fixed_train_shape": false,
+  "objective": "qa-answer",
+  "run_supervised_targets": 35565,
+  "allocated_peak_MiB": 246.47900390625,
+  "reserved_peak_MiB": 298.0,
+  "wddm_dedicated_sample_peak_MiB": 388.6875,
+  "wddm_samples": 69
+}

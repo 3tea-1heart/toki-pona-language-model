@@ -10,6 +10,19 @@ from transfer_pairs import pairs, lessons, question_lessons
 
 
 class Basics(unittest.TestCase):
+    def test_dialogue_final_turn_and_holdout(self):
+        from dialogue import curriculum, HELD, QUESTIONS, scene
+        from tokenizer import EOS, PAD
+        docs = curriculum()
+        self.assertEqual(len(docs), 3200)
+        for a,b in HELD:
+            for kind in ("forward","reverse","change"):
+                for x,y in ((a,b),(b,a)):
+                    self.assertFalse(any(doc.startswith(scene(x,y,kind)+"\n") for doc in docs))
+        doc = next(d for d in docs if QUESTIONS[0] in d)
+        targets = prediction_targets(example(doc)[None], "qa-answer")
+        self.assertEqual(targets[targets != PAD].tolist(), encode(doc.splitlines()[-1])+[EOS])
+
     def test_graph_curriculum(self):
         from collections import Counter
         from graph_lessons import MODES, batch_indices, edges, graph_lessons

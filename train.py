@@ -23,6 +23,9 @@ def datasets(mode):
     source = json.loads((ROOT / "data/cc0.json").read_text(encoding="utf-8"))
     valid = [r["text"] for r in source if r["author"] == "hecko"]
     human = [r["text"] for r in source if r["author"] != "hecko"]
+    if mode == "dialogue":
+        from dialogue import curriculum
+        return curriculum(), valid
     if mode in GRAPH_MODES:
         return graph_lessons(mode), valid
     if mode == "crossed-items":
@@ -58,7 +61,7 @@ def prediction_targets(seq, objective):
         return targets
     # QA examples use a newline between question and answer; standalone prose has none.
     newline = seq[:, :-1] == BYTE_BASE + ord("\n")
-    before_answer = newline.any(dim=1, keepdim=True) & (newline.cumsum(dim=1) == 0)
+    before_answer = newline.cumsum(dim=1) < newline.sum(dim=1, keepdim=True)
     return targets.masked_fill(before_answer, PAD)
 
 
@@ -112,7 +115,8 @@ def generate(net, prompt, device, limit=32, names="char", reverse_slots=False):
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--mode", choices=["fit", "mix", "transfer", "pair-fit", "transfer-only", "both-questions", "crossed-items", *GRAPH_MODES], default="fit")
+    parser.add_argument("--mode", choices=["fit", "mix", "transfer", "pair-fit", "transfer-only", "both-questions", "crossed-items", "dialogue", *GRAPH_MODES], default="fit")
+    parser.add_argument("--size", choices=["3M", "10M"], default="3M")
     parser.add_argument("--device", choices=["cpu", "cuda"], default="cpu")
     parser.add_argument("--steps", type=int, default=100, help="total optimizer steps, including restored steps")
     parser.add_argument("--seed", type=int, default=41)
@@ -125,6 +129,10 @@ def main():
     parser.add_argument("--fixed-train-shape", action="store_true",
                         help="pad both experiment arms to 128 positions per example")
     args = parser.parse_args()
+    if args.mode == "dialogue" and (args.objective != "qa-answer" or args.names != "char" or args.steps > 400):
+        parser.error("dialogue requires --objective qa-answer, char, and at most 400 steps")
+    if args.size != "3M" and args.mode != "dialogue":
+        parser.error("10M is enabled for dialogue")
     if not 1 <= args.steps <= 1000:
         parser.error("smoke steps must be within 1..1000")
     torch.set_num_threads(4)
@@ -143,10 +151,12 @@ def main():
     if args.mode in GRAPH_MODES and len(train) != 144:
         raise ValueError("graph modes require all 144 rows to fit the context")
     val = [x for x in val if len(x)-1 <= CONTEXT]
-    identity = hashlib.sha256(repr((WORDS,CONFIGS["3M"],[x.tolist() for x in train],args.seed,args.mode)).encode()).hexdigest()
+    if args.mode == "dialogue" and len(train) != 3200:
+        raise ValueError("dialogue curriculum truncated")
+    identity = hashlib.sha256(repr((WORDS,CONFIGS[args.size],[x.tolist() for x in train],args.seed,args.mode)).encode()).hexdigest()
     if args.fixed_train_shape or args.names != "char":
         identity = hashlib.sha256(repr((identity,args.fixed_train_shape,args.names)).encode()).hexdigest()
-    net = Model().to(device)
+    net = Model(args.size).to(device)
     optimizer = torch.optim.AdamW(net.parameters(), lr=0.001, betas=(0.9,0.95))
     args.out.mkdir(parents=True, exist_ok=True)
     path = args.out / "last.pt"
@@ -171,17 +181,19 @@ def main():
     logs = []
     for step in range(start, args.steps + 1):
         if step == start or step % 25 == 0 or step == args.steps:
-            logs.append({"step": step, "train_nll": evaluate(net, train, device),
+            logs.append({"step": step, "train_nll": evaluate(net, train[:64] if args.mode == "dialogue" else train, device),
                          "held_author_nll": evaluate(net, val, device)})
         if step != start and (step % 25 == 0 or step == args.steps):
             tmp = path.with_suffix(".tmp")
-            torch.save(dict(net=net.state_dict(), optimizer=optimizer.state_dict(), identity=identity, names=args.names, objective=args.objective,
+            torch.save(dict(net=net.state_dict(), optimizer=optimizer.state_dict(), identity=identity, names=args.names, objective=args.objective, size=args.size, mode=args.mode,
                             step=step, seen=seen), tmp)
             os.replace(tmp, path)
         if step == args.steps:
             break
         rng = random.Random(args.seed + step)
         indices = batch_indices(step, args.seed) if args.mode in GRAPH_MODES else rng.choices(range(len(train)), k=8)
+        if args.mode == "dialogue":
+            indices = range(step * 8, step * 8 + 8)
         batch = [train[i] for i in indices]
         lr = 0.001 * min(1, (step+1)/5) / math.sqrt(max(1, (step+1)/50))
         optimizer.param_groups[0]["lr"] = lr
@@ -202,7 +214,7 @@ def main():
                   validation_examples=len(val), cumulative_target_tokens=seen,
                   run_seconds=elapsed, run_target_tokens_s=(seen-seen_at_start)/elapsed,
                   start_step=start, lr=lr, grad_norm=float(grad), logs=logs, samples=samples)
-    report.update(names=args.names, fixed_train_shape=args.fixed_train_shape, objective=args.objective,
+    report.update(names=args.names, size=args.size, fixed_train_shape=args.fixed_train_shape, objective=args.objective,
                   run_supervised_targets=supervised)
     if args.branch_from:
         report["parent_sha256"] = hashlib.sha256(args.branch_from.read_bytes()).hexdigest()

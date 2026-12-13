@@ -1,6 +1,17 @@
 # jan lili · 道本语小语言模型
 
-把故事里两个人的名字互换，小模型还知道书在谁手里吗？jan lili 是一个从零训练的道本语（toki pona）模型实验。它把日常语境里的小问题做成可复现的测试：谁拿着什么、东西交给了谁、换个名字后答案该不该变。它适合想亲手训练小模型，或想研究模型如何跟踪指代的读者，**目前不是可用的聊天机器人**。
+jan lili 是从零训练的道本语小模型。0.3 开始研究两轮交谈：你告诉它自己和朋友想要什么，再看它能否区分两个人、跟上改口、在信息不够时追问。首轮 3M 与 10M 均能生成短句，仍会猜错物品。[新版计划](docs/project-plan.md) · [首轮结果和失败样例](docs/dialogue-v1.md)
+
+## 运行 0.3 对话实验
+
+在装有 PyTorch 的 Python 环境中从仓库根目录运行。训练 400 步生成本地权重，输入空行结束交谈。已有权重可跳过训练。只用 CPU 时也能运行。
+
+```sh
+python train.py --mode dialogue --objective qa-answer --size 10M --steps 400 --out runs/dialogue-v1/10M
+python chat.py runs/dialogue-v1/10M/last.pt
+```
+
+试着先说 `mi wile e kili. jan pona mi li wile e kala.`，再问 `mi wile e seme?`。每行一轮，超过 128 个词元时重新开始会话。下方保留 0.2 的训练和对照。
 
 ## 现在能做什么
 

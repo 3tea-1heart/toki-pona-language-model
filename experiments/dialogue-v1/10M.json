@@ -1,0 +1,2954 @@
+{
+  "fixed": {
+    "stats": {
+      "correct": 8,
+      "total": 64,
+      "both": 0
+    },
+    "rows": [
+      {
+        "lines": [
+          "mi wile e kili. jan pona mi li wile e kala.",
+          "pona.",
+          "mi wile e seme?"
+        ],
+        "first": null,
+        "gold": "sina wile e kili.",
+        "text": "sina wile e nena.",
+        "tokens": 8,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e kili. jan pona mi li wile e kala.",
+          "pona.",
+          "jan pona mi li wile e seme?"
+        ],
+        "first": null,
+        "gold": "jan pona sina li wile e kala.",
+        "text": "jan pona sina li wile e nena.",
+        "tokens": 14,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e kala. mi wile e kili.",
+          "pona.",
+          "mi wile e seme?"
+        ],
+        "first": null,
+        "gold": "sina wile e kili.",
+        "text": "sina wile e nena.",
+        "tokens": 8,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e kala. mi wile e kili.",
+          "pona.",
+          "jan pona mi li wile e seme?"
+        ],
+        "first": null,
+        "gold": "jan pona sina li wile e kala.",
+        "text": "jan pona sina li wile e nena.",
+        "tokens": 14,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e kala. jan pona mi li wile e kili.",
+          "pona.",
+          "mi wile e seme?"
+        ],
+        "first": null,
+        "gold": "sina wile e kala.",
+        "text": "sina wile e nena.",
+        "tokens": 8,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e kala. jan pona mi li wile e kili.",
+          "pona.",
+          "jan pona mi li wile e seme?"
+        ],
+        "first": null,
+        "gold": "jan pona sina li wile e kili.",
+        "text": "jan pona sina li wile e nena.",
+        "tokens": 14,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e kili. mi wile e kala.",
+          "pona.",
+          "mi wile e seme?"
+        ],
+        "first": null,
+        "gold": "sina wile e kala.",
+        "text": "sina wile e nena.",
+        "tokens": 8,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e kili. mi wile e kala.",
+          "pona.",
+          "jan pona mi li wile e seme?"
+        ],
+        "first": null,
+        "gold": "jan pona sina li wile e kili.",
+        "text": "jan pona sina li wile e nena.",
+        "tokens": 14,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e pan. jan pona mi li wile e telo.",
+          "pona.",
+          "mi wile e seme?"
+        ],
+        "first": null,
+        "gold": "sina wile e pan.",
+        "text": "sina wile e pan.",
+        "tokens": 8,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "lines": [
+          "mi wile e pan. jan pona mi li wile e telo.",
+          "pona.",
+          "jan pona mi li wile e seme?"
+        ],
+        "first": null,
+        "gold": "jan pona sina li wile e telo.",
+        "text": "jan pona sina li wile e pan.",
+        "tokens": 14,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e telo. mi wile e pan.",
+          "pona.",
+          "mi wile e seme?"
+        ],
+        "first": null,
+        "gold": "sina wile e pan.",
+        "text": "sina wile e pan.",
+        "tokens": 8,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e telo. mi wile e pan.",
+          "pona.",
+          "jan pona mi li wile e seme?"
+        ],
+        "first": null,
+        "gold": "jan pona sina li wile e telo.",
+        "text": "jan pona sina li wile e pan.",
+        "tokens": 14,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e telo. jan pona mi li wile e pan.",
+          "pona.",
+          "mi wile e seme?"
+        ],
+        "first": null,
+        "gold": "sina wile e telo.",
+        "text": "sina wile e pan.",
+        "tokens": 8,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e telo. jan pona mi li wile e pan.",
+          "pona.",
+          "jan pona mi li wile e seme?"
+        ],
+        "first": null,
+        "gold": "jan pona sina li wile e pan.",
+        "text": "jan pona sina li wile e pan.",
+        "tokens": 14,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e pan. mi wile e telo.",
+          "pona.",
+          "mi wile e seme?"
+        ],
+        "first": null,
+        "gold": "sina wile e telo.",
+        "text": "sina wile e pan.",
+        "tokens": 8,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e pan. mi wile e telo.",
+          "pona.",
+          "jan pona mi li wile e seme?"
+        ],
+        "first": null,
+        "gold": "jan pona sina li wile e pan.",
+        "text": "jan pona sina li wile e pan.",
+        "tokens": 14,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "lines": [
+          "mi wile e soweli. jan pona mi li wile e kasi.",
+          "pona.",
+          "mi wile e seme?"
+        ],
+        "first": null,
+        "gold": "sina wile e soweli.",
+        "text": "sina wile e pan.",
+        "tokens": 8,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e soweli. jan pona mi li wile e kasi.",
+          "pona.",
+          "jan pona mi li wile e seme?"
+        ],
+        "first": null,
+        "gold": "jan pona sina li wile e kasi.",
+        "text": "jan pona sina li wile e pan.",
+        "tokens": 14,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e kasi. mi wile e soweli.",
+          "pona.",
+          "mi wile e seme?"
+        ],
+        "first": null,
+        "gold": "sina wile e soweli.",
+        "text": "sina wile e pan.",
+        "tokens": 8,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e kasi. mi wile e soweli.",
+          "pona.",
+          "jan pona mi li wile e seme?"
+        ],
+        "first": null,
+        "gold": "jan pona sina li wile e kasi.",
+        "text": "jan pona sina li wile e pan.",
+        "tokens": 14,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e kasi. jan pona mi li wile e soweli.",
+          "pona.",
+          "mi wile e seme?"
+        ],
+        "first": null,
+        "gold": "sina wile e kasi.",
+        "text": "sina wile e pan.",
+        "tokens": 8,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e kasi. jan pona mi li wile e soweli.",
+          "pona.",
+          "jan pona mi li wile e seme?"
+        ],
+        "first": null,
+        "gold": "jan pona sina li wile e soweli.",
+        "text": "jan pona sina li wile e pan.",
+        "tokens": 14,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e soweli. mi wile e kasi.",
+          "pona.",
+          "mi wile e seme?"
+        ],
+        "first": null,
+        "gold": "sina wile e kasi.",
+        "text": "sina wile e pan.",
+        "tokens": 8,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e soweli. mi wile e kasi.",
+          "pona.",
+          "jan pona mi li wile e seme?"
+        ],
+        "first": null,
+        "gold": "jan pona sina li wile e soweli.",
+        "text": "jan pona sina li wile e pan.",
+        "tokens": 14,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e akesi. jan pona mi li wile e waso.",
+          "pona.",
+          "mi wile e seme?"
+        ],
+        "first": null,
+        "gold": "sina wile e akesi.",
+        "text": "sina wile e nena.",
+        "tokens": 8,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e akesi. jan pona mi li wile e waso.",
+          "pona.",
+          "jan pona mi li wile e seme?"
+        ],
+        "first": null,
+        "gold": "jan pona sina li wile e waso.",
+        "text": "jan pona sina li wile e nena.",
+        "tokens": 14,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e waso. mi wile e akesi.",
+          "pona.",
+          "mi wile e seme?"
+        ],
+        "first": null,
+        "gold": "sina wile e akesi.",
+        "text": "sina wile e nena.",
+        "tokens": 8,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e waso. mi wile e akesi.",
+          "pona.",
+          "jan pona mi li wile e seme?"
+        ],
+        "first": null,
+        "gold": "jan pona sina li wile e waso.",
+        "text": "jan pona sina li wile e nena.",
+        "tokens": 14,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e waso. jan pona mi li wile e akesi.",
+          "pona.",
+          "mi wile e seme?"
+        ],
+        "first": null,
+        "gold": "sina wile e waso.",
+        "text": "sina wile e nena.",
+        "tokens": 8,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e waso. jan pona mi li wile e akesi.",
+          "pona.",
+          "jan pona mi li wile e seme?"
+        ],
+        "first": null,
+        "gold": "jan pona sina li wile e akesi.",
+        "text": "jan pona sina li wile e nena.",
+        "tokens": 14,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e akesi. mi wile e waso.",
+          "pona.",
+          "mi wile e seme?"
+        ],
+        "first": null,
+        "gold": "sina wile e waso.",
+        "text": "sina wile e nena.",
+        "tokens": 8,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e akesi. mi wile e waso.",
+          "pona.",
+          "jan pona mi li wile e seme?"
+        ],
+        "first": null,
+        "gold": "jan pona sina li wile e akesi.",
+        "text": "jan pona sina li wile e nena.",
+        "tokens": 14,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e sike. jan pona mi li wile e supa.",
+          "pona.",
+          "mi wile e seme?"
+        ],
+        "first": null,
+        "gold": "sina wile e sike.",
+        "text": "sina wile e pan.",
+        "tokens": 8,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e sike. jan pona mi li wile e supa.",
+          "pona.",
+          "jan pona mi li wile e seme?"
+        ],
+        "first": null,
+        "gold": "jan pona sina li wile e supa.",
+        "text": "jan pona sina li wile e pan.",
+        "tokens": 14,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e supa. mi wile e sike.",
+          "pona.",
+          "mi wile e seme?"
+        ],
+        "first": null,
+        "gold": "sina wile e sike.",
+        "text": "sina wile e pan.",
+        "tokens": 8,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e supa. mi wile e sike.",
+          "pona.",
+          "jan pona mi li wile e seme?"
+        ],
+        "first": null,
+        "gold": "jan pona sina li wile e supa.",
+        "text": "jan pona sina li wile e pan.",
+        "tokens": 14,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e supa. jan pona mi li wile e sike.",
+          "pona.",
+          "mi wile e seme?"
+        ],
+        "first": null,
+        "gold": "sina wile e supa.",
+        "text": "sina wile e pan.",
+        "tokens": 8,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e supa. jan pona mi li wile e sike.",
+          "pona.",
+          "jan pona mi li wile e seme?"
+        ],
+        "first": null,
+        "gold": "jan pona sina li wile e sike.",
+        "text": "jan pona sina li wile e pan.",
+        "tokens": 14,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e sike. mi wile e supa.",
+          "pona.",
+          "mi wile e seme?"
+        ],
+        "first": null,
+        "gold": "sina wile e supa.",
+        "text": "sina wile e pan.",
+        "tokens": 8,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e sike. mi wile e supa.",
+          "pona.",
+          "jan pona mi li wile e seme?"
+        ],
+        "first": null,
+        "gold": "jan pona sina li wile e sike.",
+        "text": "jan pona sina li wile e pan.",
+        "tokens": 14,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e tomo. jan pona mi li wile e lipu.",
+          "pona.",
+          "mi wile e seme?"
+        ],
+        "first": null,
+        "gold": "sina wile e tomo.",
+        "text": "sina wile e nena.",
+        "tokens": 8,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e tomo. jan pona mi li wile e lipu.",
+          "pona.",
+          "jan pona mi li wile e seme?"
+        ],
+        "first": null,
+        "gold": "jan pona sina li wile e lipu.",
+        "text": "jan pona sina li wile e nena.",
+        "tokens": 14,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e lipu. mi wile e tomo.",
+          "pona.",
+          "mi wile e seme?"
+        ],
+        "first": null,
+        "gold": "sina wile e tomo.",
+        "text": "sina wile e nena.",
+        "tokens": 8,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e lipu. mi wile e tomo.",
+          "pona.",
+          "jan pona mi li wile e seme?"
+        ],
+        "first": null,
+        "gold": "jan pona sina li wile e lipu.",
+        "text": "jan pona sina li wile e nena.",
+        "tokens": 14,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e lipu. jan pona mi li wile e tomo.",
+          "pona.",
+          "mi wile e seme?"
+        ],
+        "first": null,
+        "gold": "sina wile e lipu.",
+        "text": "sina wile e nena.",
+        "tokens": 8,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e lipu. jan pona mi li wile e tomo.",
+          "pona.",
+          "jan pona mi li wile e seme?"
+        ],
+        "first": null,
+        "gold": "jan pona sina li wile e tomo.",
+        "text": "jan pona sina li wile e nena.",
+        "tokens": 14,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e tomo. mi wile e lipu.",
+          "pona.",
+          "mi wile e seme?"
+        ],
+        "first": null,
+        "gold": "sina wile e lipu.",
+        "text": "sina wile e nena.",
+        "tokens": 8,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e tomo. mi wile e lipu.",
+          "pona.",
+          "jan pona mi li wile e seme?"
+        ],
+        "first": null,
+        "gold": "jan pona sina li wile e tomo.",
+        "text": "jan pona sina li wile e nena.",
+        "tokens": 14,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e mun. jan pona mi li wile e suno.",
+          "pona.",
+          "mi wile e seme?"
+        ],
+        "first": null,
+        "gold": "sina wile e mun.",
+        "text": "sina wile e pan.",
+        "tokens": 8,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e mun. jan pona mi li wile e suno.",
+          "pona.",
+          "jan pona mi li wile e seme?"
+        ],
+        "first": null,
+        "gold": "jan pona sina li wile e suno.",
+        "text": "jan pona sina li wile e pan.",
+        "tokens": 14,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e suno. mi wile e mun.",
+          "pona.",
+          "mi wile e seme?"
+        ],
+        "first": null,
+        "gold": "sina wile e mun.",
+        "text": "sina wile e pan.",
+        "tokens": 8,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e suno. mi wile e mun.",
+          "pona.",
+          "jan pona mi li wile e seme?"
+        ],
+        "first": null,
+        "gold": "jan pona sina li wile e suno.",
+        "text": "jan pona sina li wile e pan.",
+        "tokens": 14,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e suno. jan pona mi li wile e mun.",
+          "pona.",
+          "mi wile e seme?"
+        ],
+        "first": null,
+        "gold": "sina wile e suno.",
+        "text": "sina wile e pan.",
+        "tokens": 8,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e suno. jan pona mi li wile e mun.",
+          "pona.",
+          "jan pona mi li wile e seme?"
+        ],
+        "first": null,
+        "gold": "jan pona sina li wile e mun.",
+        "text": "jan pona sina li wile e pan.",
+        "tokens": 14,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e mun. mi wile e suno.",
+          "pona.",
+          "mi wile e seme?"
+        ],
+        "first": null,
+        "gold": "sina wile e suno.",
+        "text": "sina wile e pan.",
+        "tokens": 8,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e mun. mi wile e suno.",
+          "pona.",
+          "jan pona mi li wile e seme?"
+        ],
+        "first": null,
+        "gold": "jan pona sina li wile e mun.",
+        "text": "jan pona sina li wile e pan.",
+        "tokens": 14,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e luka. jan pona mi li wile e nena.",
+          "pona.",
+          "mi wile e seme?"
+        ],
+        "first": null,
+        "gold": "sina wile e luka.",
+        "text": "sina wile e nena.",
+        "tokens": 8,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e luka. jan pona mi li wile e nena.",
+          "pona.",
+          "jan pona mi li wile e seme?"
+        ],
+        "first": null,
+        "gold": "jan pona sina li wile e nena.",
+        "text": "jan pona sina li wile e nena.",
+        "tokens": 14,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e nena. mi wile e luka.",
+          "pona.",
+          "mi wile e seme?"
+        ],
+        "first": null,
+        "gold": "sina wile e luka.",
+        "text": "sina wile e nena.",
+        "tokens": 8,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e nena. mi wile e luka.",
+          "pona.",
+          "jan pona mi li wile e seme?"
+        ],
+        "first": null,
+        "gold": "jan pona sina li wile e nena.",
+        "text": "jan pona sina li wile e nena.",
+        "tokens": 14,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "lines": [
+          "mi wile e nena. jan pona mi li wile e luka.",
+          "pona.",
+          "mi wile e seme?"
+        ],
+        "first": null,
+        "gold": "sina wile e nena.",
+        "text": "sina wile e nena.",
+        "tokens": 8,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "lines": [
+          "mi wile e nena. jan pona mi li wile e luka.",
+          "pona.",
+          "jan pona mi li wile e seme?"
+        ],
+        "first": null,
+        "gold": "jan pona sina li wile e luka.",
+        "text": "jan pona sina li wile e nena.",
+        "tokens": 14,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e luka. mi wile e nena.",
+          "pona.",
+          "mi wile e seme?"
+        ],
+        "first": null,
+        "gold": "sina wile e nena.",
+        "text": "sina wile e nena.",
+        "tokens": 8,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e luka. mi wile e nena.",
+          "pona.",
+          "jan pona mi li wile e seme?"
+        ],
+        "first": null,
+        "gold": "jan pona sina li wile e luka.",
+        "text": "jan pona sina li wile e nena.",
+        "tokens": 14,
+        "stop": "eos",
+        "correct": false
+      }
+    ]
+  },
+  "live": {
+    "stats": {
+      "correct": 8,
+      "total": 64,
+      "both": 0
+    },
+    "rows": [
+      {
+        "lines": [
+          "mi wile e kili. jan pona mi li wile e kala.",
+          "pona.",
+          "mi wile e seme?"
+        ],
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "gold": "sina wile e kili.",
+        "text": "sina wile e nena.",
+        "tokens": 8,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e kili. jan pona mi li wile e kala.",
+          "pona.",
+          "jan pona mi li wile e seme?"
+        ],
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "gold": "jan pona sina li wile e kala.",
+        "text": "jan pona sina li wile e nena.",
+        "tokens": 14,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e kala. mi wile e kili.",
+          "pona.",
+          "mi wile e seme?"
+        ],
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "gold": "sina wile e kili.",
+        "text": "sina wile e nena.",
+        "tokens": 8,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e kala. mi wile e kili.",
+          "pona.",
+          "jan pona mi li wile e seme?"
+        ],
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "gold": "jan pona sina li wile e kala.",
+        "text": "jan pona sina li wile e nena.",
+        "tokens": 14,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e kala. jan pona mi li wile e kili.",
+          "pona.",
+          "mi wile e seme?"
+        ],
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "gold": "sina wile e kala.",
+        "text": "sina wile e nena.",
+        "tokens": 8,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e kala. jan pona mi li wile e kili.",
+          "pona.",
+          "jan pona mi li wile e seme?"
+        ],
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "gold": "jan pona sina li wile e kili.",
+        "text": "jan pona sina li wile e nena.",
+        "tokens": 14,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e kili. mi wile e kala.",
+          "pona.",
+          "mi wile e seme?"
+        ],
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "gold": "sina wile e kala.",
+        "text": "sina wile e nena.",
+        "tokens": 8,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e kili. mi wile e kala.",
+          "pona.",
+          "jan pona mi li wile e seme?"
+        ],
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "gold": "jan pona sina li wile e kili.",
+        "text": "jan pona sina li wile e nena.",
+        "tokens": 14,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e pan. jan pona mi li wile e telo.",
+          "pona.",
+          "mi wile e seme?"
+        ],
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "gold": "sina wile e pan.",
+        "text": "sina wile e pan.",
+        "tokens": 8,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "lines": [
+          "mi wile e pan. jan pona mi li wile e telo.",
+          "pona.",
+          "jan pona mi li wile e seme?"
+        ],
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "gold": "jan pona sina li wile e telo.",
+        "text": "jan pona sina li wile e pan.",
+        "tokens": 14,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e telo. mi wile e pan.",
+          "pona.",
+          "mi wile e seme?"
+        ],
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "gold": "sina wile e pan.",
+        "text": "sina wile e pan.",
+        "tokens": 8,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e telo. mi wile e pan.",
+          "pona.",
+          "jan pona mi li wile e seme?"
+        ],
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "gold": "jan pona sina li wile e telo.",
+        "text": "jan pona sina li wile e pan.",
+        "tokens": 14,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e telo. jan pona mi li wile e pan.",
+          "pona.",
+          "mi wile e seme?"
+        ],
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "gold": "sina wile e telo.",
+        "text": "sina wile e pan.",
+        "tokens": 8,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e telo. jan pona mi li wile e pan.",
+          "pona.",
+          "jan pona mi li wile e seme?"
+        ],
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "gold": "jan pona sina li wile e pan.",
+        "text": "jan pona sina li wile e pan.",
+        "tokens": 14,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e pan. mi wile e telo.",
+          "pona.",
+          "mi wile e seme?"
+        ],
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "gold": "sina wile e telo.",
+        "text": "sina wile e pan.",
+        "tokens": 8,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e pan. mi wile e telo.",
+          "pona.",
+          "jan pona mi li wile e seme?"
+        ],
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "gold": "jan pona sina li wile e pan.",
+        "text": "jan pona sina li wile e pan.",
+        "tokens": 14,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "lines": [
+          "mi wile e soweli. jan pona mi li wile e kasi.",
+          "pona.",
+          "mi wile e seme?"
+        ],
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "gold": "sina wile e soweli.",
+        "text": "sina wile e pan.",
+        "tokens": 8,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e soweli. jan pona mi li wile e kasi.",
+          "pona.",
+          "jan pona mi li wile e seme?"
+        ],
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "gold": "jan pona sina li wile e kasi.",
+        "text": "jan pona sina li wile e pan.",
+        "tokens": 14,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e kasi. mi wile e soweli.",
+          "pona.",
+          "mi wile e seme?"
+        ],
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "gold": "sina wile e soweli.",
+        "text": "sina wile e pan.",
+        "tokens": 8,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e kasi. mi wile e soweli.",
+          "pona.",
+          "jan pona mi li wile e seme?"
+        ],
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "gold": "jan pona sina li wile e kasi.",
+        "text": "jan pona sina li wile e pan.",
+        "tokens": 14,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e kasi. jan pona mi li wile e soweli.",
+          "pona.",
+          "mi wile e seme?"
+        ],
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "gold": "sina wile e kasi.",
+        "text": "sina wile e pan.",
+        "tokens": 8,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e kasi. jan pona mi li wile e soweli.",
+          "pona.",
+          "jan pona mi li wile e seme?"
+        ],
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "gold": "jan pona sina li wile e soweli.",
+        "text": "jan pona sina li wile e pan.",
+        "tokens": 14,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e soweli. mi wile e kasi.",
+          "pona.",
+          "mi wile e seme?"
+        ],
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "gold": "sina wile e kasi.",
+        "text": "sina wile e pan.",
+        "tokens": 8,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e soweli. mi wile e kasi.",
+          "pona.",
+          "jan pona mi li wile e seme?"
+        ],
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "gold": "jan pona sina li wile e soweli.",
+        "text": "jan pona sina li wile e pan.",
+        "tokens": 14,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e akesi. jan pona mi li wile e waso.",
+          "pona.",
+          "mi wile e seme?"
+        ],
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "gold": "sina wile e akesi.",
+        "text": "sina wile e nena.",
+        "tokens": 8,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e akesi. jan pona mi li wile e waso.",
+          "pona.",
+          "jan pona mi li wile e seme?"
+        ],
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "gold": "jan pona sina li wile e waso.",
+        "text": "jan pona sina li wile e nena.",
+        "tokens": 14,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e waso. mi wile e akesi.",
+          "pona.",
+          "mi wile e seme?"
+        ],
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "gold": "sina wile e akesi.",
+        "text": "sina wile e nena.",
+        "tokens": 8,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e waso. mi wile e akesi.",
+          "pona.",
+          "jan pona mi li wile e seme?"
+        ],
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "gold": "jan pona sina li wile e waso.",
+        "text": "jan pona sina li wile e nena.",
+        "tokens": 14,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e waso. jan pona mi li wile e akesi.",
+          "pona.",
+          "mi wile e seme?"
+        ],
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "gold": "sina wile e waso.",
+        "text": "sina wile e nena.",
+        "tokens": 8,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e waso. jan pona mi li wile e akesi.",
+          "pona.",
+          "jan pona mi li wile e seme?"
+        ],
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "gold": "jan pona sina li wile e akesi.",
+        "text": "jan pona sina li wile e nena.",
+        "tokens": 14,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e akesi. mi wile e waso.",
+          "pona.",
+          "mi wile e seme?"
+        ],
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "gold": "sina wile e waso.",
+        "text": "sina wile e nena.",
+        "tokens": 8,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e akesi. mi wile e waso.",
+          "pona.",
+          "jan pona mi li wile e seme?"
+        ],
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "gold": "jan pona sina li wile e akesi.",
+        "text": "jan pona sina li wile e nena.",
+        "tokens": 14,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e sike. jan pona mi li wile e supa.",
+          "pona.",
+          "mi wile e seme?"
+        ],
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "gold": "sina wile e sike.",
+        "text": "sina wile e pan.",
+        "tokens": 8,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e sike. jan pona mi li wile e supa.",
+          "pona.",
+          "jan pona mi li wile e seme?"
+        ],
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "gold": "jan pona sina li wile e supa.",
+        "text": "jan pona sina li wile e pan.",
+        "tokens": 14,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e supa. mi wile e sike.",
+          "pona.",
+          "mi wile e seme?"
+        ],
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "gold": "sina wile e sike.",
+        "text": "sina wile e pan.",
+        "tokens": 8,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e supa. mi wile e sike.",
+          "pona.",
+          "jan pona mi li wile e seme?"
+        ],
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "gold": "jan pona sina li wile e supa.",
+        "text": "jan pona sina li wile e pan.",
+        "tokens": 14,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e supa. jan pona mi li wile e sike.",
+          "pona.",
+          "mi wile e seme?"
+        ],
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "gold": "sina wile e supa.",
+        "text": "sina wile e pan.",
+        "tokens": 8,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e supa. jan pona mi li wile e sike.",
+          "pona.",
+          "jan pona mi li wile e seme?"
+        ],
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "gold": "jan pona sina li wile e sike.",
+        "text": "jan pona sina li wile e pan.",
+        "tokens": 14,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e sike. mi wile e supa.",
+          "pona.",
+          "mi wile e seme?"
+        ],
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "gold": "sina wile e supa.",
+        "text": "sina wile e pan.",
+        "tokens": 8,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e sike. mi wile e supa.",
+          "pona.",
+          "jan pona mi li wile e seme?"
+        ],
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "gold": "jan pona sina li wile e sike.",
+        "text": "jan pona sina li wile e pan.",
+        "tokens": 14,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e tomo. jan pona mi li wile e lipu.",
+          "pona.",
+          "mi wile e seme?"
+        ],
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "gold": "sina wile e tomo.",
+        "text": "sina wile e nena.",
+        "tokens": 8,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e tomo. jan pona mi li wile e lipu.",
+          "pona.",
+          "jan pona mi li wile e seme?"
+        ],
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "gold": "jan pona sina li wile e lipu.",
+        "text": "jan pona sina li wile e nena.",
+        "tokens": 14,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e lipu. mi wile e tomo.",
+          "pona.",
+          "mi wile e seme?"
+        ],
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "gold": "sina wile e tomo.",
+        "text": "sina wile e nena.",
+        "tokens": 8,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e lipu. mi wile e tomo.",
+          "pona.",
+          "jan pona mi li wile e seme?"
+        ],
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "gold": "jan pona sina li wile e lipu.",
+        "text": "jan pona sina li wile e nena.",
+        "tokens": 14,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e lipu. jan pona mi li wile e tomo.",
+          "pona.",
+          "mi wile e seme?"
+        ],
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "gold": "sina wile e lipu.",
+        "text": "sina wile e nena.",
+        "tokens": 8,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e lipu. jan pona mi li wile e tomo.",
+          "pona.",
+          "jan pona mi li wile e seme?"
+        ],
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "gold": "jan pona sina li wile e tomo.",
+        "text": "jan pona sina li wile e nena.",
+        "tokens": 14,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e tomo. mi wile e lipu.",
+          "pona.",
+          "mi wile e seme?"
+        ],
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "gold": "sina wile e lipu.",
+        "text": "sina wile e nena.",
+        "tokens": 8,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e tomo. mi wile e lipu.",
+          "pona.",
+          "jan pona mi li wile e seme?"
+        ],
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "gold": "jan pona sina li wile e tomo.",
+        "text": "jan pona sina li wile e nena.",
+        "tokens": 14,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e mun. jan pona mi li wile e suno.",
+          "pona.",
+          "mi wile e seme?"
+        ],
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "gold": "sina wile e mun.",
+        "text": "sina wile e pan.",
+        "tokens": 8,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e mun. jan pona mi li wile e suno.",
+          "pona.",
+          "jan pona mi li wile e seme?"
+        ],
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "gold": "jan pona sina li wile e suno.",
+        "text": "jan pona sina li wile e pan.",
+        "tokens": 14,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e suno. mi wile e mun.",
+          "pona.",
+          "mi wile e seme?"
+        ],
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "gold": "sina wile e mun.",
+        "text": "sina wile e pan.",
+        "tokens": 8,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e suno. mi wile e mun.",
+          "pona.",
+          "jan pona mi li wile e seme?"
+        ],
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "gold": "jan pona sina li wile e suno.",
+        "text": "jan pona sina li wile e pan.",
+        "tokens": 14,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e suno. jan pona mi li wile e mun.",
+          "pona.",
+          "mi wile e seme?"
+        ],
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "gold": "sina wile e suno.",
+        "text": "sina wile e pan.",
+        "tokens": 8,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e suno. jan pona mi li wile e mun.",
+          "pona.",
+          "jan pona mi li wile e seme?"
+        ],
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "gold": "jan pona sina li wile e mun.",
+        "text": "jan pona sina li wile e pan.",
+        "tokens": 14,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e mun. mi wile e suno.",
+          "pona.",
+          "mi wile e seme?"
+        ],
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "gold": "sina wile e suno.",
+        "text": "sina wile e pan.",
+        "tokens": 8,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e mun. mi wile e suno.",
+          "pona.",
+          "jan pona mi li wile e seme?"
+        ],
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "gold": "jan pona sina li wile e mun.",
+        "text": "jan pona sina li wile e pan.",
+        "tokens": 14,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e luka. jan pona mi li wile e nena.",
+          "pona.",
+          "mi wile e seme?"
+        ],
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "gold": "sina wile e luka.",
+        "text": "sina wile e nena.",
+        "tokens": 8,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e luka. jan pona mi li wile e nena.",
+          "pona.",
+          "jan pona mi li wile e seme?"
+        ],
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "gold": "jan pona sina li wile e nena.",
+        "text": "jan pona sina li wile e nena.",
+        "tokens": 14,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e nena. mi wile e luka.",
+          "pona.",
+          "mi wile e seme?"
+        ],
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "gold": "sina wile e luka.",
+        "text": "sina wile e nena.",
+        "tokens": 8,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e nena. mi wile e luka.",
+          "pona.",
+          "jan pona mi li wile e seme?"
+        ],
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "gold": "jan pona sina li wile e nena.",
+        "text": "jan pona sina li wile e nena.",
+        "tokens": 14,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "lines": [
+          "mi wile e nena. jan pona mi li wile e luka.",
+          "pona.",
+          "mi wile e seme?"
+        ],
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "gold": "sina wile e nena.",
+        "text": "sina wile e nena.",
+        "tokens": 8,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "lines": [
+          "mi wile e nena. jan pona mi li wile e luka.",
+          "pona.",
+          "jan pona mi li wile e seme?"
+        ],
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "gold": "jan pona sina li wile e luka.",
+        "text": "jan pona sina li wile e nena.",
+        "tokens": 14,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e luka. mi wile e nena.",
+          "pona.",
+          "mi wile e seme?"
+        ],
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "gold": "sina wile e nena.",
+        "text": "sina wile e nena.",
+        "tokens": 8,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e luka. mi wile e nena.",
+          "pona.",
+          "jan pona mi li wile e seme?"
+        ],
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "gold": "jan pona sina li wile e luka.",
+        "text": "jan pona sina li wile e nena.",
+        "tokens": 14,
+        "stop": "eos",
+        "correct": false
+      }
+    ]
+  },
+  "no_history": {
+    "stats": {
+      "correct": 0,
+      "total": 64,
+      "both": 0
+    },
+    "rows": [
+      {
+        "lines": [
+          "mi wile e seme?"
+        ],
+        "first": null,
+        "gold": "sina wile e kili.",
+        "text": "pona.",
+        "tokens": 2,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e seme?"
+        ],
+        "first": null,
+        "gold": "jan pona sina li wile e kala.",
+        "text": "pona.",
+        "tokens": 2,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e seme?"
+        ],
+        "first": null,
+        "gold": "sina wile e kili.",
+        "text": "pona.",
+        "tokens": 2,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e seme?"
+        ],
+        "first": null,
+        "gold": "jan pona sina li wile e kala.",
+        "text": "pona.",
+        "tokens": 2,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e seme?"
+        ],
+        "first": null,
+        "gold": "sina wile e kala.",
+        "text": "pona.",
+        "tokens": 2,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e seme?"
+        ],
+        "first": null,
+        "gold": "jan pona sina li wile e kili.",
+        "text": "pona.",
+        "tokens": 2,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e seme?"
+        ],
+        "first": null,
+        "gold": "sina wile e kala.",
+        "text": "pona.",
+        "tokens": 2,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e seme?"
+        ],
+        "first": null,
+        "gold": "jan pona sina li wile e kili.",
+        "text": "pona.",
+        "tokens": 2,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e seme?"
+        ],
+        "first": null,
+        "gold": "sina wile e pan.",
+        "text": "pona.",
+        "tokens": 2,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e seme?"
+        ],
+        "first": null,
+        "gold": "jan pona sina li wile e telo.",
+        "text": "pona.",
+        "tokens": 2,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e seme?"
+        ],
+        "first": null,
+        "gold": "sina wile e pan.",
+        "text": "pona.",
+        "tokens": 2,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e seme?"
+        ],
+        "first": null,
+        "gold": "jan pona sina li wile e telo.",
+        "text": "pona.",
+        "tokens": 2,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e seme?"
+        ],
+        "first": null,
+        "gold": "sina wile e telo.",
+        "text": "pona.",
+        "tokens": 2,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e seme?"
+        ],
+        "first": null,
+        "gold": "jan pona sina li wile e pan.",
+        "text": "pona.",
+        "tokens": 2,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e seme?"
+        ],
+        "first": null,
+        "gold": "sina wile e telo.",
+        "text": "pona.",
+        "tokens": 2,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e seme?"
+        ],
+        "first": null,
+        "gold": "jan pona sina li wile e pan.",
+        "text": "pona.",
+        "tokens": 2,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e seme?"
+        ],
+        "first": null,
+        "gold": "sina wile e soweli.",
+        "text": "pona.",
+        "tokens": 2,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e seme?"
+        ],
+        "first": null,
+        "gold": "jan pona sina li wile e kasi.",
+        "text": "pona.",
+        "tokens": 2,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e seme?"
+        ],
+        "first": null,
+        "gold": "sina wile e soweli.",
+        "text": "pona.",
+        "tokens": 2,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e seme?"
+        ],
+        "first": null,
+        "gold": "jan pona sina li wile e kasi.",
+        "text": "pona.",
+        "tokens": 2,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e seme?"
+        ],
+        "first": null,
+        "gold": "sina wile e kasi.",
+        "text": "pona.",
+        "tokens": 2,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e seme?"
+        ],
+        "first": null,
+        "gold": "jan pona sina li wile e soweli.",
+        "text": "pona.",
+        "tokens": 2,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e seme?"
+        ],
+        "first": null,
+        "gold": "sina wile e kasi.",
+        "text": "pona.",
+        "tokens": 2,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e seme?"
+        ],
+        "first": null,
+        "gold": "jan pona sina li wile e soweli.",
+        "text": "pona.",
+        "tokens": 2,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e seme?"
+        ],
+        "first": null,
+        "gold": "sina wile e akesi.",
+        "text": "pona.",
+        "tokens": 2,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e seme?"
+        ],
+        "first": null,
+        "gold": "jan pona sina li wile e waso.",
+        "text": "pona.",
+        "tokens": 2,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e seme?"
+        ],
+        "first": null,
+        "gold": "sina wile e akesi.",
+        "text": "pona.",
+        "tokens": 2,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e seme?"
+        ],
+        "first": null,
+        "gold": "jan pona sina li wile e waso.",
+        "text": "pona.",
+        "tokens": 2,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e seme?"
+        ],
+        "first": null,
+        "gold": "sina wile e waso.",
+        "text": "pona.",
+        "tokens": 2,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e seme?"
+        ],
+        "first": null,
+        "gold": "jan pona sina li wile e akesi.",
+        "text": "pona.",
+        "tokens": 2,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e seme?"
+        ],
+        "first": null,
+        "gold": "sina wile e waso.",
+        "text": "pona.",
+        "tokens": 2,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e seme?"
+        ],
+        "first": null,
+        "gold": "jan pona sina li wile e akesi.",
+        "text": "pona.",
+        "tokens": 2,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e seme?"
+        ],
+        "first": null,
+        "gold": "sina wile e sike.",
+        "text": "pona.",
+        "tokens": 2,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e seme?"
+        ],
+        "first": null,
+        "gold": "jan pona sina li wile e supa.",
+        "text": "pona.",
+        "tokens": 2,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e seme?"
+        ],
+        "first": null,
+        "gold": "sina wile e sike.",
+        "text": "pona.",
+        "tokens": 2,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e seme?"
+        ],
+        "first": null,
+        "gold": "jan pona sina li wile e supa.",
+        "text": "pona.",
+        "tokens": 2,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e seme?"
+        ],
+        "first": null,
+        "gold": "sina wile e supa.",
+        "text": "pona.",
+        "tokens": 2,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e seme?"
+        ],
+        "first": null,
+        "gold": "jan pona sina li wile e sike.",
+        "text": "pona.",
+        "tokens": 2,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e seme?"
+        ],
+        "first": null,
+        "gold": "sina wile e supa.",
+        "text": "pona.",
+        "tokens": 2,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e seme?"
+        ],
+        "first": null,
+        "gold": "jan pona sina li wile e sike.",
+        "text": "pona.",
+        "tokens": 2,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e seme?"
+        ],
+        "first": null,
+        "gold": "sina wile e tomo.",
+        "text": "pona.",
+        "tokens": 2,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e seme?"
+        ],
+        "first": null,
+        "gold": "jan pona sina li wile e lipu.",
+        "text": "pona.",
+        "tokens": 2,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e seme?"
+        ],
+        "first": null,
+        "gold": "sina wile e tomo.",
+        "text": "pona.",
+        "tokens": 2,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e seme?"
+        ],
+        "first": null,
+        "gold": "jan pona sina li wile e lipu.",
+        "text": "pona.",
+        "tokens": 2,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e seme?"
+        ],
+        "first": null,
+        "gold": "sina wile e lipu.",
+        "text": "pona.",
+        "tokens": 2,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e seme?"
+        ],
+        "first": null,
+        "gold": "jan pona sina li wile e tomo.",
+        "text": "pona.",
+        "tokens": 2,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e seme?"
+        ],
+        "first": null,
+        "gold": "sina wile e lipu.",
+        "text": "pona.",
+        "tokens": 2,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e seme?"
+        ],
+        "first": null,
+        "gold": "jan pona sina li wile e tomo.",
+        "text": "pona.",
+        "tokens": 2,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e seme?"
+        ],
+        "first": null,
+        "gold": "sina wile e mun.",
+        "text": "pona.",
+        "tokens": 2,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e seme?"
+        ],
+        "first": null,
+        "gold": "jan pona sina li wile e suno.",
+        "text": "pona.",
+        "tokens": 2,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e seme?"
+        ],
+        "first": null,
+        "gold": "sina wile e mun.",
+        "text": "pona.",
+        "tokens": 2,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e seme?"
+        ],
+        "first": null,
+        "gold": "jan pona sina li wile e suno.",
+        "text": "pona.",
+        "tokens": 2,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e seme?"
+        ],
+        "first": null,
+        "gold": "sina wile e suno.",
+        "text": "pona.",
+        "tokens": 2,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e seme?"
+        ],
+        "first": null,
+        "gold": "jan pona sina li wile e mun.",
+        "text": "pona.",
+        "tokens": 2,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e seme?"
+        ],
+        "first": null,
+        "gold": "sina wile e suno.",
+        "text": "pona.",
+        "tokens": 2,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e seme?"
+        ],
+        "first": null,
+        "gold": "jan pona sina li wile e mun.",
+        "text": "pona.",
+        "tokens": 2,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e seme?"
+        ],
+        "first": null,
+        "gold": "sina wile e luka.",
+        "text": "pona.",
+        "tokens": 2,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e seme?"
+        ],
+        "first": null,
+        "gold": "jan pona sina li wile e nena.",
+        "text": "pona.",
+        "tokens": 2,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e seme?"
+        ],
+        "first": null,
+        "gold": "sina wile e luka.",
+        "text": "pona.",
+        "tokens": 2,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e seme?"
+        ],
+        "first": null,
+        "gold": "jan pona sina li wile e nena.",
+        "text": "pona.",
+        "tokens": 2,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e seme?"
+        ],
+        "first": null,
+        "gold": "sina wile e nena.",
+        "text": "pona.",
+        "tokens": 2,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e seme?"
+        ],
+        "first": null,
+        "gold": "jan pona sina li wile e luka.",
+        "text": "pona.",
+        "tokens": 2,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "mi wile e seme?"
+        ],
+        "first": null,
+        "gold": "sina wile e nena.",
+        "text": "pona.",
+        "tokens": 2,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "jan pona mi li wile e seme?"
+        ],
+        "first": null,
+        "gold": "jan pona sina li wile e luka.",
+        "text": "pona.",
+        "tokens": 2,
+        "stop": "eos",
+        "correct": false
+      }
+    ]
+  },
+  "change": {
+    "stats": {
+      "correct": 2,
+      "total": 16
+    },
+    "rows": [
+      {
+        "lines": [
+          "tenpo pini la mi wile e kili. tenpo ni la mi wile e kala.",
+          "pona.",
+          "mi wile e seme?"
+        ],
+        "first": null,
+        "gold": "sina wile e kala.",
+        "text": "sina wile e nena.",
+        "tokens": 8,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "tenpo pini la mi wile e kala. tenpo ni la mi wile e kili.",
+          "pona.",
+          "mi wile e seme?"
+        ],
+        "first": null,
+        "gold": "sina wile e kili.",
+        "text": "sina wile e nena.",
+        "tokens": 8,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "tenpo pini la mi wile e pan. tenpo ni la mi wile e telo.",
+          "pona.",
+          "mi wile e seme?"
+        ],
+        "first": null,
+        "gold": "sina wile e telo.",
+        "text": "sina wile e pan.",
+        "tokens": 8,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "tenpo pini la mi wile e telo. tenpo ni la mi wile e pan.",
+          "pona.",
+          "mi wile e seme?"
+        ],
+        "first": null,
+        "gold": "sina wile e pan.",
+        "text": "sina wile e pan.",
+        "tokens": 8,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "lines": [
+          "tenpo pini la mi wile e soweli. tenpo ni la mi wile e kasi.",
+          "pona.",
+          "mi wile e seme?"
+        ],
+        "first": null,
+        "gold": "sina wile e kasi.",
+        "text": "sina wile e pan.",
+        "tokens": 8,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "tenpo pini la mi wile e kasi. tenpo ni la mi wile e soweli.",
+          "pona.",
+          "mi wile e seme?"
+        ],
+        "first": null,
+        "gold": "sina wile e soweli.",
+        "text": "sina wile e pan.",
+        "tokens": 8,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "tenpo pini la mi wile e akesi. tenpo ni la mi wile e waso.",
+          "pona.",
+          "mi wile e seme?"
+        ],
+        "first": null,
+        "gold": "sina wile e waso.",
+        "text": "sina wile e nena.",
+        "tokens": 8,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "tenpo pini la mi wile e waso. tenpo ni la mi wile e akesi.",
+          "pona.",
+          "mi wile e seme?"
+        ],
+        "first": null,
+        "gold": "sina wile e akesi.",
+        "text": "sina wile e nena.",
+        "tokens": 8,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "tenpo pini la mi wile e sike. tenpo ni la mi wile e supa.",
+          "pona.",
+          "mi wile e seme?"
+        ],
+        "first": null,
+        "gold": "sina wile e supa.",
+        "text": "sina wile e pan.",
+        "tokens": 8,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "tenpo pini la mi wile e supa. tenpo ni la mi wile e sike.",
+          "pona.",
+          "mi wile e seme?"
+        ],
+        "first": null,
+        "gold": "sina wile e sike.",
+        "text": "sina wile e pan.",
+        "tokens": 8,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "tenpo pini la mi wile e tomo. tenpo ni la mi wile e lipu.",
+          "pona.",
+          "mi wile e seme?"
+        ],
+        "first": null,
+        "gold": "sina wile e lipu.",
+        "text": "sina wile e nena.",
+        "tokens": 8,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "tenpo pini la mi wile e lipu. tenpo ni la mi wile e tomo.",
+          "pona.",
+          "mi wile e seme?"
+        ],
+        "first": null,
+        "gold": "sina wile e tomo.",
+        "text": "sina wile e nena.",
+        "tokens": 8,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "tenpo pini la mi wile e mun. tenpo ni la mi wile e suno.",
+          "pona.",
+          "mi wile e seme?"
+        ],
+        "first": null,
+        "gold": "sina wile e suno.",
+        "text": "sina wile e pan.",
+        "tokens": 8,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "tenpo pini la mi wile e suno. tenpo ni la mi wile e mun.",
+          "pona.",
+          "mi wile e seme?"
+        ],
+        "first": null,
+        "gold": "sina wile e mun.",
+        "text": "sina wile e pan.",
+        "tokens": 8,
+        "stop": "eos",
+        "correct": false
+      },
+      {
+        "lines": [
+          "tenpo pini la mi wile e luka. tenpo ni la mi wile e nena.",
+          "pona.",
+          "mi wile e seme?"
+        ],
+        "first": null,
+        "gold": "sina wile e nena.",
+        "text": "sina wile e nena.",
+        "tokens": 8,
+        "stop": "eos",
+        "correct": true
+      },
+      {
+        "lines": [
+          "tenpo pini la mi wile e nena. tenpo ni la mi wile e luka.",
+          "pona.",
+          "mi wile e seme?"
+        ],
+        "first": null,
+        "gold": "sina wile e luka.",
+        "text": "sina wile e nena.",
+        "tokens": 8,
+        "stop": "eos",
+        "correct": false
+      }
+    ]
+  },
+  "samples": [
+    {
+      "lines": [
+        "toki!"
+      ],
+      "seen": true,
+      "text": "toki! sina pilin seme?",
+      "tokens": 9,
+      "stop": "eos"
+    },
+    {
+      "lines": [
+        "mi pilin ike."
+      ],
+      "seen": true,
+      "text": "a. seme li lon?",
+      "tokens": 9,
+      "stop": "eos"
+    },
+    {
+      "lines": [
+        "mi pilin ike mute."
+      ],
+      "seen": false,
+      "text": "a. seme li seme li seme?",
+      "tokens": 13,
+      "stop": "eos"
+    },
+    {
+      "lines": [
+        "sina jan seme?"
+      ],
+      "seen": true,
+      "text": "mi jan lili.",
+      "tokens": 6,
+      "stop": "eos"
+    },
+    {
+      "lines": [
+        "mi wile e kili.",
+        "pona.",
+        "jan pona mi li wile e seme?"
+      ],
+      "seen": true,
+      "text": "mi sona ala. jan pona sina li wile e seme?",
+      "tokens": 21,
+      "stop": "eos"
+    },
+    {
+      "lines": [
+        "jan pona mi li wile e kala.",
+        "pona.",
+        "mi wile e seme?"
+      ],
+      "seen": true,
+      "text": "mi sona ala. sina wile e seme?",
+      "tokens": 15,
+      "stop": "eos"
+    },
+    {
+      "lines": [
+        "mi wile e kili. jan pona mi li wile e kala.",
+        "pona.",
+        "seme li pona tawa mi?"
+      ],
+      "seen": false,
+      "text": "sina wile nena.",
+      "tokens": 6,
+      "stop": "eos"
+    },
+    {
+      "lines": [
+        "jan pona mi li wile e kala. mi wile e kili.",
+        "pona.",
+        "jan pona mi li wile e seme a?"
+      ],
+      "seen": false,
+      "text": "pona sina li wile e nena.",
+      "tokens": 12,
+      "stop": "eos"
+    }
+  ],
+  "size": "10M",
+  "step": 400,
+  "sha256": "2f134464781b84df5c92247595b52255e38a7349c3c9442486795d458d9d18ae"
+}
