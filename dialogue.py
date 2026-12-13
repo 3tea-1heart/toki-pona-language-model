@@ -1,5 +1,6 @@
 """Original synthetic mini-dialogues. Each line alternates user and assistant."""
 import itertools
+import random
 
 ITEMS = ("kili", "kala", "pan", "telo", "soweli", "kasi", "akesi", "waso",
          "sike", "supa", "tomo", "lipu", "mun", "suno", "luka", "nena")
@@ -71,8 +72,64 @@ def materials():
 
 def curriculum():
     # Keep different tasks in each batch, so short acknowledgements cannot dominate.
-    import random
     rng = random.Random(731)
     groups = materials()
     schedule = ("social", "ack", "recall", "recall", "recall", "recall", "change", "unknown")
     return [rng.choice(groups[key]) for _ in range(400) for key in schedule]
+
+
+def recall_curriculum():
+    """Exactly 25 acknowledgement and 75 recall exposures per form and noun."""
+    rng = random.Random(731)
+    statements = [f"{prefix}mi wile e {item}."
+                  for prefix in ("", "tenpo ni la ") for item in ITEMS]
+    acknowledgements = [text + "\n" + ACK for text in statements]
+    recalls = [prompt([text, ACK, QUESTIONS[0]]) + reply(0, item)
+               for text, item in zip(statements, ITEMS * 2)]
+    rows = []
+    for _ in range(25):
+        rng.shuffle(acknowledgements)
+        # Shuffle three full passes separately, avoiding systematic item order.
+        answers = []
+        for _ in range(3):
+            rng.shuffle(recalls)
+            answers.extend(recalls)
+        for i in range(16):
+            rows.extend(acknowledgements[2*i:2*i+2])
+            rows.extend(answers[6*i:6*i+6])
+    return rows
+
+
+PAIR_MODES = ("direct", "quote")
+
+
+def evidence(who, item):
+    speaker = ("mi", "jan pona mi li")[who]
+    return f"{speaker} wile e {item}."
+
+
+def pair_curriculum(mode):
+    """Two passes of balanced confirmations and paired questions, in the same order."""
+    if mode not in PAIR_MODES:
+        raise ValueError(mode)
+    stories = []
+    for x, y in itertools.permutations(ITEMS, 2):
+        if (x, y) in HELD or (y, x) in HELD:
+            continue
+        for kind in ("forward", "reverse"):
+            stories.append((scene(x, y, kind), (x, y)))
+    rng = random.Random(731)
+    rows = []
+    for _ in range(2):
+        acknowledgements = [s for _ in range(2) for s in rng.sample(stories, len(stories))]
+        pairs = [s for _ in range(3) for s in rng.sample(stories, len(stories))]
+        for i in range(len(stories)):
+            for fact, _ in acknowledgements[2*i:2*i+2]:
+                rows.append(fact + "\n" + ACK)
+            for fact, items in pairs[3*i:3*i+3]:
+                for who, item in enumerate(items):
+                    answer = reply(who, item)
+                    if mode == "quote":
+                        answer = f'sina toki e ni: "{evidence(who, item)}" ' + answer
+                    rows.append(prompt([fact, ACK, QUESTIONS[who]]) + answer)
+    return rows

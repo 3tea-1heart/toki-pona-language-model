@@ -6,7 +6,7 @@ from pathlib import Path
 
 import torch
 
-from dialogue import ACK, HELD, QUESTIONS, curriculum, prompt, reply, scene
+from dialogue import ACK, HELD, PAIR_MODES, QUESTIONS, curriculum, prompt, reply, scene
 from model import Model
 from train import generate
 
@@ -52,21 +52,39 @@ def main():
     parser.add_argument("checkpoint", type=Path)
     parser.add_argument("--device", default="cpu", choices=["cpu","cuda"])
     parser.add_argument("--eval-out", type=Path)
+    parser.add_argument("--paraphrase", action="store_true", help="test two unseen role dialogue variants")
     parser.add_argument("--say", action="append")
     args = parser.parse_args()
     torch.set_num_threads(4)
     state = torch.load(args.checkpoint, map_location="cpu")
-    if state.get("mode") != "dialogue":
-        parser.error("use a local dialogue checkpoint")
+    if state.get("mode") not in ("dialogue", "recall", *PAIR_MODES):
+        parser.error("use a local chat checkpoint")
+    if args.paraphrase and (not args.eval_out or state["mode"] not in PAIR_MODES):
+        parser.error("--paraphrase requires --eval-out and a direct or quote checkpoint")
     net = Model(state["size"]).to(args.device).eval()
     net.load_state_dict(state["net"])
 
     def say(lines):
-        return generate(net, prompt(lines), args.device, 32)
+        return generate(net, prompt(lines), args.device, 56 if state["mode"] in PAIR_MODES else 32)
 
     if args.eval_out:
-        result = evaluate(say)
-        print({k:v["stats"] for k,v in result.items() if k!="samples"})
+        if state["mode"] in PAIR_MODES:
+            from role_probe import evaluate_roles
+            if args.paraphrase:
+                result = {key:evaluate_roles(say, state["mode"], key) for key in ("greeting", "question")}
+                print({key:r["stats"]["complete_pairs"] for key,r in result.items()})
+            else:
+                result = evaluate_roles(say, state["mode"])
+                print(result["stats"])
+            result.update(mode=state["mode"], seed=state["seed"])
+        elif state["mode"] == "recall":
+            from recall_probe import evaluate_recall
+            result = evaluate_recall(say)
+            result.update(mode=state["mode"], item_weight=state["item_weight"], seed=state["seed"])
+            print({k:v["live"] for k,v in result["summary"].items()})
+        else:
+            result = evaluate(say)
+            print({k:v["stats"] for k,v in result.items() if k!="samples"})
         result.update(size=state["size"], step=state["step"],
                       sha256=hashlib.sha256(args.checkpoint.read_bytes()).hexdigest())
         args.eval_out.parent.mkdir(exist_ok=True, parents=True)

@@ -10,6 +10,86 @@ from transfer_pairs import pairs, lessons, question_lessons
 
 
 class Basics(unittest.TestCase):
+    def test_free_quote_scoring(self):
+        from role_probe import score_answer
+        fact = "mi wile e kili. jan pona mi li wile e kala."
+        def check(quote, stop="eos"):
+            answer = f'sina toki e ni: "{quote}" sina wile e kili.'
+            return score_answer({"text":answer, "stop":stop}, 0, "kili", fact, True)
+        other = check("jan pona mi li wile e kala.")
+        self.assertTrue(other["from_history"] and other["correct"])
+        self.assertFalse(other["relevant"])
+        self.assertFalse(check("mi wile e pan.")["from_history"])
+        self.assertTrue(check("mi wile e kili.")["relevant"])
+        self.assertFalse(check("mi wile e kili.", "length")["correct"])
+
+    def test_recall_scorer_does_not_accept_lists_or_loops(self):
+        from recall_probe import score
+        self.assertFalse(score({"text":"kili kala", "stop":"eos"}, "kili")["item_correct"])
+        self.assertFalse(score({"text":"sina wile e kili.", "stop":"loop"}, "kili")["correct"])
+
+    def test_matched_two_speaker_training(self):
+        from collections import Counter
+        from dialogue import HELD, ITEMS, pair_curriculum
+        direct, quoted = pair_curriculum("direct"), pair_curriculum("quote")
+        self.assertEqual(len(direct), len(quoted))
+        self.assertEqual(len(direct), 896*8)
+        counts = Counter()
+        for plain, expanded in zip(direct, quoted):
+            history, answer = plain.rsplit("\n", 1)
+            context, long_answer = expanded.rsplit("\n", 1)
+            self.assertEqual(history, context)
+            parts = history.splitlines()
+            facts = parts[0].split(". ")
+            items = [fact.rstrip(".").split()[-1] for fact in facts]
+            self.assertNotIn(tuple(items), HELD)
+            self.assertNotIn(tuple(reversed(items)), HELD)
+            if len(parts) == 1:
+                self.assertEqual(plain, expanded)
+                continue
+            person = "mi " if parts[-1].startswith("mi ") else "jan pona mi "
+            fact = next(f for f in facts if f.startswith(person)).rstrip(".")+"."
+            self.assertEqual(long_answer, f'sina toki e ni: "{fact}" {answer}')
+            self.assertEqual(fact.split()[-1], answer.split()[-1])
+            counts[answer.split()[-1][:-1]] += 1
+        self.assertEqual(counts, {item:336 for item in ITEMS})
+        self.assertLessEqual(max(len(encode(doc))+1 for doc in set(quoted)), 128)
+
+    def test_recall_schedule(self):
+        from collections import Counter
+        from dialogue import ITEMS, recall_curriculum
+        docs = recall_curriculum()
+        self.assertEqual(len(docs), 3200)
+        counts = Counter(docs)
+        self.assertEqual(len(counts), 64)
+        for item in ITEMS:
+            self.assertEqual(len(encode(item)), 1)
+            for prefix in ("", "tenpo ni la "):
+                ack = f"{prefix}mi wile e {item}.\npona."
+                self.assertEqual(counts[ack], 25)
+                self.assertEqual(counts[ack+f"\nmi wile e seme?\nsina wile e {item}."], 75)
+        for i in range(0, len(docs), 8):
+            self.assertEqual([x.count("\n") for x in docs[i:i+8]], [1]*2+[3]*6)
+
+    def test_item_weight_ignores_history_and_padding(self):
+        from train import answer_weights
+        from tokenizer import PAD
+        from torch.nn.utils.rnn import pad_sequence
+        torch.set_num_threads(2)
+        net = Model().eval()
+        rows = [example("mi wile e kili.\npona.\nmi wile e seme?\nsina wile e kili."),
+                example("mi wile e kala.\npona.")]
+        seq = pad_sequence(rows, batch_first=True, padding_value=PAD)
+        targets = prediction_targets(seq, "qa-answer")
+        mask = targets != PAD
+        self.assertEqual(int((targets == TO_ID["kili"]).sum()), 1)
+        self.assertFalse((targets == TO_ID["kala"]).any())
+        with torch.no_grad():
+            nll = -net(seq[:,:-1]).log_softmax(-1).gather(-1, targets.unsqueeze(-1)).squeeze(-1)
+            expected = (nll[mask].sum()+7*nll[targets == TO_ID["kili"]].sum()) / (mask.sum()+7)
+            actual = loss(net, rows, "cpu", objective="qa-answer", weights=answer_weights(8, "cpu"))
+            self.assertTrue(torch.allclose(actual, expected, atol=1e-5))
+
     def test_dialogue_final_turn_and_holdout(self):
         from dialogue import curriculum, HELD, QUESTIONS, scene
         from tokenizer import EOS, PAD

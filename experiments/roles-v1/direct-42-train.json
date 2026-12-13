@@ -1,0 +1,234 @@
+{
+  "mode": "direct",
+  "seed": 42,
+  "device": "cuda",
+  "torch": "2.0.0+cu118",
+  "parameters": 2982720,
+  "train_examples": 7168,
+  "validation_examples": 24,
+  "cumulative_target_tokens": 322560,
+  "run_seconds": 34.7882944,
+  "run_target_tokens_s": 9272.084348004139,
+  "start_step": 0,
+  "lr": 0.000236227795630767,
+  "grad_norm": 1.2885567230114248e-05,
+  "logs": [
+    {
+      "step": 0,
+      "train_nll": 6.274674908320109,
+      "held_author_nll": 6.194833524410541
+    },
+    {
+      "step": 25,
+      "train_nll": 2.4620989481608073,
+      "held_author_nll": 4.790766931497133
+    },
+    {
+      "step": 50,
+      "train_nll": 2.8456407924493154,
+      "held_author_nll": 5.892759310282194
+    },
+    {
+      "step": 75,
+      "train_nll": 4.015088376402855,
+      "held_author_nll": 6.670115169195029
+    },
+    {
+      "step": 100,
+      "train_nll": 4.2851143737634025,
+      "held_author_nll": 7.235024266976577
+    },
+    {
+      "step": 125,
+      "train_nll": 4.562411334117254,
+      "held_author_nll": 7.585543815906231
+    },
+    {
+      "step": 150,
+      "train_nll": 4.866765852769216,
+      "held_author_nll": 8.022892016630907
+    },
+    {
+      "step": 175,
+      "train_nll": 5.072642705837885,
+      "held_author_nll": 8.491607288213876
+    },
+    {
+      "step": 200,
+      "train_nll": 5.685553779204686,
+      "held_author_nll": 8.972092865063594
+    },
+    {
+      "step": 225,
+      "train_nll": 4.8836294631163275,
+      "held_author_nll": 9.19878004881052
+    },
+    {
+      "step": 250,
+      "train_nll": 4.5568578799565636,
+      "held_author_nll": 8.776514095526474
+    },
+    {
+      "step": 275,
+      "train_nll": 5.146755667527517,
+      "held_author_nll": 9.709503703850967
+    },
+    {
+      "step": 300,
+      "train_nll": 5.051466586192449,
+      "held_author_nll": 9.624710596524752
+    },
+    {
+      "step": 325,
+      "train_nll": 4.171600744128227,
+      "held_author_nll": 8.979585057038527
+    },
+    {
+      "step": 350,
+      "train_nll": 4.014468556642532,
+      "held_author_nll": 9.128539974872883
+    },
+    {
+      "step": 375,
+      "train_nll": 4.121614160140355,
+      "held_author_nll": 9.053645676832932
+    },
+    {
+      "step": 400,
+      "train_nll": 4.499717819690704,
+      "held_author_nll": 9.153656629415659
+    },
+    {
+      "step": 425,
+      "train_nll": 4.4213789443175,
+      "held_author_nll": 9.083123293289772
+    },
+    {
+      "step": 450,
+      "train_nll": 4.615851293007533,
+      "held_author_nll": 9.282223496070275
+    },
+    {
+      "step": 475,
+      "train_nll": 4.793743455410004,
+      "held_author_nll": 9.631469401946434
+    },
+    {
+      "step": 500,
+      "train_nll": 4.986572575569153,
+      "held_author_nll": 9.849601428325359
+    },
+    {
+      "step": 525,
+      "train_nll": 5.187473742167155,
+      "held_author_nll": 10.003093145443843
+    },
+    {
+      "step": 550,
+      "train_nll": 5.35490106344223,
+      "held_author_nll": 10.269112058786245
+    },
+    {
+      "step": 575,
+      "train_nll": 5.574333908160527,
+      "held_author_nll": 10.310911873670724
+    },
+    {
+      "step": 600,
+      "train_nll": 5.7938698331515,
+      "held_author_nll": 10.596760041897113
+    },
+    {
+      "step": 625,
+      "train_nll": 6.0250536342461904,
+      "held_author_nll": 10.945148921012878
+    },
+    {
+      "step": 650,
+      "train_nll": 6.2465003271897634,
+      "held_author_nll": 11.114544288928693
+    },
+    {
+      "step": 675,
+      "train_nll": 6.478889238834381,
+      "held_author_nll": 11.277701922563406
+    },
+    {
+      "step": 700,
+      "train_nll": 6.695040434598923,
+      "held_author_nll": 11.514194712272058
+    },
+    {
+      "step": 725,
+      "train_nll": 6.89993316133817,
+      "held_author_nll": 11.870178053929255
+    },
+    {
+      "step": 750,
+      "train_nll": 7.088709215323131,
+      "held_author_nll": 12.03793781720675
+    },
+    {
+      "step": 775,
+      "train_nll": 7.289004927873611,
+      "held_author_nll": 12.450640075023358
+    },
+    {
+      "step": 800,
+      "train_nll": 7.469739065567652,
+      "held_author_nll": 12.60331354691432
+    },
+    {
+      "step": 825,
+      "train_nll": 7.655828283230464,
+      "held_author_nll": 12.983312861736005
+    },
+    {
+      "step": 850,
+      "train_nll": 7.847977006435395,
+      "held_author_nll": 13.1627711387781
+    },
+    {
+      "step": 875,
+      "train_nll": 8.030827049414317,
+      "held_author_nll": 13.212580745036785
+    },
+    {
+      "step": 896,
+      "train_nll": 8.146559876203536,
+      "held_author_nll": 13.477994836293734
+    }
+  ],
+  "samples": [
+    {
+      "prompt": "akesi li",
+      "text": "pona akesi.",
+      "tokens": 4,
+      "stop": "eos"
+    },
+    {
+      "prompt": "toki!",
+      "text": "ponaponaponaponaponaponaponaponaponaponapona pona pona pona pona pona pona pona pona ",
+      "tokens": 28,
+      "stop": "loop"
+    },
+    {
+      "prompt": "jan Seli li jo e ilo. jan Pona li jo e len. jan seme li jo e ilo?\n",
+      "text": "pona pona pona pona pona sina pona pona pona pona pona sina sina pona pona pona.",
+      "tokens": 32,
+      "stop": "length"
+    }
+  ],
+  "names": "char",
+  "size": "3M",
+  "fixed_train_shape": true,
+  "objective": "qa-answer",
+  "run_supervised_targets": 69888,
+  "item_weight": 1,
+  "identity": "86813fa9ea8f8f9d036eb6244af77df410c9deece8c058ecf299d522005a5513",
+  "distinct_examples": 1344,
+  "allocated_peak_MiB": 183.908203125,
+  "reserved_peak_MiB": 232.0,
+  "wddm_dedicated_sample_peak_MiB": 324.6875,
+  "wddm_samples": 138
+}

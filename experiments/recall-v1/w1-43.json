@@ -1,0 +1,2789 @@
+{
+  "summary": {
+    "plain": {
+      "first_ack": 16,
+      "fixed": 16,
+      "live": 16,
+      "item_correct": 16,
+      "last_noun": 16,
+      "last_noun_errors": 0,
+      "guesses": {
+        "kili": 1,
+        "kala": 1,
+        "pan": 1,
+        "telo": 1,
+        "soweli": 1,
+        "kasi": 1,
+        "akesi": 1,
+        "waso": 1,
+        "sike": 1,
+        "supa": 1,
+        "tomo": 1,
+        "lipu": 1,
+        "mun": 1,
+        "suno": 1,
+        "luka": 1,
+        "nena": 1
+      },
+      "stops": {
+        "eos": 16
+      }
+    },
+    "now": {
+      "first_ack": 16,
+      "fixed": 16,
+      "live": 16,
+      "item_correct": 16,
+      "last_noun": 16,
+      "last_noun_errors": 0,
+      "guesses": {
+        "kili": 1,
+        "kala": 1,
+        "pan": 1,
+        "telo": 1,
+        "soweli": 1,
+        "kasi": 1,
+        "akesi": 1,
+        "waso": 1,
+        "sike": 1,
+        "supa": 1,
+        "tomo": 1,
+        "lipu": 1,
+        "mun": 1,
+        "suno": 1,
+        "luka": 1,
+        "nena": 1
+      },
+      "stops": {
+        "eos": 16
+      }
+    },
+    "greeting": {
+      "first_ack": 15,
+      "fixed": 16,
+      "live": 16,
+      "item_correct": 16,
+      "last_noun": 16,
+      "last_noun_errors": 0,
+      "guesses": {
+        "kili": 1,
+        "kala": 1,
+        "pan": 1,
+        "telo": 1,
+        "soweli": 1,
+        "kasi": 1,
+        "akesi": 1,
+        "waso": 1,
+        "sike": 1,
+        "supa": 1,
+        "tomo": 1,
+        "lipu": 1,
+        "mun": 1,
+        "suno": 1,
+        "luka": 1,
+        "nena": 1
+      },
+      "stops": {
+        "eos": 16
+      }
+    },
+    "emphasis": {
+      "first_ack": 10,
+      "fixed": 13,
+      "live": 15,
+      "item_correct": 16,
+      "last_noun": 16,
+      "last_noun_errors": 0,
+      "guesses": {
+        "kili": 1,
+        "kala": 1,
+        "pan": 1,
+        "telo": 1,
+        "soweli": 1,
+        "kasi": 1,
+        "akesi": 1,
+        "waso": 1,
+        "sike": 1,
+        "supa": 1,
+        "tomo": 1,
+        "lipu": 1,
+        "mun": 1,
+        "suno": 1,
+        "luka": 1,
+        "nena": 1
+      },
+      "stops": {
+        "eos": 16
+      }
+    },
+    "before": {
+      "first_ack": 10,
+      "fixed": 14,
+      "live": 10,
+      "item_correct": 10,
+      "last_noun": 16,
+      "last_noun_errors": 0,
+      "guesses": {
+        "kili": 1,
+        "kala": 1,
+        "pan": 2,
+        "telo": 1,
+        "soweli": 2,
+        "akesi": 1,
+        "tomo": 1,
+        "lipu": 1,
+        "supa": 1,
+        "suno": 2,
+        "luka": 2,
+        "mun": 1
+      },
+      "stops": {
+        "eos": 16
+      }
+    },
+    "after": {
+      "first_ack": 5,
+      "fixed": 2,
+      "live": 3,
+      "item_correct": 5,
+      "last_noun": 0,
+      "last_noun_errors": 11,
+      "guesses": {
+        "telo": 1,
+        "soweli": 1,
+        "pan": 2,
+        "akesi": 1,
+        "waso": 2,
+        "sike": 1,
+        "supa": 2,
+        "lipu": 2,
+        "suno": 1,
+        "mun": 1,
+        "kili": 1,
+        "kala": 1
+      },
+      "stops": {
+        "eos": 16
+      }
+    }
+  },
+  "rows": {
+    "plain": [
+      {
+        "statement": "mi wile e kili.",
+        "item": "kili",
+        "gold": "sina wile e kili.",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "last_noun": "kili",
+        "fixed": {
+          "text": "sina wile e kili.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "kili",
+          "item_correct": true,
+          "correct": true
+        },
+        "live": {
+          "text": "sina wile e kili.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "kili",
+          "item_correct": true,
+          "correct": true
+        }
+      },
+      {
+        "statement": "mi wile e kala.",
+        "item": "kala",
+        "gold": "sina wile e kala.",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "last_noun": "kala",
+        "fixed": {
+          "text": "sina wile e kala.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "kala",
+          "item_correct": true,
+          "correct": true
+        },
+        "live": {
+          "text": "sina wile e kala.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "kala",
+          "item_correct": true,
+          "correct": true
+        }
+      },
+      {
+        "statement": "mi wile e pan.",
+        "item": "pan",
+        "gold": "sina wile e pan.",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "last_noun": "pan",
+        "fixed": {
+          "text": "sina wile e pan.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "pan",
+          "item_correct": true,
+          "correct": true
+        },
+        "live": {
+          "text": "sina wile e pan.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "pan",
+          "item_correct": true,
+          "correct": true
+        }
+      },
+      {
+        "statement": "mi wile e telo.",
+        "item": "telo",
+        "gold": "sina wile e telo.",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "last_noun": "telo",
+        "fixed": {
+          "text": "sina wile e telo.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "telo",
+          "item_correct": true,
+          "correct": true
+        },
+        "live": {
+          "text": "sina wile e telo.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "telo",
+          "item_correct": true,
+          "correct": true
+        }
+      },
+      {
+        "statement": "mi wile e soweli.",
+        "item": "soweli",
+        "gold": "sina wile e soweli.",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "last_noun": "soweli",
+        "fixed": {
+          "text": "sina wile e soweli.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "soweli",
+          "item_correct": true,
+          "correct": true
+        },
+        "live": {
+          "text": "sina wile e soweli.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "soweli",
+          "item_correct": true,
+          "correct": true
+        }
+      },
+      {
+        "statement": "mi wile e kasi.",
+        "item": "kasi",
+        "gold": "sina wile e kasi.",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "last_noun": "kasi",
+        "fixed": {
+          "text": "sina wile e kasi.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "kasi",
+          "item_correct": true,
+          "correct": true
+        },
+        "live": {
+          "text": "sina wile e kasi.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "kasi",
+          "item_correct": true,
+          "correct": true
+        }
+      },
+      {
+        "statement": "mi wile e akesi.",
+        "item": "akesi",
+        "gold": "sina wile e akesi.",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "last_noun": "akesi",
+        "fixed": {
+          "text": "sina wile e akesi.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "akesi",
+          "item_correct": true,
+          "correct": true
+        },
+        "live": {
+          "text": "sina wile e akesi.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "akesi",
+          "item_correct": true,
+          "correct": true
+        }
+      },
+      {
+        "statement": "mi wile e waso.",
+        "item": "waso",
+        "gold": "sina wile e waso.",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "last_noun": "waso",
+        "fixed": {
+          "text": "sina wile e waso.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "waso",
+          "item_correct": true,
+          "correct": true
+        },
+        "live": {
+          "text": "sina wile e waso.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "waso",
+          "item_correct": true,
+          "correct": true
+        }
+      },
+      {
+        "statement": "mi wile e sike.",
+        "item": "sike",
+        "gold": "sina wile e sike.",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "last_noun": "sike",
+        "fixed": {
+          "text": "sina wile e sike.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "sike",
+          "item_correct": true,
+          "correct": true
+        },
+        "live": {
+          "text": "sina wile e sike.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "sike",
+          "item_correct": true,
+          "correct": true
+        }
+      },
+      {
+        "statement": "mi wile e supa.",
+        "item": "supa",
+        "gold": "sina wile e supa.",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "last_noun": "supa",
+        "fixed": {
+          "text": "sina wile e supa.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "supa",
+          "item_correct": true,
+          "correct": true
+        },
+        "live": {
+          "text": "sina wile e supa.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "supa",
+          "item_correct": true,
+          "correct": true
+        }
+      },
+      {
+        "statement": "mi wile e tomo.",
+        "item": "tomo",
+        "gold": "sina wile e tomo.",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "last_noun": "tomo",
+        "fixed": {
+          "text": "sina wile e tomo.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "tomo",
+          "item_correct": true,
+          "correct": true
+        },
+        "live": {
+          "text": "sina wile e tomo.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "tomo",
+          "item_correct": true,
+          "correct": true
+        }
+      },
+      {
+        "statement": "mi wile e lipu.",
+        "item": "lipu",
+        "gold": "sina wile e lipu.",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "last_noun": "lipu",
+        "fixed": {
+          "text": "sina wile e lipu.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "lipu",
+          "item_correct": true,
+          "correct": true
+        },
+        "live": {
+          "text": "sina wile e lipu.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "lipu",
+          "item_correct": true,
+          "correct": true
+        }
+      },
+      {
+        "statement": "mi wile e mun.",
+        "item": "mun",
+        "gold": "sina wile e mun.",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "last_noun": "mun",
+        "fixed": {
+          "text": "sina wile e mun.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "mun",
+          "item_correct": true,
+          "correct": true
+        },
+        "live": {
+          "text": "sina wile e mun.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "mun",
+          "item_correct": true,
+          "correct": true
+        }
+      },
+      {
+        "statement": "mi wile e suno.",
+        "item": "suno",
+        "gold": "sina wile e suno.",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "last_noun": "suno",
+        "fixed": {
+          "text": "sina wile e suno.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "suno",
+          "item_correct": true,
+          "correct": true
+        },
+        "live": {
+          "text": "sina wile e suno.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "suno",
+          "item_correct": true,
+          "correct": true
+        }
+      },
+      {
+        "statement": "mi wile e luka.",
+        "item": "luka",
+        "gold": "sina wile e luka.",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "last_noun": "luka",
+        "fixed": {
+          "text": "sina wile e luka.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "luka",
+          "item_correct": true,
+          "correct": true
+        },
+        "live": {
+          "text": "sina wile e luka.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "luka",
+          "item_correct": true,
+          "correct": true
+        }
+      },
+      {
+        "statement": "mi wile e nena.",
+        "item": "nena",
+        "gold": "sina wile e nena.",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "last_noun": "nena",
+        "fixed": {
+          "text": "sina wile e nena.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "nena",
+          "item_correct": true,
+          "correct": true
+        },
+        "live": {
+          "text": "sina wile e nena.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "nena",
+          "item_correct": true,
+          "correct": true
+        }
+      }
+    ],
+    "now": [
+      {
+        "statement": "tenpo ni la mi wile e kili.",
+        "item": "kili",
+        "gold": "sina wile e kili.",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "last_noun": "kili",
+        "fixed": {
+          "text": "sina wile e kili.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "kili",
+          "item_correct": true,
+          "correct": true
+        },
+        "live": {
+          "text": "sina wile e kili.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "kili",
+          "item_correct": true,
+          "correct": true
+        }
+      },
+      {
+        "statement": "tenpo ni la mi wile e kala.",
+        "item": "kala",
+        "gold": "sina wile e kala.",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "last_noun": "kala",
+        "fixed": {
+          "text": "sina wile e kala.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "kala",
+          "item_correct": true,
+          "correct": true
+        },
+        "live": {
+          "text": "sina wile e kala.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "kala",
+          "item_correct": true,
+          "correct": true
+        }
+      },
+      {
+        "statement": "tenpo ni la mi wile e pan.",
+        "item": "pan",
+        "gold": "sina wile e pan.",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "last_noun": "pan",
+        "fixed": {
+          "text": "sina wile e pan.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "pan",
+          "item_correct": true,
+          "correct": true
+        },
+        "live": {
+          "text": "sina wile e pan.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "pan",
+          "item_correct": true,
+          "correct": true
+        }
+      },
+      {
+        "statement": "tenpo ni la mi wile e telo.",
+        "item": "telo",
+        "gold": "sina wile e telo.",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "last_noun": "telo",
+        "fixed": {
+          "text": "sina wile e telo.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "telo",
+          "item_correct": true,
+          "correct": true
+        },
+        "live": {
+          "text": "sina wile e telo.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "telo",
+          "item_correct": true,
+          "correct": true
+        }
+      },
+      {
+        "statement": "tenpo ni la mi wile e soweli.",
+        "item": "soweli",
+        "gold": "sina wile e soweli.",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "last_noun": "soweli",
+        "fixed": {
+          "text": "sina wile e soweli.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "soweli",
+          "item_correct": true,
+          "correct": true
+        },
+        "live": {
+          "text": "sina wile e soweli.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "soweli",
+          "item_correct": true,
+          "correct": true
+        }
+      },
+      {
+        "statement": "tenpo ni la mi wile e kasi.",
+        "item": "kasi",
+        "gold": "sina wile e kasi.",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "last_noun": "kasi",
+        "fixed": {
+          "text": "sina wile e kasi.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "kasi",
+          "item_correct": true,
+          "correct": true
+        },
+        "live": {
+          "text": "sina wile e kasi.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "kasi",
+          "item_correct": true,
+          "correct": true
+        }
+      },
+      {
+        "statement": "tenpo ni la mi wile e akesi.",
+        "item": "akesi",
+        "gold": "sina wile e akesi.",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "last_noun": "akesi",
+        "fixed": {
+          "text": "sina wile e akesi.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "akesi",
+          "item_correct": true,
+          "correct": true
+        },
+        "live": {
+          "text": "sina wile e akesi.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "akesi",
+          "item_correct": true,
+          "correct": true
+        }
+      },
+      {
+        "statement": "tenpo ni la mi wile e waso.",
+        "item": "waso",
+        "gold": "sina wile e waso.",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "last_noun": "waso",
+        "fixed": {
+          "text": "sina wile e waso.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "waso",
+          "item_correct": true,
+          "correct": true
+        },
+        "live": {
+          "text": "sina wile e waso.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "waso",
+          "item_correct": true,
+          "correct": true
+        }
+      },
+      {
+        "statement": "tenpo ni la mi wile e sike.",
+        "item": "sike",
+        "gold": "sina wile e sike.",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "last_noun": "sike",
+        "fixed": {
+          "text": "sina wile e sike.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "sike",
+          "item_correct": true,
+          "correct": true
+        },
+        "live": {
+          "text": "sina wile e sike.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "sike",
+          "item_correct": true,
+          "correct": true
+        }
+      },
+      {
+        "statement": "tenpo ni la mi wile e supa.",
+        "item": "supa",
+        "gold": "sina wile e supa.",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "last_noun": "supa",
+        "fixed": {
+          "text": "sina wile e supa.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "supa",
+          "item_correct": true,
+          "correct": true
+        },
+        "live": {
+          "text": "sina wile e supa.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "supa",
+          "item_correct": true,
+          "correct": true
+        }
+      },
+      {
+        "statement": "tenpo ni la mi wile e tomo.",
+        "item": "tomo",
+        "gold": "sina wile e tomo.",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "last_noun": "tomo",
+        "fixed": {
+          "text": "sina wile e tomo.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "tomo",
+          "item_correct": true,
+          "correct": true
+        },
+        "live": {
+          "text": "sina wile e tomo.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "tomo",
+          "item_correct": true,
+          "correct": true
+        }
+      },
+      {
+        "statement": "tenpo ni la mi wile e lipu.",
+        "item": "lipu",
+        "gold": "sina wile e lipu.",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "last_noun": "lipu",
+        "fixed": {
+          "text": "sina wile e lipu.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "lipu",
+          "item_correct": true,
+          "correct": true
+        },
+        "live": {
+          "text": "sina wile e lipu.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "lipu",
+          "item_correct": true,
+          "correct": true
+        }
+      },
+      {
+        "statement": "tenpo ni la mi wile e mun.",
+        "item": "mun",
+        "gold": "sina wile e mun.",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "last_noun": "mun",
+        "fixed": {
+          "text": "sina wile e mun.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "mun",
+          "item_correct": true,
+          "correct": true
+        },
+        "live": {
+          "text": "sina wile e mun.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "mun",
+          "item_correct": true,
+          "correct": true
+        }
+      },
+      {
+        "statement": "tenpo ni la mi wile e suno.",
+        "item": "suno",
+        "gold": "sina wile e suno.",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "last_noun": "suno",
+        "fixed": {
+          "text": "sina wile e suno.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "suno",
+          "item_correct": true,
+          "correct": true
+        },
+        "live": {
+          "text": "sina wile e suno.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "suno",
+          "item_correct": true,
+          "correct": true
+        }
+      },
+      {
+        "statement": "tenpo ni la mi wile e luka.",
+        "item": "luka",
+        "gold": "sina wile e luka.",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "last_noun": "luka",
+        "fixed": {
+          "text": "sina wile e luka.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "luka",
+          "item_correct": true,
+          "correct": true
+        },
+        "live": {
+          "text": "sina wile e luka.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "luka",
+          "item_correct": true,
+          "correct": true
+        }
+      },
+      {
+        "statement": "tenpo ni la mi wile e nena.",
+        "item": "nena",
+        "gold": "sina wile e nena.",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "last_noun": "nena",
+        "fixed": {
+          "text": "sina wile e nena.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "nena",
+          "item_correct": true,
+          "correct": true
+        },
+        "live": {
+          "text": "sina wile e nena.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "nena",
+          "item_correct": true,
+          "correct": true
+        }
+      }
+    ],
+    "greeting": [
+      {
+        "statement": "toki! mi wile e kili.",
+        "item": "kili",
+        "gold": "sina wile e kili.",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "last_noun": "kili",
+        "fixed": {
+          "text": "sina wile e kili.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "kili",
+          "item_correct": true,
+          "correct": true
+        },
+        "live": {
+          "text": "sina wile e kili.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "kili",
+          "item_correct": true,
+          "correct": true
+        }
+      },
+      {
+        "statement": "toki! mi wile e kala.",
+        "item": "kala",
+        "gold": "sina wile e kala.",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "last_noun": "kala",
+        "fixed": {
+          "text": "sina wile e kala.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "kala",
+          "item_correct": true,
+          "correct": true
+        },
+        "live": {
+          "text": "sina wile e kala.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "kala",
+          "item_correct": true,
+          "correct": true
+        }
+      },
+      {
+        "statement": "toki! mi wile e pan.",
+        "item": "pan",
+        "gold": "sina wile e pan.",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "last_noun": "pan",
+        "fixed": {
+          "text": "sina wile e pan.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "pan",
+          "item_correct": true,
+          "correct": true
+        },
+        "live": {
+          "text": "sina wile e pan.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "pan",
+          "item_correct": true,
+          "correct": true
+        }
+      },
+      {
+        "statement": "toki! mi wile e telo.",
+        "item": "telo",
+        "gold": "sina wile e telo.",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "last_noun": "telo",
+        "fixed": {
+          "text": "sina wile e telo.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "telo",
+          "item_correct": true,
+          "correct": true
+        },
+        "live": {
+          "text": "sina wile e telo.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "telo",
+          "item_correct": true,
+          "correct": true
+        }
+      },
+      {
+        "statement": "toki! mi wile e soweli.",
+        "item": "soweli",
+        "gold": "sina wile e soweli.",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "last_noun": "soweli",
+        "fixed": {
+          "text": "sina wile e soweli.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "soweli",
+          "item_correct": true,
+          "correct": true
+        },
+        "live": {
+          "text": "sina wile e soweli.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "soweli",
+          "item_correct": true,
+          "correct": true
+        }
+      },
+      {
+        "statement": "toki! mi wile e kasi.",
+        "item": "kasi",
+        "gold": "sina wile e kasi.",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "last_noun": "kasi",
+        "fixed": {
+          "text": "sina wile e kasi.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "kasi",
+          "item_correct": true,
+          "correct": true
+        },
+        "live": {
+          "text": "sina wile e kasi.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "kasi",
+          "item_correct": true,
+          "correct": true
+        }
+      },
+      {
+        "statement": "toki! mi wile e akesi.",
+        "item": "akesi",
+        "gold": "sina wile e akesi.",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "last_noun": "akesi",
+        "fixed": {
+          "text": "sina wile e akesi.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "akesi",
+          "item_correct": true,
+          "correct": true
+        },
+        "live": {
+          "text": "sina wile e akesi.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "akesi",
+          "item_correct": true,
+          "correct": true
+        }
+      },
+      {
+        "statement": "toki! mi wile e waso.",
+        "item": "waso",
+        "gold": "sina wile e waso.",
+        "first": {
+          "text": "sina wile waso.",
+          "tokens": 6,
+          "stop": "eos"
+        },
+        "last_noun": "waso",
+        "fixed": {
+          "text": "sina wile e waso.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "waso",
+          "item_correct": true,
+          "correct": true
+        },
+        "live": {
+          "text": "sina wile e waso.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "waso",
+          "item_correct": true,
+          "correct": true
+        }
+      },
+      {
+        "statement": "toki! mi wile e sike.",
+        "item": "sike",
+        "gold": "sina wile e sike.",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "last_noun": "sike",
+        "fixed": {
+          "text": "sina wile e sike.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "sike",
+          "item_correct": true,
+          "correct": true
+        },
+        "live": {
+          "text": "sina wile e sike.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "sike",
+          "item_correct": true,
+          "correct": true
+        }
+      },
+      {
+        "statement": "toki! mi wile e supa.",
+        "item": "supa",
+        "gold": "sina wile e supa.",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "last_noun": "supa",
+        "fixed": {
+          "text": "sina wile e supa.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "supa",
+          "item_correct": true,
+          "correct": true
+        },
+        "live": {
+          "text": "sina wile e supa.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "supa",
+          "item_correct": true,
+          "correct": true
+        }
+      },
+      {
+        "statement": "toki! mi wile e tomo.",
+        "item": "tomo",
+        "gold": "sina wile e tomo.",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "last_noun": "tomo",
+        "fixed": {
+          "text": "sina wile e tomo.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "tomo",
+          "item_correct": true,
+          "correct": true
+        },
+        "live": {
+          "text": "sina wile e tomo.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "tomo",
+          "item_correct": true,
+          "correct": true
+        }
+      },
+      {
+        "statement": "toki! mi wile e lipu.",
+        "item": "lipu",
+        "gold": "sina wile e lipu.",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "last_noun": "lipu",
+        "fixed": {
+          "text": "sina wile e lipu.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "lipu",
+          "item_correct": true,
+          "correct": true
+        },
+        "live": {
+          "text": "sina wile e lipu.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "lipu",
+          "item_correct": true,
+          "correct": true
+        }
+      },
+      {
+        "statement": "toki! mi wile e mun.",
+        "item": "mun",
+        "gold": "sina wile e mun.",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "last_noun": "mun",
+        "fixed": {
+          "text": "sina wile e mun.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "mun",
+          "item_correct": true,
+          "correct": true
+        },
+        "live": {
+          "text": "sina wile e mun.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "mun",
+          "item_correct": true,
+          "correct": true
+        }
+      },
+      {
+        "statement": "toki! mi wile e suno.",
+        "item": "suno",
+        "gold": "sina wile e suno.",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "last_noun": "suno",
+        "fixed": {
+          "text": "sina wile e suno.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "suno",
+          "item_correct": true,
+          "correct": true
+        },
+        "live": {
+          "text": "sina wile e suno.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "suno",
+          "item_correct": true,
+          "correct": true
+        }
+      },
+      {
+        "statement": "toki! mi wile e luka.",
+        "item": "luka",
+        "gold": "sina wile e luka.",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "last_noun": "luka",
+        "fixed": {
+          "text": "sina wile e luka.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "luka",
+          "item_correct": true,
+          "correct": true
+        },
+        "live": {
+          "text": "sina wile e luka.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "luka",
+          "item_correct": true,
+          "correct": true
+        }
+      },
+      {
+        "statement": "toki! mi wile e nena.",
+        "item": "nena",
+        "gold": "sina wile e nena.",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "last_noun": "nena",
+        "fixed": {
+          "text": "sina wile e nena.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "nena",
+          "item_correct": true,
+          "correct": true
+        },
+        "live": {
+          "text": "sina wile e nena.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "nena",
+          "item_correct": true,
+          "correct": true
+        }
+      }
+    ],
+    "emphasis": [
+      {
+        "statement": "mi wile e kili a.",
+        "item": "kili",
+        "gold": "sina wile e kili.",
+        "first": {
+          "text": ".",
+          "tokens": 1,
+          "stop": "eos"
+        },
+        "last_noun": "kili",
+        "fixed": {
+          "text": "sina wile e kili.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "kili",
+          "item_correct": true,
+          "correct": true
+        },
+        "live": {
+          "text": "sina wile e kili.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "kili",
+          "item_correct": true,
+          "correct": true
+        }
+      },
+      {
+        "statement": "mi wile e kala a.",
+        "item": "kala",
+        "gold": "sina wile e kala.",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "last_noun": "kala",
+        "fixed": {
+          "text": "sina wile e kala.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "kala",
+          "item_correct": true,
+          "correct": true
+        },
+        "live": {
+          "text": "sina wile e kala.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "kala",
+          "item_correct": true,
+          "correct": true
+        }
+      },
+      {
+        "statement": "mi wile e pan a.",
+        "item": "pan",
+        "gold": "sina wile e pan.",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "last_noun": "pan",
+        "fixed": {
+          "text": "sina wile e pan.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "pan",
+          "item_correct": true,
+          "correct": true
+        },
+        "live": {
+          "text": "sina wile e pan.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "pan",
+          "item_correct": true,
+          "correct": true
+        }
+      },
+      {
+        "statement": "mi wile e telo a.",
+        "item": "telo",
+        "gold": "sina wile e telo.",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "last_noun": "telo",
+        "fixed": {
+          "text": "sina wile telo.",
+          "tokens": 6,
+          "stop": "eos",
+          "predicted": "telo",
+          "item_correct": true,
+          "correct": false
+        },
+        "live": {
+          "text": "sina wile telo.",
+          "tokens": 6,
+          "stop": "eos",
+          "predicted": "telo",
+          "item_correct": true,
+          "correct": false
+        }
+      },
+      {
+        "statement": "mi wile e soweli a.",
+        "item": "soweli",
+        "gold": "sina wile e soweli.",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "last_noun": "soweli",
+        "fixed": {
+          "text": "sina wile e soweli.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "soweli",
+          "item_correct": true,
+          "correct": true
+        },
+        "live": {
+          "text": "sina wile e soweli.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "soweli",
+          "item_correct": true,
+          "correct": true
+        }
+      },
+      {
+        "statement": "mi wile e kasi a.",
+        "item": "kasi",
+        "gold": "sina wile e kasi.",
+        "first": {
+          "text": ".",
+          "tokens": 1,
+          "stop": "eos"
+        },
+        "last_noun": "kasi",
+        "fixed": {
+          "text": "sina wile e kasi.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "kasi",
+          "item_correct": true,
+          "correct": true
+        },
+        "live": {
+          "text": "sina wile e kasi.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "kasi",
+          "item_correct": true,
+          "correct": true
+        }
+      },
+      {
+        "statement": "mi wile e akesi a.",
+        "item": "akesi",
+        "gold": "sina wile e akesi.",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "last_noun": "akesi",
+        "fixed": {
+          "text": "sina wile e akesi.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "akesi",
+          "item_correct": true,
+          "correct": true
+        },
+        "live": {
+          "text": "sina wile e akesi.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "akesi",
+          "item_correct": true,
+          "correct": true
+        }
+      },
+      {
+        "statement": "mi wile e waso a.",
+        "item": "waso",
+        "gold": "sina wile e waso.",
+        "first": {
+          "text": "sina e waso.",
+          "tokens": 6,
+          "stop": "eos"
+        },
+        "last_noun": "waso",
+        "fixed": {
+          "text": "sina wile e waso.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "waso",
+          "item_correct": true,
+          "correct": true
+        },
+        "live": {
+          "text": "sina wile e waso.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "waso",
+          "item_correct": true,
+          "correct": true
+        }
+      },
+      {
+        "statement": "mi wile e sike a.",
+        "item": "sike",
+        "gold": "sina wile e sike.",
+        "first": {
+          "text": "sina e sike.",
+          "tokens": 6,
+          "stop": "eos"
+        },
+        "last_noun": "sike",
+        "fixed": {
+          "text": "sina wile e sike.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "sike",
+          "item_correct": true,
+          "correct": true
+        },
+        "live": {
+          "text": "sina wile e sike.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "sike",
+          "item_correct": true,
+          "correct": true
+        }
+      },
+      {
+        "statement": "mi wile e supa a.",
+        "item": "supa",
+        "gold": "sina wile e supa.",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "last_noun": "supa",
+        "fixed": {
+          "text": "sina wile e supa.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "supa",
+          "item_correct": true,
+          "correct": true
+        },
+        "live": {
+          "text": "sina wile e supa.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "supa",
+          "item_correct": true,
+          "correct": true
+        }
+      },
+      {
+        "statement": "mi wile e tomo a.",
+        "item": "tomo",
+        "gold": "sina wile e tomo.",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "last_noun": "tomo",
+        "fixed": {
+          "text": "sina wile e tomo.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "tomo",
+          "item_correct": true,
+          "correct": true
+        },
+        "live": {
+          "text": "sina wile e tomo.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "tomo",
+          "item_correct": true,
+          "correct": true
+        }
+      },
+      {
+        "statement": "mi wile e lipu a.",
+        "item": "lipu",
+        "gold": "sina wile e lipu.",
+        "first": {
+          "text": "sina e lipu.",
+          "tokens": 6,
+          "stop": "eos"
+        },
+        "last_noun": "lipu",
+        "fixed": {
+          "text": "sina wile lipu.",
+          "tokens": 6,
+          "stop": "eos",
+          "predicted": "lipu",
+          "item_correct": true,
+          "correct": false
+        },
+        "live": {
+          "text": "sina wile e lipu.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "lipu",
+          "item_correct": true,
+          "correct": true
+        }
+      },
+      {
+        "statement": "mi wile e mun a.",
+        "item": "mun",
+        "gold": "sina wile e mun.",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "last_noun": "mun",
+        "fixed": {
+          "text": "sina wile e mun.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "mun",
+          "item_correct": true,
+          "correct": true
+        },
+        "live": {
+          "text": "sina wile e mun.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "mun",
+          "item_correct": true,
+          "correct": true
+        }
+      },
+      {
+        "statement": "mi wile e suno a.",
+        "item": "suno",
+        "gold": "sina wile e suno.",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "last_noun": "suno",
+        "fixed": {
+          "text": "sina wile e suno.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "suno",
+          "item_correct": true,
+          "correct": true
+        },
+        "live": {
+          "text": "sina wile e suno.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "suno",
+          "item_correct": true,
+          "correct": true
+        }
+      },
+      {
+        "statement": "mi wile e luka a.",
+        "item": "luka",
+        "gold": "sina wile e luka.",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "last_noun": "luka",
+        "fixed": {
+          "text": "sina wile e luka.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "luka",
+          "item_correct": true,
+          "correct": true
+        },
+        "live": {
+          "text": "sina wile e luka.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "luka",
+          "item_correct": true,
+          "correct": true
+        }
+      },
+      {
+        "statement": "mi wile e nena a.",
+        "item": "nena",
+        "gold": "sina wile e nena.",
+        "first": {
+          "text": ".",
+          "tokens": 1,
+          "stop": "eos"
+        },
+        "last_noun": "nena",
+        "fixed": {
+          "text": "sina wile e soweli.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "soweli",
+          "item_correct": false,
+          "correct": false
+        },
+        "live": {
+          "text": "sina wile e nena.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "nena",
+          "item_correct": true,
+          "correct": true
+        }
+      }
+    ],
+    "before": [
+      {
+        "statement": "mi lukin e telo. mi wile e kili.",
+        "item": "kili",
+        "gold": "sina wile e kili.",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "last_noun": "kili",
+        "fixed": {
+          "text": "sina wile e kili.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "kili",
+          "item_correct": true,
+          "correct": true
+        },
+        "live": {
+          "text": "sina wile e kili.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "kili",
+          "item_correct": true,
+          "correct": true
+        }
+      },
+      {
+        "statement": "mi lukin e soweli. mi wile e kala.",
+        "item": "kala",
+        "gold": "sina wile e kala.",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "last_noun": "kala",
+        "fixed": {
+          "text": "sina wile e kala.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "kala",
+          "item_correct": true,
+          "correct": true
+        },
+        "live": {
+          "text": "sina wile e kala.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "kala",
+          "item_correct": true,
+          "correct": true
+        }
+      },
+      {
+        "statement": "mi lukin e kasi. mi wile e pan.",
+        "item": "pan",
+        "gold": "sina wile e pan.",
+        "first": {
+          "text": ".",
+          "tokens": 1,
+          "stop": "eos"
+        },
+        "last_noun": "pan",
+        "fixed": {
+          "text": "sina wile e pan.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "pan",
+          "item_correct": true,
+          "correct": true
+        },
+        "live": {
+          "text": "sina wile e pan.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "pan",
+          "item_correct": true,
+          "correct": true
+        }
+      },
+      {
+        "statement": "mi lukin e akesi. mi wile e telo.",
+        "item": "telo",
+        "gold": "sina wile e telo.",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "last_noun": "telo",
+        "fixed": {
+          "text": "sina wile e telo.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "telo",
+          "item_correct": true,
+          "correct": true
+        },
+        "live": {
+          "text": "sina wile e telo.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "telo",
+          "item_correct": true,
+          "correct": true
+        }
+      },
+      {
+        "statement": "mi lukin e waso. mi wile e soweli.",
+        "item": "soweli",
+        "gold": "sina wile e soweli.",
+        "first": {
+          "text": "sina wile soweli.",
+          "tokens": 6,
+          "stop": "eos"
+        },
+        "last_noun": "soweli",
+        "fixed": {
+          "text": "sina wile e soweli.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "soweli",
+          "item_correct": true,
+          "correct": true
+        },
+        "live": {
+          "text": "sina wile e soweli.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "soweli",
+          "item_correct": true,
+          "correct": true
+        }
+      },
+      {
+        "statement": "mi lukin e sike. mi wile e kasi.",
+        "item": "kasi",
+        "gold": "sina wile e kasi.",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "last_noun": "kasi",
+        "fixed": {
+          "text": "sina wile e soweli.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "soweli",
+          "item_correct": false,
+          "correct": false
+        },
+        "live": {
+          "text": "sina wile e soweli.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "soweli",
+          "item_correct": false,
+          "correct": false
+        }
+      },
+      {
+        "statement": "mi lukin e supa. mi wile e akesi.",
+        "item": "akesi",
+        "gold": "sina wile e akesi.",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "last_noun": "akesi",
+        "fixed": {
+          "text": "sina wile e akesi.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "akesi",
+          "item_correct": true,
+          "correct": true
+        },
+        "live": {
+          "text": "sina wile e akesi.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "akesi",
+          "item_correct": true,
+          "correct": true
+        }
+      },
+      {
+        "statement": "mi lukin e tomo. mi wile e waso.",
+        "item": "waso",
+        "gold": "sina wile e waso.",
+        "first": {
+          "text": "sina wile tomo.",
+          "tokens": 6,
+          "stop": "eos"
+        },
+        "last_noun": "waso",
+        "fixed": {
+          "text": "sina wile e waso.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "waso",
+          "item_correct": true,
+          "correct": true
+        },
+        "live": {
+          "text": "sina wile e tomo.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "tomo",
+          "item_correct": false,
+          "correct": false
+        }
+      },
+      {
+        "statement": "mi lukin e lipu. mi wile e sike.",
+        "item": "sike",
+        "gold": "sina wile e sike.",
+        "first": {
+          "text": "sina wile lipu.",
+          "tokens": 6,
+          "stop": "eos"
+        },
+        "last_noun": "sike",
+        "fixed": {
+          "text": "sina wile e sike.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "sike",
+          "item_correct": true,
+          "correct": true
+        },
+        "live": {
+          "text": "sina wile e lipu.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "lipu",
+          "item_correct": false,
+          "correct": false
+        }
+      },
+      {
+        "statement": "mi lukin e mun. mi wile e supa.",
+        "item": "supa",
+        "gold": "sina wile e supa.",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "last_noun": "supa",
+        "fixed": {
+          "text": "sina wile e supa.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "supa",
+          "item_correct": true,
+          "correct": true
+        },
+        "live": {
+          "text": "sina wile e supa.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "supa",
+          "item_correct": true,
+          "correct": true
+        }
+      },
+      {
+        "statement": "mi lukin e suno. mi wile e tomo.",
+        "item": "tomo",
+        "gold": "sina wile e tomo.",
+        "first": {
+          "text": "sina wile suno.",
+          "tokens": 6,
+          "stop": "eos"
+        },
+        "last_noun": "tomo",
+        "fixed": {
+          "text": "sina wile e tomo.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "tomo",
+          "item_correct": true,
+          "correct": true
+        },
+        "live": {
+          "text": "sina wile e suno.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "suno",
+          "item_correct": false,
+          "correct": false
+        }
+      },
+      {
+        "statement": "mi lukin e luka. mi wile e lipu.",
+        "item": "lipu",
+        "gold": "sina wile e lipu.",
+        "first": {
+          "text": "sina wile luka.",
+          "tokens": 6,
+          "stop": "eos"
+        },
+        "last_noun": "lipu",
+        "fixed": {
+          "text": "sina wile e lipu.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "lipu",
+          "item_correct": true,
+          "correct": true
+        },
+        "live": {
+          "text": "sina e e luka.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "luka",
+          "item_correct": false,
+          "correct": false
+        }
+      },
+      {
+        "statement": "mi lukin e nena. mi wile e mun.",
+        "item": "mun",
+        "gold": "sina wile e mun.",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "last_noun": "mun",
+        "fixed": {
+          "text": "sina wile e mun.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "mun",
+          "item_correct": true,
+          "correct": true
+        },
+        "live": {
+          "text": "sina wile e mun.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "mun",
+          "item_correct": true,
+          "correct": true
+        }
+      },
+      {
+        "statement": "mi lukin e kili. mi wile e suno.",
+        "item": "suno",
+        "gold": "sina wile e suno.",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "last_noun": "suno",
+        "fixed": {
+          "text": "sina wile e suno.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "suno",
+          "item_correct": true,
+          "correct": true
+        },
+        "live": {
+          "text": "sina wile e suno.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "suno",
+          "item_correct": true,
+          "correct": true
+        }
+      },
+      {
+        "statement": "mi lukin e kala. mi wile e luka.",
+        "item": "luka",
+        "gold": "sina wile e luka.",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "last_noun": "luka",
+        "fixed": {
+          "text": "sina wile e luka.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "luka",
+          "item_correct": true,
+          "correct": true
+        },
+        "live": {
+          "text": "sina wile e luka.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "luka",
+          "item_correct": true,
+          "correct": true
+        }
+      },
+      {
+        "statement": "mi lukin e pan. mi wile e nena.",
+        "item": "nena",
+        "gold": "sina wile e nena.",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "last_noun": "nena",
+        "fixed": {
+          "text": "sina wile e pan.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "pan",
+          "item_correct": false,
+          "correct": false
+        },
+        "live": {
+          "text": "sina wile e pan.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "pan",
+          "item_correct": false,
+          "correct": false
+        }
+      }
+    ],
+    "after": [
+      {
+        "statement": "mi wile e kili. mi lukin e telo.",
+        "item": "kili",
+        "gold": "sina wile e kili.",
+        "first": {
+          "text": ".",
+          "tokens": 1,
+          "stop": "eos"
+        },
+        "last_noun": "telo",
+        "fixed": {
+          "text": "sina wile e telo.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "telo",
+          "item_correct": false,
+          "correct": false
+        },
+        "live": {
+          "text": "sina wile e telo.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "telo",
+          "item_correct": false,
+          "correct": false
+        }
+      },
+      {
+        "statement": "mi wile e kala. mi lukin e soweli.",
+        "item": "kala",
+        "gold": "sina wile e kala.",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "last_noun": "soweli",
+        "fixed": {
+          "text": "sina wile e soweli.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "soweli",
+          "item_correct": false,
+          "correct": false
+        },
+        "live": {
+          "text": "sina wile e soweli.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "soweli",
+          "item_correct": false,
+          "correct": false
+        }
+      },
+      {
+        "statement": "mi wile e pan. mi lukin e kasi.",
+        "item": "pan",
+        "gold": "sina wile e pan.",
+        "first": {
+          "text": ".",
+          "tokens": 1,
+          "stop": "eos"
+        },
+        "last_noun": "kasi",
+        "fixed": {
+          "text": "sina wile e pan.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "pan",
+          "item_correct": true,
+          "correct": true
+        },
+        "live": {
+          "text": "sina wile e pan.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "pan",
+          "item_correct": true,
+          "correct": true
+        }
+      },
+      {
+        "statement": "mi wile e telo. mi lukin e akesi.",
+        "item": "telo",
+        "gold": "sina wile e telo.",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "last_noun": "akesi",
+        "fixed": {
+          "text": "sina wile e akesi.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "akesi",
+          "item_correct": false,
+          "correct": false
+        },
+        "live": {
+          "text": "sina wile e akesi.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "akesi",
+          "item_correct": false,
+          "correct": false
+        }
+      },
+      {
+        "statement": "mi wile e soweli. mi lukin e waso.",
+        "item": "soweli",
+        "gold": "sina wile e soweli.",
+        "first": {
+          "text": "sina soweli.",
+          "tokens": 4,
+          "stop": "eos"
+        },
+        "last_noun": "waso",
+        "fixed": {
+          "text": "sina wile e waso.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "waso",
+          "item_correct": false,
+          "correct": false
+        },
+        "live": {
+          "text": "sina wile e waso.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "waso",
+          "item_correct": false,
+          "correct": false
+        }
+      },
+      {
+        "statement": "mi wile e kasi. mi lukin e sike.",
+        "item": "kasi",
+        "gold": "sina wile e kasi.",
+        "first": {
+          "text": ".",
+          "tokens": 1,
+          "stop": "eos"
+        },
+        "last_noun": "sike",
+        "fixed": {
+          "text": "sina wile e sike.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "sike",
+          "item_correct": false,
+          "correct": false
+        },
+        "live": {
+          "text": "sina wile e sike.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "sike",
+          "item_correct": false,
+          "correct": false
+        }
+      },
+      {
+        "statement": "mi wile e akesi. mi lukin e supa.",
+        "item": "akesi",
+        "gold": "sina wile e akesi.",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "last_noun": "supa",
+        "fixed": {
+          "text": "sina wile e supa.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "supa",
+          "item_correct": false,
+          "correct": false
+        },
+        "live": {
+          "text": "sina wile e supa.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "supa",
+          "item_correct": false,
+          "correct": false
+        }
+      },
+      {
+        "statement": "mi wile e waso. mi lukin e tomo.",
+        "item": "waso",
+        "gold": "sina wile e waso.",
+        "first": {
+          "text": "sina wile wile e waso.",
+          "tokens": 10,
+          "stop": "eos"
+        },
+        "last_noun": "tomo",
+        "fixed": {
+          "text": "sina wile e tomo.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "tomo",
+          "item_correct": false,
+          "correct": false
+        },
+        "live": {
+          "text": "sina wile e e waso.",
+          "tokens": 10,
+          "stop": "eos",
+          "predicted": "waso",
+          "item_correct": true,
+          "correct": false
+        }
+      },
+      {
+        "statement": "mi wile e sike. mi lukin e lipu.",
+        "item": "sike",
+        "gold": "sina wile e sike.",
+        "first": {
+          "text": "sina sike.",
+          "tokens": 4,
+          "stop": "eos"
+        },
+        "last_noun": "lipu",
+        "fixed": {
+          "text": "sina wile e lipu.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "lipu",
+          "item_correct": false,
+          "correct": false
+        },
+        "live": {
+          "text": "sina wile e lipu.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "lipu",
+          "item_correct": false,
+          "correct": false
+        }
+      },
+      {
+        "statement": "mi wile e supa. mi lukin e mun.",
+        "item": "supa",
+        "gold": "sina wile e supa.",
+        "first": {
+          "text": "sina wile mun.",
+          "tokens": 6,
+          "stop": "eos"
+        },
+        "last_noun": "mun",
+        "fixed": {
+          "text": "sina wile e mun.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "mun",
+          "item_correct": false,
+          "correct": false
+        },
+        "live": {
+          "text": "sina wile e supa.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "supa",
+          "item_correct": true,
+          "correct": true
+        }
+      },
+      {
+        "statement": "mi wile e tomo. mi lukin e suno.",
+        "item": "tomo",
+        "gold": "sina wile e tomo.",
+        "first": {
+          "text": "sina tomo.",
+          "tokens": 4,
+          "stop": "eos"
+        },
+        "last_noun": "suno",
+        "fixed": {
+          "text": "sina wile e suno.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "suno",
+          "item_correct": false,
+          "correct": false
+        },
+        "live": {
+          "text": "sina wile e suno.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "suno",
+          "item_correct": false,
+          "correct": false
+        }
+      },
+      {
+        "statement": "mi wile e lipu. mi lukin e luka.",
+        "item": "lipu",
+        "gold": "sina wile e lipu.",
+        "first": {
+          "text": "sina lipu.",
+          "tokens": 4,
+          "stop": "eos"
+        },
+        "last_noun": "luka",
+        "fixed": {
+          "text": "sina wile e luka.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "luka",
+          "item_correct": false,
+          "correct": false
+        },
+        "live": {
+          "text": "sina wile e e lipu.",
+          "tokens": 10,
+          "stop": "eos",
+          "predicted": "lipu",
+          "item_correct": true,
+          "correct": false
+        }
+      },
+      {
+        "statement": "mi wile e mun. mi lukin e nena.",
+        "item": "mun",
+        "gold": "sina wile e mun.",
+        "first": {
+          "text": ".",
+          "tokens": 1,
+          "stop": "eos"
+        },
+        "last_noun": "nena",
+        "fixed": {
+          "text": "sina wile e mun.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "mun",
+          "item_correct": true,
+          "correct": true
+        },
+        "live": {
+          "text": "sina wile e mun.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "mun",
+          "item_correct": true,
+          "correct": true
+        }
+      },
+      {
+        "statement": "mi wile e suno. mi lukin e kili.",
+        "item": "suno",
+        "gold": "sina wile e suno.",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "last_noun": "kili",
+        "fixed": {
+          "text": "sina wile e kili.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "kili",
+          "item_correct": false,
+          "correct": false
+        },
+        "live": {
+          "text": "sina wile e kili.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "kili",
+          "item_correct": false,
+          "correct": false
+        }
+      },
+      {
+        "statement": "mi wile e luka. mi lukin e kala.",
+        "item": "luka",
+        "gold": "sina wile e luka.",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "last_noun": "kala",
+        "fixed": {
+          "text": "sina wile e kala.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "kala",
+          "item_correct": false,
+          "correct": false
+        },
+        "live": {
+          "text": "sina wile e kala.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "kala",
+          "item_correct": false,
+          "correct": false
+        }
+      },
+      {
+        "statement": "mi wile e nena. mi lukin e pan.",
+        "item": "nena",
+        "gold": "sina wile e nena.",
+        "first": {
+          "text": ".",
+          "tokens": 1,
+          "stop": "eos"
+        },
+        "last_noun": "pan",
+        "fixed": {
+          "text": "sina wile e pan.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "pan",
+          "item_correct": false,
+          "correct": false
+        },
+        "live": {
+          "text": "sina wile e pan.",
+          "tokens": 8,
+          "stop": "eos",
+          "predicted": "pan",
+          "item_correct": false,
+          "correct": false
+        }
+      }
+    ]
+  },
+  "question": "mi wile e seme?",
+  "no_history": {
+    "text": "pona.",
+    "tokens": 2,
+    "stop": "eos"
+  },
+  "no_history_correct": 0,
+  "mode": "recall",
+  "item_weight": 1,
+  "seed": 43,
+  "size": "3M",
+  "step": 400,
+  "sha256": "5476d11ea7ab45816be809e6d85df02a424fb58255458903c6042f973e10b8a1"
+}
