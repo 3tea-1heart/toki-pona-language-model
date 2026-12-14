@@ -4,16 +4,20 @@ jan lili 是从零训练的道本语小模型。当前实验让你告诉它自�
 
 ## 运行 0.3 对话实验
 
-在熟悉句式上，直接回答组三次都能把 32 段保留对话的两问答对。只在追问前加「现在」，同样八段故事的两问全对数从 8 降到 0。[双人问答、原句引用与改写实测](docs/roles-v1.md)
+**最新进展，2026-12-14。** 用一个注意力头找出物品，再让它影响下一词的选择。开启实验选项 `--pointer` 后，原句和两种新陈述开头在三次训练中都通过 32/32 段。追问前加「你知道吗」后，三个种子分别通过 32、29、0 段。它还不能稳定应对自由改写。这个开关只在 16 个物品之间分配概率，默认关闭。
+
+[A2 双人问答](docs/roles-v1.md) · [A3 增加措辞](docs/wording-v1.md) · [A4 指出物品位置](docs/guided-v1.md) · [A5 复制、失败样例和本机速度](docs/pointer-v1.md)
 
 在装有 PyTorch 的 Python 环境中从仓库根目录运行。下面的 3M 专项模型训练 896 步。已有权重可跳过训练，输入空行结束交谈。只用 CPU 时也能运行。
 
 ```sh
-python train.py --mode quote --objective qa-answer --fixed-train-shape --seed 41 --steps 896 --out runs/roles-v1/quote-41
-python chat.py runs/roles-v1/quote-41/last.pt
+python train.py --mode guided --objective qa-answer --fixed-train-shape --seed 41 --steps 896 --out runs/guided-v1/guided-41
+python chat.py runs/guided-v1/guided-41/last.pt --pointer
 ```
 
-试着先说 `mi wile e kili. jan pona mi li wile e kala.`，再问 `mi wile e seme?`。重新开始一次对话，重复同一陈述，这次问 `jan pona mi li wile e seme?`。两次应分别答水果和鱼。当前训练只覆盖这种两轮任务，窗口上限为 128 个词元。下方保留 0.2 的训练和对照。
+试着先说 `mi wile e kili. jan pona mi li wile e kala.`，再问 `mi wile e seme?`。重新开始一次对话，重复同一陈述，这次问 `sina sona ala sona? jan pona mi li wile e seme?`。两次应分别答水果和鱼。去掉 `--pointer` 可以比较同一份权重的原始回答。当前训练只覆盖这种两轮任务，窗口上限为 128 个词元。下方保留 0.2 的训练和对照。
+
+只想核对成绩可以运行 `python wording_report.py --pointer`。它从仓库保存的回答重算分数，不需要模型权重。运行时省略 `--pointer` 核对 A3，改成 `--guided` 核对 A4。
 
 ## 现在能做什么
 

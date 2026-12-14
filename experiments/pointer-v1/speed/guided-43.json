@@ -1,0 +1,249 @@
+{
+  "seed": 43,
+  "step": 896,
+  "threads": 4,
+  "torch": "2.0.0+cu118",
+  "sha256": "fa03aed38ec2d8f566ba1a866cc179b9485a81e4149eaf454467a939eab57eec",
+  "summary": {
+    "ordinary": {
+      "tokens_s": 116.80621801973524,
+      "words_s": 58.40310900986762,
+      "median_reply_ms": 92.4628999999999
+    },
+    "pointer": {
+      "tokens_s": 108.41389121971909,
+      "words_s": 54.206945609859545,
+      "median_reply_ms": 104.72185
+    }
+  },
+  "runs": {
+    "ordinary": [
+      {
+        "seconds": 0.06671899999999997,
+        "prompt": "mi wile e kili. jan pona mi li wile e kala.\npona.\nmi wile e seme?\n",
+        "text": "sina wile e soweli.",
+        "tokens": 8,
+        "stop": "eos"
+      },
+      {
+        "seconds": 0.11689869999999969,
+        "prompt": "mi wile e kili. jan pona mi li wile e kala.\npona.\njan pona mi li wile e seme?\n",
+        "text": "jan pona sina li wile e kala.",
+        "tokens": 14,
+        "stop": "eos"
+      },
+      {
+        "seconds": 0.0699497,
+        "prompt": "jan pona mi li wile e telo. mi wile e pan.\npona.\nmi wile e seme?\n",
+        "text": "sina wile e pan.",
+        "tokens": 8,
+        "stop": "eos"
+      },
+      {
+        "seconds": 0.12102689999999994,
+        "prompt": "jan pona mi li wile e telo. mi wile e pan.\npona.\njan pona mi li wile e seme?\n",
+        "text": "jan pona sina li wile e telo.",
+        "tokens": 14,
+        "stop": "eos"
+      },
+      {
+        "seconds": 0.06274799999999958,
+        "prompt": "mi wile e soweli. jan pona mi li wile e kasi.\npona.\nmi wile e seme?\n",
+        "text": "sina wile e soweli.",
+        "tokens": 8,
+        "stop": "eos"
+      },
+      {
+        "seconds": 0.11347309999999977,
+        "prompt": "mi wile e soweli. jan pona mi li wile e kasi.\npona.\njan pona mi li wile e seme?\n",
+        "text": "jan pona sina li wile e mun.",
+        "tokens": 14,
+        "stop": "eos"
+      },
+      {
+        "seconds": 0.06326300000000007,
+        "prompt": "jan pona mi li wile e waso. mi wile e akesi.\npona.\nmi wile e seme?\n",
+        "text": "sina wile e akesi.",
+        "tokens": 8,
+        "stop": "eos"
+      },
+      {
+        "seconds": 0.11534869999999975,
+        "prompt": "jan pona mi li wile e waso. mi wile e akesi.\npona.\njan pona mi li wile e seme?\n",
+        "text": "jan pona sina li wile e waso.",
+        "tokens": 14,
+        "stop": "eos"
+      },
+      {
+        "seconds": 0.06288439999999973,
+        "prompt": "mi wile e sike. jan pona mi li wile e supa.\npona.\nmi wile e seme?\n",
+        "text": "sina wile e nena.",
+        "tokens": 8,
+        "stop": "eos"
+      },
+      {
+        "seconds": 0.11822599999999994,
+        "prompt": "mi wile e sike. jan pona mi li wile e supa.\npona.\njan pona mi li wile e seme?\n",
+        "text": "jan pona sina li wile e supa.",
+        "tokens": 14,
+        "stop": "eos"
+      },
+      {
+        "seconds": 0.06884829999999997,
+        "prompt": "jan pona mi li wile e lipu. mi wile e tomo.\npona.\nmi wile e seme?\n",
+        "text": "sina wile e tomo.",
+        "tokens": 8,
+        "stop": "eos"
+      },
+      {
+        "seconds": 0.14116779999999984,
+        "prompt": "jan pona mi li wile e lipu. mi wile e tomo.\npona.\njan pona mi li wile e seme?\n",
+        "text": "jan pona sina li wile e lipu.",
+        "tokens": 14,
+        "stop": "eos"
+      },
+      {
+        "seconds": 0.07145270000000004,
+        "prompt": "mi wile e mun. jan pona mi li wile e suno.\npona.\nmi wile e seme?\n",
+        "text": "sina wile e mun.",
+        "tokens": 8,
+        "stop": "eos"
+      },
+      {
+        "seconds": 0.12471370000000004,
+        "prompt": "mi wile e mun. jan pona mi li wile e suno.\npona.\njan pona mi li wile e seme?\n",
+        "text": "jan pona sina li wile e suno.",
+        "tokens": 14,
+        "stop": "eos"
+      },
+      {
+        "seconds": 0.0662925999999997,
+        "prompt": "jan pona mi li wile e nena. mi wile e luka.\npona.\nmi wile e seme?\n",
+        "text": "sina wile e luka.",
+        "tokens": 8,
+        "stop": "eos"
+      },
+      {
+        "seconds": 0.12375649999999982,
+        "prompt": "jan pona mi li wile e nena. mi wile e luka.\npona.\njan pona mi li wile e seme?\n",
+        "text": "jan pona sina li wile e nena.",
+        "tokens": 14,
+        "stop": "eos"
+      }
+    ],
+    "pointer": [
+      {
+        "seconds": 0.07008519999999985,
+        "prompt": "mi wile e kili. jan pona mi li wile e kala.\npona.\nmi wile e seme?\n",
+        "text": "sina wile e kili.",
+        "tokens": 8,
+        "stop": "eos"
+      },
+      {
+        "seconds": 0.12563789999999986,
+        "prompt": "mi wile e kili. jan pona mi li wile e kala.\npona.\njan pona mi li wile e seme?\n",
+        "text": "jan pona sina li wile e kala.",
+        "tokens": 14,
+        "stop": "eos"
+      },
+      {
+        "seconds": 0.06880750000000013,
+        "prompt": "jan pona mi li wile e telo. mi wile e pan.\npona.\nmi wile e seme?\n",
+        "text": "sina wile e pan.",
+        "tokens": 8,
+        "stop": "eos"
+      },
+      {
+        "seconds": 0.12035790000000013,
+        "prompt": "jan pona mi li wile e telo. mi wile e pan.\npona.\njan pona mi li wile e seme?\n",
+        "text": "jan pona sina li wile e telo.",
+        "tokens": 14,
+        "stop": "eos"
+      },
+      {
+        "seconds": 0.06649980000000033,
+        "prompt": "mi wile e soweli. jan pona mi li wile e kasi.\npona.\nmi wile e seme?\n",
+        "text": "sina wile e soweli.",
+        "tokens": 8,
+        "stop": "eos"
+      },
+      {
+        "seconds": 0.11653139999999995,
+        "prompt": "mi wile e soweli. jan pona mi li wile e kasi.\npona.\njan pona mi li wile e seme?\n",
+        "text": "jan pona sina li wile e kasi.",
+        "tokens": 14,
+        "stop": "eos"
+      },
+      {
+        "seconds": 0.06782869999999974,
+        "prompt": "jan pona mi li wile e waso. mi wile e akesi.\npona.\nmi wile e seme?\n",
+        "text": "sina wile e akesi.",
+        "tokens": 8,
+        "stop": "eos"
+      },
+      {
+        "seconds": 0.1191914999999999,
+        "prompt": "jan pona mi li wile e waso. mi wile e akesi.\npona.\njan pona mi li wile e seme?\n",
+        "text": "jan pona sina li wile e waso.",
+        "tokens": 14,
+        "stop": "eos"
+      },
+      {
+        "seconds": 0.0655745999999997,
+        "prompt": "mi wile e sike. jan pona mi li wile e supa.\npona.\nmi wile e seme?\n",
+        "text": "sina wile e sike.",
+        "tokens": 8,
+        "stop": "eos"
+      },
+      {
+        "seconds": 0.11686550000000029,
+        "prompt": "mi wile e sike. jan pona mi li wile e supa.\npona.\njan pona mi li wile e seme?\n",
+        "text": "jan pona sina li wile e supa.",
+        "tokens": 14,
+        "stop": "eos"
+      },
+      {
+        "seconds": 0.09291230000000006,
+        "prompt": "jan pona mi li wile e lipu. mi wile e tomo.\npona.\nmi wile e seme?\n",
+        "text": "sina wile e tomo.",
+        "tokens": 8,
+        "stop": "eos"
+      },
+      {
+        "seconds": 0.14666730000000028,
+        "prompt": "jan pona mi li wile e lipu. mi wile e tomo.\npona.\njan pona mi li wile e seme?\n",
+        "text": "jan pona sina li wile e lipu.",
+        "tokens": 14,
+        "stop": "eos"
+      },
+      {
+        "seconds": 0.07909520000000025,
+        "prompt": "mi wile e mun. jan pona mi li wile e suno.\npona.\nmi wile e seme?\n",
+        "text": "sina wile e mun.",
+        "tokens": 8,
+        "stop": "eos"
+      },
+      {
+        "seconds": 0.14047810000000016,
+        "prompt": "mi wile e mun. jan pona mi li wile e suno.\npona.\njan pona mi li wile e seme?\n",
+        "text": "jan pona sina li wile e suno.",
+        "tokens": 14,
+        "stop": "eos"
+      },
+      {
+        "seconds": 0.06993090000000013,
+        "prompt": "jan pona mi li wile e nena. mi wile e luka.\npona.\nmi wile e seme?\n",
+        "text": "sina wile e luka.",
+        "tokens": 8,
+        "stop": "eos"
+      },
+      {
+        "seconds": 0.15694439999999954,
+        "prompt": "jan pona mi li wile e nena. mi wile e luka.\npona.\njan pona mi li wile e seme?\n",
+        "text": "jan pona sina li wile e nena.",
+        "tokens": 14,
+        "stop": "eos"
+      }
+    ]
+  }
+}

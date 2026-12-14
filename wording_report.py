@@ -1,4 +1,4 @@
-"""Audit the paired A2/A3 generation records and print a CSV, without loading weights."""
+"""Audit the paired A2-A5 generation records and print a CSV, without loading weights."""
 import argparse
 import csv
 from collections import Counter
@@ -40,7 +40,18 @@ def replay(record, mode, variant):
     return scored
 
 
-def summarize(mode, seed, guided=False):
+def metrics(mode, seed, variant, result):
+    stops = Counter(q["live"]["stop"] for s in result["stories"] for q in s["questions"])
+    return dict(mode=mode, seed=seed, variant=variant, histories=len(result["stories"]),
+                **result["stats"], **{"live_"+key: stops[key] for key in
+                    ("eos", "loop", "context", "length", "invalid_history")})
+
+
+def complete(row):
+    return row["ack_ok"] and all(q["live"]["correct"] for q in row["questions"])
+
+
+def summarize(mode, seed, guided=False, pointer=False):
     name = f"{mode}-{seed}.json"
     original = ROOT / {"direct":"roles-v1", "varied":"wording-v1", "guided":"guided-v1"}[mode]
     base = read(original / name)
@@ -52,25 +63,42 @@ def summarize(mode, seed, guided=False):
         transfer = read(ROOT / "guided-v1" / "transfer" / name)
         groups.append(transfer)
         conditions.update({k: transfer[k] for k in TRANSFER})
+    if pointer:
+        plain = read(ROOT / "pointer-v1" / "plain" / name)
+        copied = read(ROOT / "pointer-v1" / "copy" / name)
+        if plain["pointer"] or not copied["pointer"]:
+            raise ValueError("expected ordinary and pointer outputs")
+        groups.extend([plain, copied])
+        conditions["internal"] = plain["internal"]
     for group in groups:
         if (group["mode"], group["seed"], group["size"], group["step"], group["sha256"]) != (
                 mode, seed, "3M", 896, base["sha256"]):
             raise ValueError(f"checkpoint mismatch for {name}")
     for variant, record in conditions.items():
         result = replay(record, mode, variant)
-        stops = Counter(q["live"]["stop"] for s in result["stories"] for q in s["questions"])
-        yield dict(mode=mode, seed=seed, variant=variant, histories=len(result["stories"]),
-                   **result["stats"], **{"live_"+key: stops[key] for key in
-                       ("eos", "loop", "context", "length", "invalid_history")})
+        baseline = metrics(mode, seed, variant, result)
+        if not pointer:
+            yield baseline
+            continue
+        updated = replay(copied[variant], mode, variant)
+        transitions = Counter((complete(before), complete(after))
+                              for before, after in zip(result["stories"], updated["stories"]))
+        yield dict(**baseline, pointer=0, gained="", lost="")
+        yield dict(**metrics(mode, seed, variant, updated), pointer=1,
+                   gained=transitions[False, True], lost=transitions[True, False])
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--guided", action="store_true", help="compare A3 and A4, including new prefixes")
+    group = parser.add_mutually_exclusive_group()
+    group.add_argument("--guided", action="store_true", help="compare A3 and A4, including new prefixes")
+    group.add_argument("--pointer", action="store_true", help="compare ordinary and pointer generation in A5")
     args = parser.parse_args()
     modes = ("varied", "guided") if args.guided else ("direct", "varied")
+    if args.pointer:
+        modes = ("guided",)
     rows = [row for mode in modes for seed in (41, 42, 43)
-            for row in summarize(mode, seed, args.guided)]
+            for row in summarize(mode, seed, args.guided or args.pointer, args.pointer)]
     writer = csv.DictWriter(sys.stdout, fieldnames=list(rows[0]), lineterminator="\n")
     writer.writeheader()
     writer.writerows(rows)
