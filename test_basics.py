@@ -10,16 +10,47 @@ from transfer_pairs import pairs, lessons, question_lessons
 
 
 class Basics(unittest.TestCase):
+    def test_guidance_is_training_only_and_causal(self):
+        from dialogue import pair_curriculum
+        from train import copy_links
+        from torch.nn.utils.rnn import pad_sequence
+        torch.set_num_threads(2)
+        rows = pair_curriculum("guided")
+        self.assertEqual(rows, pair_curriculum("varied"))
+        batch = [example(row) for row in rows[:8]]
+        links = copy_links(batch)
+        self.assertEqual([r for r,_,_ in links], list(range(2,8)))
+        for r, query, key in links:
+            self.assertLess(key, query)
+            self.assertEqual(batch[r][query+1], batch[r][key])
+        with self.assertRaises(ValueError):
+            copy_links([example("mi wile e kala. jan pona mi li wile e kala.\npona.\nmi wile e seme?\nsina wile e kala.")])
+        net = Model().eval()
+        ids = pad_sequence(batch, batch_first=True)[:, :-1]
+        indices = torch.tensor(links)
+        logits, scores = net(ids, indices[:, :2])
+        self.assertTrue(torch.equal(logits, net(ids)))
+        for s, (_, query, _) in zip(scores, links):
+            self.assertTrue(torch.isfinite(s[:query+1]).all())
+            self.assertTrue(torch.isneginf(s[query+1:]).all())
+        guided = loss(net, batch, "cpu", objective="qa-answer", links=links)
+        plain = loss(net, batch, "cpu", objective="qa-answer")
+        extra = torch.nn.functional.cross_entropy(scores, indices[:, 2], reduction="sum")
+        self.assertTrue(torch.allclose(guided, plain + extra/78))
+        extra.backward()
+        self.assertGreater(net.blocks[-2].qkv.weight.grad.abs().sum().item(), 0)
+        self.assertIsNone(net.blocks[-1].qkv.weight.grad)
+
     def test_varied_training_matches_control(self):
         from collections import Counter, defaultdict
         from dialogue import QUESTION_PREFIXES, STATEMENT_PREFIXES, pair_curriculum
-        from role_probe import LEGACY, UNSEEN
+        from role_probe import LEGACY, TRANSFER, UNSEEN
         from tokenizer import PAD
         direct = pair_curriculum("direct")
         varied = pair_curriculum("varied")
         self.assertEqual(len(direct), len(varied))
         self.assertEqual(varied, pair_curriculum("varied"))
-        held = {p for prefixes in (*LEGACY.values(), *UNSEEN.values()) for p in prefixes if p}
+        held = {p for prefixes in (*LEGACY.values(), *UNSEEN.values(), *TRANSFER.values()) for p in prefixes if p}
         confirmations, questions = defaultdict(Counter), defaultdict(Counter)
         counts = Counter()
         targets = 0
@@ -57,7 +88,7 @@ class Basics(unittest.TestCase):
 
     def test_wording_probes_use_identical_stories(self):
         from dialogue import ACK
-        from role_probe import LEGACY, UNSEEN, evaluate_roles
+        from role_probe import LEGACY, TRANSFER, UNSEEN, evaluate_roles
         def dummy(lines):
             return dict(text=ACK, tokens=2, stop="eos")
         def base_rows(key, prefixes):
@@ -72,7 +103,7 @@ class Basics(unittest.TestCase):
             return rows
         original = base_rows("original", ("", ""))
         self.assertEqual(len(set(original)), 64)
-        for key, prefixes in UNSEEN.items():
+        for key, prefixes in {**UNSEEN, **TRANSFER}.items():
             self.assertEqual(base_rows(key, prefixes), original)
         for key, prefixes in LEGACY.items():
             legacy = base_rows(key, prefixes)

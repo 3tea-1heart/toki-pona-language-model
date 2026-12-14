@@ -55,13 +55,14 @@ def main():
     variants = parser.add_mutually_exclusive_group()
     variants.add_argument("--paraphrase", action="store_true", help="run the two legacy 8-story tests")
     variants.add_argument("--unseen", action="store_true", help="run the 32-story wording tests")
+    variants.add_argument("--transfer", action="store_true", help="run the two new A4 wording tests")
     parser.add_argument("--say", action="append")
     args = parser.parse_args()
     torch.set_num_threads(4)
     state = torch.load(args.checkpoint, map_location="cpu")
     if state.get("mode") not in ("dialogue", "recall", *PAIR_MODES):
         parser.error("use a local chat checkpoint")
-    if (args.paraphrase or args.unseen) and (not args.eval_out or state["mode"] not in PAIR_MODES):
+    if (args.paraphrase or args.unseen or args.transfer) and (not args.eval_out or state["mode"] not in PAIR_MODES):
         parser.error("wording probes require --eval-out and a two-person checkpoint")
     net = Model(state["size"]).to(args.device).eval()
     net.load_state_dict(state["net"])
@@ -71,9 +72,9 @@ def main():
 
     if args.eval_out:
         if state["mode"] in PAIR_MODES:
-            from role_probe import LEGACY, UNSEEN, evaluate_roles
-            if args.paraphrase or args.unseen:
-                keys = LEGACY if args.paraphrase else UNSEEN
+            from role_probe import LEGACY, TRANSFER, UNSEEN, evaluate_roles
+            if args.paraphrase or args.unseen or args.transfer:
+                keys = LEGACY if args.paraphrase else TRANSFER if args.transfer else UNSEEN
                 result = {key:evaluate_roles(say, state["mode"], key) for key in keys}
                 print({key:r["stats"]["complete_pairs"] for key,r in result.items()})
             else:

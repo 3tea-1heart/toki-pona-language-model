@@ -100,7 +100,7 @@ def recall_curriculum():
     return rows
 
 
-PAIR_MODES = ("direct", "quote", "varied")
+PAIR_MODES = ("direct", "quote", "varied", "guided")
 STATEMENT_PREFIXES = ("", "o kute. ", "mi toki e ni: ", "o kute pona. ")
 QUESTION_PREFIXES = ("", "o toki. ", "mi wile sona e ni: ", "o pana e sona. ",
                      "sina ken toki tawa mi. ", "o weka ala e sona ni. ")
@@ -148,7 +148,7 @@ def pair_curriculum(mode):
     """Two passes of balanced confirmations and paired questions, in the same order."""
     if mode not in PAIR_MODES:
         raise ValueError(mode)
-    if mode == "varied":
+    if mode in ("varied", "guided"):
         return varied_curriculum(pair_curriculum("direct"))
     stories = []
     for x, y in itertools.permutations(ITEMS, 2):

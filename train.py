@@ -79,11 +79,40 @@ def answer_weights(item_weight, device):
     return weights
 
 
-def loss(net, rows, device, fixed_shape=False, objective="full", weights=None):
+def copy_links(rows):
+    """Training-only (batch, query, key) labels from unambiguous paired stories."""
+    from dialogue import ITEMS
+    items = {TO_ID[word] for word in ITEMS}
+    links = []
+    for row, sequence in enumerate(rows):
+        ids = sequence.tolist()
+        breaks = [i for i,t in enumerate(ids) if t == BYTE_BASE + ord("\n")]
+        if len(breaks) == 1:
+            continue
+        if len(breaks) != 3:
+            raise ValueError("expected confirmation or two-turn training row")
+        answer = [i for i in range(breaks[-1]+1, len(ids)) if ids[i] in items]
+        if len(answer) != 1:
+            raise ValueError("expected one item in final answer")
+        sources = [i for i in range(breaks[0]) if ids[i] == ids[answer[0]]]
+        if len(sources) != 1:
+            raise ValueError("expected unique item in first statement")
+        links.append((row, answer[0]-1, sources[0]))
+    return links
+
+
+def loss(net, rows, device, fixed_shape=False, objective="full", weights=None, links=None):
     seq = pad_sequence(rows, batch_first=True, padding_value=PAD).to(device)
     if fixed_shape:
         seq = F.pad(seq, (0, CONTEXT+1-seq.shape[1]), value=PAD)
-    return F.cross_entropy(net(seq[:, :-1]).transpose(1, 2), prediction_targets(seq, objective),
+    targets = prediction_targets(seq, objective)
+    if links:
+        indices = torch.tensor(links, device=device)
+        logits, scores = net(seq[:, :-1], indices[:, :2])
+        answer = F.cross_entropy(logits.transpose(1, 2), targets, ignore_index=PAD, reduction="sum")
+        alignment = F.cross_entropy(scores, indices[:, 2], reduction="sum")
+        return (answer + alignment) / (targets != PAD).sum()
+    return F.cross_entropy(net(seq[:, :-1]).transpose(1, 2), targets,
                            weight=weights, ignore_index=PAD)
 
 
@@ -200,6 +229,7 @@ def main():
     started = time.perf_counter()
     seen_at_start = seen
     supervised = 0
+    link_count = 0
     target_counts = [int((prediction_targets(t[None], args.objective) != PAD).sum()) for t in train]
     logs = []
     for step in range(start, args.steps + 1):
@@ -221,7 +251,10 @@ def main():
         lr = 0.001 * min(1, (step+1)/5) / math.sqrt(max(1, (step+1)/50))
         optimizer.param_groups[0]["lr"] = lr
         optimizer.zero_grad(set_to_none=True)
-        value = loss(net, batch, device, args.fixed_train_shape, args.objective, weights)
+        links = copy_links(batch) if args.mode == "guided" else None
+        value = loss(net, batch, device, args.fixed_train_shape, args.objective, weights, links)
+        if links:
+            link_count += len(links)
         value.backward()
         grad = torch.nn.utils.clip_grad_norm_(net.parameters(), 1., error_if_nonfinite=True)
         optimizer.step()
@@ -241,6 +274,8 @@ def main():
                   run_supervised_targets=supervised)
     if args.mode in CHAT_MODES:
         report.update(item_weight=args.item_weight, identity=identity, distinct_examples=len({tuple(t.tolist()) for t in train}))
+    if args.mode == "guided":
+        report.update(alignment_layer=len(net.blocks)-2, alignment_head=0, run_alignment_targets=link_count)
     if args.branch_from:
         report["parent_sha256"] = hashlib.sha256(args.branch_from.read_bytes()).hexdigest()
     if device.type == "cuda":

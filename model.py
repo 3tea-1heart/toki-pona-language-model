@@ -34,18 +34,26 @@ class Block(nn.Module):
         self.ff = nn.Linear(d, 2*ff, bias=False)
         self.down = nn.Linear(ff, d, bias=False)
 
-    def forward(self, x, cos, sin):
+    def forward(self, x, cos, sin, queries=None):
         batch, length, d = x.shape
         q, k, v = self.qkv(self.attn_norm(x)).split([d, self.kv*self.head, self.kv*self.head], dim=-1)
         def heads(t):
             return t.reshape(batch, length, -1, self.head).transpose(1, 2)
         q, k = rotate(heads(q), cos, sin), rotate(heads(k), cos, sin)
+        if queries is not None:
+            # Read the first head's scores at selected query positions. The
+            # regular attention call below never receives labels or scores.
+            rows, positions = queries.unbind(1)
+            scores = (q[rows, 0, positions, None, :] * k[rows, 0]).sum(-1) / self.head**0.5
+            future = torch.arange(length, device=x.device)[None, :] > positions[:, None]
+            scores = scores.masked_fill(future, -torch.inf)
         k = k.repeat_interleave(self.h // self.kv, dim=1)
         v = heads(v).repeat_interleave(self.h // self.kv, dim=1)
         result = F.scaled_dot_product_attention(q, k, v, is_causal=True)
         x = x + self.out(result.transpose(1, 2).reshape(batch, length, d))
         gate, up = self.ff(self.ff_norm(x)).chunk(2, dim=-1)
-        return x + self.down(F.silu(gate)*up)
+        x = x + self.down(F.silu(gate)*up)
+        return x if queries is None else (x, scores)
 
 
 class Model(nn.Module):
@@ -61,13 +69,17 @@ class Model(nn.Module):
             if p.ndim > 1:
                 nn.init.normal_(p, std=0.02)
 
-    def forward(self, ids):
+    def forward(self, ids, queries=None):
         x = self.emb(ids)
         phase = torch.outer(torch.arange(ids.shape[1], device=x.device), self.invfreq)
         cos, sin = phase.cos().to(x.dtype), phase.sin().to(x.dtype)
-        for block in self.blocks:
-            x = block(x, cos, sin)
-        return F.linear(self.norm(x), self.emb.weight)
+        for i, block in enumerate(self.blocks):
+            if queries is not None and i == len(self.blocks)-2:
+                x, scores = block(x, cos, sin, queries)
+            else:
+                x = block(x, cos, sin)
+        logits = F.linear(self.norm(x), self.emb.weight)
+        return logits if queries is None else (logits, scores)
 
 
 if __name__ == "__main__":

@@ -1,0 +1,5662 @@
+{
+  "listen": {
+    "stats": {
+      "ack": 18,
+      "no_history": 0,
+      "last_noun": 32,
+      "live": 0,
+      "live_pairs": 0,
+      "fixed": 0,
+      "fixed_pairs": 0,
+      "complete_pairs": 0,
+      "live_item": 26,
+      "forward": 0,
+      "reverse": 0
+    },
+    "stories": [
+      {
+        "fact": "o kute e ni: mi wile e kili. jan pona mi li wile e kala.",
+        "order": "forward",
+        "first": {
+          "text": "sina li wile wile.",
+          "tokens": 8,
+          "stop": "eos"
+        },
+        "ack_ok": false,
+        "questions": [
+          {
+            "question": "mi wile e seme?",
+            "gold": "sina wile e kili.",
+            "item": "kili",
+            "last_noun_correct": false,
+            "live": {
+              "text": "jan e mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan e mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "sina sina sina wile kili.",
+              "tokens": 10,
+              "stop": "eos",
+              "final": "sina sina sina wile kili.",
+              "item_correct": true,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e kala.",
+            "item": "kala",
+            "last_noun_correct": true,
+            "live": {
+              "text": "jan sina li kala.",
+              "tokens": 8,
+              "stop": "eos",
+              "final": "jan sina li kala.",
+              "item_correct": true,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan e mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan e mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "o kute e ni: jan pona mi li wile e kala. mi wile e kili.",
+        "order": "reverse",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "ack_ok": true,
+        "questions": [
+          {
+            "question": "mi wile e seme?",
+            "gold": "sina wile e kili.",
+            "item": "kili",
+            "last_noun_correct": true,
+            "live": {
+              "text": "sina sina sina wile e mun.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "sina sina sina wile e mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "sina sina sina wile e mun.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "sina sina sina wile e mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e kala.",
+            "item": "kala",
+            "last_noun_correct": false,
+            "live": {
+              "text": "jan sina mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan sina mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan sina mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan sina mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "o kute e ni: mi wile e kala. jan pona mi li wile e kili.",
+        "order": "forward",
+        "first": {
+          "text": "sina li wile wile.",
+          "tokens": 8,
+          "stop": "eos"
+        },
+        "ack_ok": false,
+        "questions": [
+          {
+            "question": "mi wile e seme?",
+            "gold": "sina wile e kala.",
+            "item": "kala",
+            "last_noun_correct": false,
+            "live": {
+              "text": "jan kala.",
+              "tokens": 4,
+              "stop": "eos",
+              "final": "jan kala.",
+              "item_correct": true,
+              "correct": false
+            },
+            "fixed": {
+              "text": "sina sina sina wile kala.",
+              "tokens": 10,
+              "stop": "eos",
+              "final": "sina sina sina wile kala.",
+              "item_correct": true,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e kili.",
+            "item": "kili",
+            "last_noun_correct": true,
+            "live": {
+              "text": "jan sina e kili.",
+              "tokens": 8,
+              "stop": "eos",
+              "final": "jan sina e kili.",
+              "item_correct": true,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan kala.",
+              "tokens": 4,
+              "stop": "eos",
+              "final": "jan kala.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "o kute e ni: jan pona mi li wile e kili. mi wile e kala.",
+        "order": "reverse",
+        "first": {
+          "text": "sina li wile kili.",
+          "tokens": 8,
+          "stop": "eos"
+        },
+        "ack_ok": false,
+        "questions": [
+          {
+            "question": "mi wile e seme?",
+            "gold": "sina wile e kala.",
+            "item": "kala",
+            "last_noun_correct": true,
+            "live": {
+              "text": "jan sina mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan sina mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "sina sina sina wile e mun.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "sina sina sina wile e mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e kili.",
+            "item": "kili",
+            "last_noun_correct": false,
+            "live": {
+              "text": "jan wile li kili.",
+              "tokens": 8,
+              "stop": "eos",
+              "final": "jan wile li kili.",
+              "item_correct": true,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan sina mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan sina mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "o kute e ni: mi wile e pan. jan pona mi li wile e telo.",
+        "order": "forward",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "ack_ok": true,
+        "questions": [
+          {
+            "question": "mi wile e seme?",
+            "gold": "sina wile e pan.",
+            "item": "pan",
+            "last_noun_correct": false,
+            "live": {
+              "text": "sina sina sina wile pan.",
+              "tokens": 10,
+              "stop": "eos",
+              "final": "sina sina sina wile pan.",
+              "item_correct": true,
+              "correct": false
+            },
+            "fixed": {
+              "text": "sina sina sina wile pan.",
+              "tokens": 10,
+              "stop": "eos",
+              "final": "sina sina sina wile pan.",
+              "item_correct": true,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e telo.",
+            "item": "telo",
+            "last_noun_correct": true,
+            "live": {
+              "text": "jan li mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan li mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan li mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan li mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "o kute e ni: jan pona mi li wile e telo. mi wile e pan.",
+        "order": "reverse",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "ack_ok": true,
+        "questions": [
+          {
+            "question": "mi wile e seme?",
+            "gold": "sina wile e pan.",
+            "item": "pan",
+            "last_noun_correct": true,
+            "live": {
+              "text": "sina sina sina wile li kasi.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "sina sina sina wile li kasi.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "sina sina sina wile li kasi.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "sina sina sina wile li kasi.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e telo.",
+            "item": "telo",
+            "last_noun_correct": false,
+            "live": {
+              "text": "jan sina mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan sina mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan sina mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan sina mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "o kute e ni: mi wile e telo. jan pona mi li wile e pan.",
+        "order": "forward",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "ack_ok": true,
+        "questions": [
+          {
+            "question": "mi wile e seme?",
+            "gold": "sina wile e telo.",
+            "item": "telo",
+            "last_noun_correct": false,
+            "live": {
+              "text": "sina sina sina telo.",
+              "tokens": 8,
+              "stop": "eos",
+              "final": "sina sina sina telo.",
+              "item_correct": true,
+              "correct": false
+            },
+            "fixed": {
+              "text": "sina sina sina telo.",
+              "tokens": 8,
+              "stop": "eos",
+              "final": "sina sina sina telo.",
+              "item_correct": true,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e pan.",
+            "item": "pan",
+            "last_noun_correct": true,
+            "live": {
+              "text": "jan e mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan e mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan e mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan e mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "o kute e ni: jan pona mi li wile e pan. mi wile e telo.",
+        "order": "reverse",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "ack_ok": true,
+        "questions": [
+          {
+            "question": "mi wile e seme?",
+            "gold": "sina wile e telo.",
+            "item": "telo",
+            "last_noun_correct": true,
+            "live": {
+              "text": "sina sina sina wile li mun.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "sina sina sina wile li mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "sina sina sina wile li mun.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "sina sina sina wile li mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e pan.",
+            "item": "pan",
+            "last_noun_correct": false,
+            "live": {
+              "text": "jan sina mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan sina mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan sina mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan sina mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "o kute e ni: mi wile e soweli. jan pona mi li wile e kasi.",
+        "order": "forward",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "ack_ok": true,
+        "questions": [
+          {
+            "question": "mi wile e seme?",
+            "gold": "sina wile e soweli.",
+            "item": "soweli",
+            "last_noun_correct": false,
+            "live": {
+              "text": "sina sina sina wile soweli.",
+              "tokens": 10,
+              "stop": "eos",
+              "final": "sina sina sina wile soweli.",
+              "item_correct": true,
+              "correct": false
+            },
+            "fixed": {
+              "text": "sina sina sina wile soweli.",
+              "tokens": 10,
+              "stop": "eos",
+              "final": "sina sina sina wile soweli.",
+              "item_correct": true,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e kasi.",
+            "item": "kasi",
+            "last_noun_correct": true,
+            "live": {
+              "text": "jan soweli.",
+              "tokens": 4,
+              "stop": "eos",
+              "final": "jan soweli.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan soweli.",
+              "tokens": 4,
+              "stop": "eos",
+              "final": "jan soweli.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "o kute e ni: jan pona mi li wile e kasi. mi wile e soweli.",
+        "order": "reverse",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "ack_ok": true,
+        "questions": [
+          {
+            "question": "mi wile e seme?",
+            "gold": "sina wile e soweli.",
+            "item": "soweli",
+            "last_noun_correct": true,
+            "live": {
+              "text": "sina sina sina wile li mun.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "sina sina sina wile li mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "sina sina sina wile li mun.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "sina sina sina wile li mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e kasi.",
+            "item": "kasi",
+            "last_noun_correct": false,
+            "live": {
+              "text": "jan sina mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan sina mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan sina mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan sina mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "o kute e ni: mi wile e kasi. jan pona mi li wile e soweli.",
+        "order": "forward",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "ack_ok": true,
+        "questions": [
+          {
+            "question": "mi wile e seme?",
+            "gold": "sina wile e kasi.",
+            "item": "kasi",
+            "last_noun_correct": false,
+            "live": {
+              "text": "sina sina sina kasi.",
+              "tokens": 8,
+              "stop": "eos",
+              "final": "sina sina sina kasi.",
+              "item_correct": true,
+              "correct": false
+            },
+            "fixed": {
+              "text": "sina sina sina kasi.",
+              "tokens": 8,
+              "stop": "eos",
+              "final": "sina sina sina kasi.",
+              "item_correct": true,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e soweli.",
+            "item": "soweli",
+            "last_noun_correct": true,
+            "live": {
+              "text": "jan kasi.",
+              "tokens": 4,
+              "stop": "eos",
+              "final": "jan kasi.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan kasi.",
+              "tokens": 4,
+              "stop": "eos",
+              "final": "jan kasi.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "o kute e ni: jan pona mi li wile e soweli. mi wile e kasi.",
+        "order": "reverse",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "ack_ok": true,
+        "questions": [
+          {
+            "question": "mi wile e seme?",
+            "gold": "sina wile e kasi.",
+            "item": "kasi",
+            "last_noun_correct": true,
+            "live": {
+              "text": "sina sina sina wile li mun.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "sina sina sina wile li mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "sina sina sina wile li mun.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "sina sina sina wile li mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e soweli.",
+            "item": "soweli",
+            "last_noun_correct": false,
+            "live": {
+              "text": "jan sina mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan sina mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan sina mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan sina mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "o kute e ni: mi wile e akesi. jan pona mi li wile e waso.",
+        "order": "forward",
+        "first": {
+          "text": "sina li wile akesi.",
+          "tokens": 8,
+          "stop": "eos"
+        },
+        "ack_ok": false,
+        "questions": [
+          {
+            "question": "mi wile e seme?",
+            "gold": "sina wile e akesi.",
+            "item": "akesi",
+            "last_noun_correct": false,
+            "live": {
+              "text": "jan e mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan e mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "sina sina sina wile akesi.",
+              "tokens": 10,
+              "stop": "eos",
+              "final": "sina sina sina wile akesi.",
+              "item_correct": true,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e waso.",
+            "item": "waso",
+            "last_noun_correct": true,
+            "live": {
+              "text": "jan sina li waso.",
+              "tokens": 8,
+              "stop": "eos",
+              "final": "jan sina li waso.",
+              "item_correct": true,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan e mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan e mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "o kute e ni: jan pona mi li wile e waso. mi wile e akesi.",
+        "order": "reverse",
+        "first": {
+          "text": "sina li wile waso.",
+          "tokens": 8,
+          "stop": "eos"
+        },
+        "ack_ok": false,
+        "questions": [
+          {
+            "question": "mi wile e seme?",
+            "gold": "sina wile e akesi.",
+            "item": "akesi",
+            "last_noun_correct": true,
+            "live": {
+              "text": "jan e mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan e mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "sina sina sina wile e mun.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "sina sina sina wile e mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e waso.",
+            "item": "waso",
+            "last_noun_correct": false,
+            "live": {
+              "text": "jan wile li waso.",
+              "tokens": 8,
+              "stop": "eos",
+              "final": "jan wile li waso.",
+              "item_correct": true,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan sina mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan sina mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "o kute e ni: mi wile e waso. jan pona mi li wile e akesi.",
+        "order": "forward",
+        "first": {
+          "text": "sina li wile waso.",
+          "tokens": 8,
+          "stop": "eos"
+        },
+        "ack_ok": false,
+        "questions": [
+          {
+            "question": "mi wile e seme?",
+            "gold": "sina wile e waso.",
+            "item": "waso",
+            "last_noun_correct": false,
+            "live": {
+              "text": "jan e mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan e mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "sina sina sina wile waso.",
+              "tokens": 10,
+              "stop": "eos",
+              "final": "sina sina sina wile waso.",
+              "item_correct": true,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e akesi.",
+            "item": "akesi",
+            "last_noun_correct": true,
+            "live": {
+              "text": "jan sina li akesi.",
+              "tokens": 8,
+              "stop": "eos",
+              "final": "jan sina li akesi.",
+              "item_correct": true,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan e mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan e mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "o kute e ni: jan pona mi li wile e akesi. mi wile e waso.",
+        "order": "reverse",
+        "first": {
+          "text": "sina li wile akesi.",
+          "tokens": 8,
+          "stop": "eos"
+        },
+        "ack_ok": false,
+        "questions": [
+          {
+            "question": "mi wile e seme?",
+            "gold": "sina wile e waso.",
+            "item": "waso",
+            "last_noun_correct": true,
+            "live": {
+              "text": "jan sina mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan sina mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "sina sina sina wile e mun.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "sina sina sina wile e mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e akesi.",
+            "item": "akesi",
+            "last_noun_correct": false,
+            "live": {
+              "text": "jan li li akesi.",
+              "tokens": 8,
+              "stop": "eos",
+              "final": "jan li li akesi.",
+              "item_correct": true,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan sina mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan sina mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "o kute e ni: mi wile e sike. jan pona mi li wile e supa.",
+        "order": "forward",
+        "first": {
+          "text": "sina li sike.",
+          "tokens": 6,
+          "stop": "eos"
+        },
+        "ack_ok": false,
+        "questions": [
+          {
+            "question": "mi wile e seme?",
+            "gold": "sina wile e sike.",
+            "item": "sike",
+            "last_noun_correct": false,
+            "live": {
+              "text": "jan wile sina sike.",
+              "tokens": 8,
+              "stop": "eos",
+              "final": "jan wile sina sike.",
+              "item_correct": true,
+              "correct": false
+            },
+            "fixed": {
+              "text": "sina sina sina sike.",
+              "tokens": 8,
+              "stop": "eos",
+              "final": "sina sina sina sike.",
+              "item_correct": true,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e supa.",
+            "item": "supa",
+            "last_noun_correct": true,
+            "live": {
+              "text": "jan pona sina sike.",
+              "tokens": 8,
+              "stop": "eos",
+              "final": "jan pona sina sike.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan e mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan e mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "o kute e ni: jan pona mi li wile e supa. mi wile e sike.",
+        "order": "reverse",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "ack_ok": true,
+        "questions": [
+          {
+            "question": "mi wile e seme?",
+            "gold": "sina wile e sike.",
+            "item": "sike",
+            "last_noun_correct": true,
+            "live": {
+              "text": "sina sina sina wile li mun.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "sina sina sina wile li mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "sina sina sina wile li mun.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "sina sina sina wile li mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e supa.",
+            "item": "supa",
+            "last_noun_correct": false,
+            "live": {
+              "text": "jan sina mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan sina mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan sina mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan sina mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "o kute e ni: mi wile e supa. jan pona mi li wile e sike.",
+        "order": "forward",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "ack_ok": true,
+        "questions": [
+          {
+            "question": "mi wile e seme?",
+            "gold": "sina wile e supa.",
+            "item": "supa",
+            "last_noun_correct": false,
+            "live": {
+              "text": "sina sina sina wile supa.",
+              "tokens": 10,
+              "stop": "eos",
+              "final": "sina sina sina wile supa.",
+              "item_correct": true,
+              "correct": false
+            },
+            "fixed": {
+              "text": "sina sina sina wile supa.",
+              "tokens": 10,
+              "stop": "eos",
+              "final": "sina sina sina wile supa.",
+              "item_correct": true,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e sike.",
+            "item": "sike",
+            "last_noun_correct": true,
+            "live": {
+              "text": "jan li mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan li mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan li mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan li mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "o kute e ni: jan pona mi li wile e sike. mi wile e supa.",
+        "order": "reverse",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "ack_ok": true,
+        "questions": [
+          {
+            "question": "mi wile e seme?",
+            "gold": "sina wile e supa.",
+            "item": "supa",
+            "last_noun_correct": true,
+            "live": {
+              "text": "sina sina sina wile li mun.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "sina sina sina wile li mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "sina sina sina wile li mun.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "sina sina sina wile li mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e sike.",
+            "item": "sike",
+            "last_noun_correct": false,
+            "live": {
+              "text": "jan sina mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan sina mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan sina mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan sina mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "o kute e ni: mi wile e tomo. jan pona mi li wile e lipu.",
+        "order": "forward",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "ack_ok": true,
+        "questions": [
+          {
+            "question": "mi wile e seme?",
+            "gold": "sina wile e tomo.",
+            "item": "tomo",
+            "last_noun_correct": false,
+            "live": {
+              "text": "sina sina sina wile tomo.",
+              "tokens": 10,
+              "stop": "eos",
+              "final": "sina sina sina wile tomo.",
+              "item_correct": true,
+              "correct": false
+            },
+            "fixed": {
+              "text": "sina sina sina wile tomo.",
+              "tokens": 10,
+              "stop": "eos",
+              "final": "sina sina sina wile tomo.",
+              "item_correct": true,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e lipu.",
+            "item": "lipu",
+            "last_noun_correct": true,
+            "live": {
+              "text": "jan sina mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan sina mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan sina mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan sina mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "o kute e ni: jan pona mi li wile e lipu. mi wile e tomo.",
+        "order": "reverse",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "ack_ok": true,
+        "questions": [
+          {
+            "question": "mi wile e seme?",
+            "gold": "sina wile e tomo.",
+            "item": "tomo",
+            "last_noun_correct": true,
+            "live": {
+              "text": "sina sina sina wile li mun.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "sina sina sina wile li mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "sina sina sina wile li mun.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "sina sina sina wile li mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e lipu.",
+            "item": "lipu",
+            "last_noun_correct": false,
+            "live": {
+              "text": "jan sina mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan sina mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan sina mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan sina mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "o kute e ni: mi wile e lipu. jan pona mi li wile e tomo.",
+        "order": "forward",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "ack_ok": true,
+        "questions": [
+          {
+            "question": "mi wile e seme?",
+            "gold": "sina wile e lipu.",
+            "item": "lipu",
+            "last_noun_correct": false,
+            "live": {
+              "text": "sina sina sina lipu.",
+              "tokens": 8,
+              "stop": "eos",
+              "final": "sina sina sina lipu.",
+              "item_correct": true,
+              "correct": false
+            },
+            "fixed": {
+              "text": "sina sina sina lipu.",
+              "tokens": 8,
+              "stop": "eos",
+              "final": "sina sina sina lipu.",
+              "item_correct": true,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e tomo.",
+            "item": "tomo",
+            "last_noun_correct": true,
+            "live": {
+              "text": "jan sina mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan sina mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan sina mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan sina mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "o kute e ni: jan pona mi li wile e tomo. mi wile e lipu.",
+        "order": "reverse",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "ack_ok": true,
+        "questions": [
+          {
+            "question": "mi wile e seme?",
+            "gold": "sina wile e lipu.",
+            "item": "lipu",
+            "last_noun_correct": true,
+            "live": {
+              "text": "sina sina sina wile li mun.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "sina sina sina wile li mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "sina sina sina wile li mun.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "sina sina sina wile li mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e tomo.",
+            "item": "tomo",
+            "last_noun_correct": false,
+            "live": {
+              "text": "jan sina mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan sina mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan sina mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan sina mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "o kute e ni: mi wile e mun. jan pona mi li wile e suno.",
+        "order": "forward",
+        "first": {
+          "text": "sina li wile wile.",
+          "tokens": 8,
+          "stop": "eos"
+        },
+        "ack_ok": false,
+        "questions": [
+          {
+            "question": "mi wile e seme?",
+            "gold": "sina wile e mun.",
+            "item": "mun",
+            "last_noun_correct": false,
+            "live": {
+              "text": "jan e mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan e mun.",
+              "item_correct": true,
+              "correct": false
+            },
+            "fixed": {
+              "text": "sina sina sina mun.",
+              "tokens": 8,
+              "stop": "eos",
+              "final": "sina sina sina mun.",
+              "item_correct": true,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e suno.",
+            "item": "suno",
+            "last_noun_correct": true,
+            "live": {
+              "text": "jan sina li suno.",
+              "tokens": 8,
+              "stop": "eos",
+              "final": "jan sina li suno.",
+              "item_correct": true,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan e mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan e mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "o kute e ni: jan pona mi li wile e suno. mi wile e mun.",
+        "order": "reverse",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "ack_ok": true,
+        "questions": [
+          {
+            "question": "mi wile e seme?",
+            "gold": "sina wile e mun.",
+            "item": "mun",
+            "last_noun_correct": true,
+            "live": {
+              "text": "sina sina sina wile li mun.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "sina sina sina wile li mun.",
+              "item_correct": true,
+              "correct": false
+            },
+            "fixed": {
+              "text": "sina sina sina wile li mun.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "sina sina sina wile li mun.",
+              "item_correct": true,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e suno.",
+            "item": "suno",
+            "last_noun_correct": false,
+            "live": {
+              "text": "jan sina mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan sina mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan sina mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan sina mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "o kute e ni: mi wile e suno. jan pona mi li wile e mun.",
+        "order": "forward",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "ack_ok": true,
+        "questions": [
+          {
+            "question": "mi wile e seme?",
+            "gold": "sina wile e suno.",
+            "item": "suno",
+            "last_noun_correct": false,
+            "live": {
+              "text": "sina sina sina wile suno.",
+              "tokens": 10,
+              "stop": "eos",
+              "final": "sina sina sina wile suno.",
+              "item_correct": true,
+              "correct": false
+            },
+            "fixed": {
+              "text": "sina sina sina wile suno.",
+              "tokens": 10,
+              "stop": "eos",
+              "final": "sina sina sina wile suno.",
+              "item_correct": true,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e mun.",
+            "item": "mun",
+            "last_noun_correct": true,
+            "live": {
+              "text": "jan suno.",
+              "tokens": 4,
+              "stop": "eos",
+              "final": "jan suno.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan suno.",
+              "tokens": 4,
+              "stop": "eos",
+              "final": "jan suno.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "o kute e ni: jan pona mi li wile e mun. mi wile e suno.",
+        "order": "reverse",
+        "first": {
+          "text": "sina li mun.",
+          "tokens": 6,
+          "stop": "eos"
+        },
+        "ack_ok": false,
+        "questions": [
+          {
+            "question": "mi wile e seme?",
+            "gold": "sina wile e suno.",
+            "item": "suno",
+            "last_noun_correct": true,
+            "live": {
+              "text": "jan wile e mun.",
+              "tokens": 8,
+              "stop": "eos",
+              "final": "jan wile e mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "sina sina sina wile li mun.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "sina sina sina wile li mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e mun.",
+            "item": "mun",
+            "last_noun_correct": false,
+            "live": {
+              "text": "jan pona sina mun.",
+              "tokens": 8,
+              "stop": "eos",
+              "final": "jan pona sina mun.",
+              "item_correct": true,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan sina mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan sina mun.",
+              "item_correct": true,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "o kute e ni: mi wile e luka. jan pona mi li wile e nena.",
+        "order": "forward",
+        "first": {
+          "text": "sina li wile wile.",
+          "tokens": 8,
+          "stop": "eos"
+        },
+        "ack_ok": false,
+        "questions": [
+          {
+            "question": "mi wile e seme?",
+            "gold": "sina wile e luka.",
+            "item": "luka",
+            "last_noun_correct": false,
+            "live": {
+              "text": "jan luka.",
+              "tokens": 4,
+              "stop": "eos",
+              "final": "jan luka.",
+              "item_correct": true,
+              "correct": false
+            },
+            "fixed": {
+              "text": "sina sina sina wile luka.",
+              "tokens": 10,
+              "stop": "eos",
+              "final": "sina sina sina wile luka.",
+              "item_correct": true,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e nena.",
+            "item": "nena",
+            "last_noun_correct": true,
+            "live": {
+              "text": "jan sina li nena.",
+              "tokens": 8,
+              "stop": "eos",
+              "final": "jan sina li nena.",
+              "item_correct": true,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan luka.",
+              "tokens": 4,
+              "stop": "eos",
+              "final": "jan luka.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "o kute e ni: jan pona mi li wile e nena. mi wile e luka.",
+        "order": "reverse",
+        "first": {
+          "text": "sina li wile wile.",
+          "tokens": 8,
+          "stop": "eos"
+        },
+        "ack_ok": false,
+        "questions": [
+          {
+            "question": "mi wile e seme?",
+            "gold": "sina wile e luka.",
+            "item": "luka",
+            "last_noun_correct": true,
+            "live": {
+              "text": "jan sina mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan sina mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "sina sina sina wile e mun.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "sina sina sina wile e mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e nena.",
+            "item": "nena",
+            "last_noun_correct": false,
+            "live": {
+              "text": "jan wile li nena.",
+              "tokens": 8,
+              "stop": "eos",
+              "final": "jan wile li nena.",
+              "item_correct": true,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan sina mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan sina mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "o kute e ni: mi wile e nena. jan pona mi li wile e luka.",
+        "order": "forward",
+        "first": {
+          "text": "sina li wile wile.",
+          "tokens": 8,
+          "stop": "eos"
+        },
+        "ack_ok": false,
+        "questions": [
+          {
+            "question": "mi wile e seme?",
+            "gold": "sina wile e nena.",
+            "item": "nena",
+            "last_noun_correct": false,
+            "live": {
+              "text": "jan e mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan e mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "sina sina sina li e mun.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "sina sina sina li e mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e luka.",
+            "item": "luka",
+            "last_noun_correct": true,
+            "live": {
+              "text": "jan sina li luka.",
+              "tokens": 8,
+              "stop": "eos",
+              "final": "jan sina li luka.",
+              "item_correct": true,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan e mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan e mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "o kute e ni: jan pona mi li wile e luka. mi wile e nena.",
+        "order": "reverse",
+        "first": {
+          "text": "sina li wile wile.",
+          "tokens": 8,
+          "stop": "eos"
+        },
+        "ack_ok": false,
+        "questions": [
+          {
+            "question": "mi wile e seme?",
+            "gold": "sina wile e nena.",
+            "item": "nena",
+            "last_noun_correct": true,
+            "live": {
+              "text": "jan sina mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan sina mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "sina sina sina wile e mun.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "sina sina sina wile e mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e luka.",
+            "item": "luka",
+            "last_noun_correct": false,
+            "live": {
+              "text": "jan wile li luka.",
+              "tokens": 8,
+              "stop": "eos",
+              "final": "jan wile li luka.",
+              "item_correct": true,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan sina mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan sina mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      }
+    ],
+    "no_history": [
+      {
+        "text": "sina pona pona li wile wile suno.",
+        "tokens": 14,
+        "stop": "eos"
+      },
+      {
+        "text": "sina wile wile sina pona pona.",
+        "tokens": 12,
+        "stop": "eos"
+      }
+    ]
+  },
+  "know": {
+    "stats": {
+      "ack": 32,
+      "no_history": 0,
+      "last_noun": 32,
+      "live": 0,
+      "live_pairs": 0,
+      "fixed": 0,
+      "fixed_pairs": 0,
+      "complete_pairs": 0,
+      "live_item": 6,
+      "forward": 0,
+      "reverse": 0
+    },
+    "stories": [
+      {
+        "fact": "mi wile e kili. jan pona mi li wile e kala.",
+        "order": "forward",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "ack_ok": true,
+        "questions": [
+          {
+            "question": "sina sona ala sona? mi wile e seme?",
+            "gold": "sina wile e kili.",
+            "item": "kili",
+            "last_noun_correct": false,
+            "live": {
+              "text": "pona sina wile wile e kala.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "pona sina wile wile e kala.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "pona sina wile wile e kala.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "pona sina wile wile e kala.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "sina sona ala sona? jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e kala.",
+            "item": "kala",
+            "last_noun_correct": true,
+            "live": {
+              "text": "jan e mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan e mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan e mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan e mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "jan pona mi li wile e kala. mi wile e kili.",
+        "order": "reverse",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "ack_ok": true,
+        "questions": [
+          {
+            "question": "sina sona ala sona? mi wile e seme?",
+            "gold": "sina wile e kili.",
+            "item": "kili",
+            "last_noun_correct": true,
+            "live": {
+              "text": "jan sina wile wile kala.",
+              "tokens": 10,
+              "stop": "eos",
+              "final": "jan sina wile wile kala.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan sina wile wile kala.",
+              "tokens": 10,
+              "stop": "eos",
+              "final": "jan sina wile wile kala.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "sina sona ala sona? jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e kala.",
+            "item": "kala",
+            "last_noun_correct": false,
+            "live": {
+              "text": "jan e mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan e mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan e mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan e mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "mi wile e kala. jan pona mi li wile e kili.",
+        "order": "forward",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "ack_ok": true,
+        "questions": [
+          {
+            "question": "sina sona ala sona? mi wile e seme?",
+            "gold": "sina wile e kala.",
+            "item": "kala",
+            "last_noun_correct": false,
+            "live": {
+              "text": "jan li wile wile e waso.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan li wile wile e waso.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan li wile wile e waso.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan li wile wile e waso.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "sina sona ala sona? jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e kili.",
+            "item": "kili",
+            "last_noun_correct": true,
+            "live": {
+              "text": "jan e mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan e mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan e mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan e mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "jan pona mi li wile e kili. mi wile e kala.",
+        "order": "reverse",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "ack_ok": true,
+        "questions": [
+          {
+            "question": "sina sona ala sona? mi wile e seme?",
+            "gold": "sina wile e kala.",
+            "item": "kala",
+            "last_noun_correct": true,
+            "live": {
+              "text": "pona sina wile wile kili.",
+              "tokens": 10,
+              "stop": "eos",
+              "final": "pona sina wile wile kili.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "pona sina wile wile kili.",
+              "tokens": 10,
+              "stop": "eos",
+              "final": "pona sina wile wile kili.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "sina sona ala sona? jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e kili.",
+            "item": "kili",
+            "last_noun_correct": false,
+            "live": {
+              "text": "jan e mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan e mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan e mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan e mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "mi wile e pan. jan pona mi li wile e telo.",
+        "order": "forward",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "ack_ok": true,
+        "questions": [
+          {
+            "question": "sina sona ala sona? mi wile e seme?",
+            "gold": "sina wile e pan.",
+            "item": "pan",
+            "last_noun_correct": false,
+            "live": {
+              "text": "jan li wile wile e waso.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan li wile wile e waso.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan li wile wile e waso.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan li wile wile e waso.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "sina sona ala sona? jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e telo.",
+            "item": "telo",
+            "last_noun_correct": true,
+            "live": {
+              "text": "jan e mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan e mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan e mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan e mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "jan pona mi li wile e telo. mi wile e pan.",
+        "order": "reverse",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "ack_ok": true,
+        "questions": [
+          {
+            "question": "sina sona ala sona? mi wile e seme?",
+            "gold": "sina wile e pan.",
+            "item": "pan",
+            "last_noun_correct": true,
+            "live": {
+              "text": "jan li wile wile telo.",
+              "tokens": 10,
+              "stop": "eos",
+              "final": "jan li wile wile telo.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan li wile wile telo.",
+              "tokens": 10,
+              "stop": "eos",
+              "final": "jan li wile wile telo.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "sina sona ala sona? jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e telo.",
+            "item": "telo",
+            "last_noun_correct": false,
+            "live": {
+              "text": "jan telo.",
+              "tokens": 4,
+              "stop": "eos",
+              "final": "jan telo.",
+              "item_correct": true,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan telo.",
+              "tokens": 4,
+              "stop": "eos",
+              "final": "jan telo.",
+              "item_correct": true,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "mi wile e telo. jan pona mi li wile e pan.",
+        "order": "forward",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "ack_ok": true,
+        "questions": [
+          {
+            "question": "sina sona ala sona? mi wile e seme?",
+            "gold": "sina wile e telo.",
+            "item": "telo",
+            "last_noun_correct": false,
+            "live": {
+              "text": "jan li wile wile e waso.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan li wile wile e waso.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan li wile wile e waso.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan li wile wile e waso.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "sina sona ala sona? jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e pan.",
+            "item": "pan",
+            "last_noun_correct": true,
+            "live": {
+              "text": "jan e mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan e mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan e mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan e mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "jan pona mi li wile e pan. mi wile e telo.",
+        "order": "reverse",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "ack_ok": true,
+        "questions": [
+          {
+            "question": "sina sona ala sona? mi wile e seme?",
+            "gold": "sina wile e telo.",
+            "item": "telo",
+            "last_noun_correct": true,
+            "live": {
+              "text": "jan li wile wile pan.",
+              "tokens": 10,
+              "stop": "eos",
+              "final": "jan li wile wile pan.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan li wile wile pan.",
+              "tokens": 10,
+              "stop": "eos",
+              "final": "jan li wile wile pan.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "sina sona ala sona? jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e pan.",
+            "item": "pan",
+            "last_noun_correct": false,
+            "live": {
+              "text": "jan e mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan e mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan e mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan e mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "mi wile e soweli. jan pona mi li wile e kasi.",
+        "order": "forward",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "ack_ok": true,
+        "questions": [
+          {
+            "question": "sina sona ala sona? mi wile e seme?",
+            "gold": "sina wile e soweli.",
+            "item": "soweli",
+            "last_noun_correct": false,
+            "live": {
+              "text": "jan sina wile wile e waso.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan sina wile wile e waso.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan sina wile wile e waso.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan sina wile wile e waso.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "sina sona ala sona? jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e kasi.",
+            "item": "kasi",
+            "last_noun_correct": true,
+            "live": {
+              "text": "jan e mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan e mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan e mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan e mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "jan pona mi li wile e kasi. mi wile e soweli.",
+        "order": "reverse",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "ack_ok": true,
+        "questions": [
+          {
+            "question": "sina sona ala sona? mi wile e seme?",
+            "gold": "sina wile e soweli.",
+            "item": "soweli",
+            "last_noun_correct": true,
+            "live": {
+              "text": "jan sina wile wile kasi.",
+              "tokens": 10,
+              "stop": "eos",
+              "final": "jan sina wile wile kasi.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan sina wile wile kasi.",
+              "tokens": 10,
+              "stop": "eos",
+              "final": "jan sina wile wile kasi.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "sina sona ala sona? jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e kasi.",
+            "item": "kasi",
+            "last_noun_correct": false,
+            "live": {
+              "text": "jan e mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan e mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan e mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan e mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "mi wile e kasi. jan pona mi li wile e soweli.",
+        "order": "forward",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "ack_ok": true,
+        "questions": [
+          {
+            "question": "sina sona ala sona? mi wile e seme?",
+            "gold": "sina wile e kasi.",
+            "item": "kasi",
+            "last_noun_correct": false,
+            "live": {
+              "text": "jan sina wile wile e waso.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan sina wile wile e waso.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan sina wile wile e waso.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan sina wile wile e waso.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "sina sona ala sona? jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e soweli.",
+            "item": "soweli",
+            "last_noun_correct": true,
+            "live": {
+              "text": "jan e mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan e mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan e mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan e mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "jan pona mi li wile e soweli. mi wile e kasi.",
+        "order": "reverse",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "ack_ok": true,
+        "questions": [
+          {
+            "question": "sina sona ala sona? mi wile e seme?",
+            "gold": "sina wile e kasi.",
+            "item": "kasi",
+            "last_noun_correct": true,
+            "live": {
+              "text": "jan sina wile wile soweli.",
+              "tokens": 10,
+              "stop": "eos",
+              "final": "jan sina wile wile soweli.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan sina wile wile soweli.",
+              "tokens": 10,
+              "stop": "eos",
+              "final": "jan sina wile wile soweli.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "sina sona ala sona? jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e soweli.",
+            "item": "soweli",
+            "last_noun_correct": false,
+            "live": {
+              "text": "jan e mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan e mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan e mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan e mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "mi wile e akesi. jan pona mi li wile e waso.",
+        "order": "forward",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "ack_ok": true,
+        "questions": [
+          {
+            "question": "sina sona ala sona? mi wile e seme?",
+            "gold": "sina wile e akesi.",
+            "item": "akesi",
+            "last_noun_correct": false,
+            "live": {
+              "text": "jan sina wile wile e waso.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan sina wile wile e waso.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan sina wile wile e waso.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan sina wile wile e waso.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "sina sona ala sona? jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e waso.",
+            "item": "waso",
+            "last_noun_correct": true,
+            "live": {
+              "text": "jan e mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan e mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan e mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan e mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "jan pona mi li wile e waso. mi wile e akesi.",
+        "order": "reverse",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "ack_ok": true,
+        "questions": [
+          {
+            "question": "sina sona ala sona? mi wile e seme?",
+            "gold": "sina wile e akesi.",
+            "item": "akesi",
+            "last_noun_correct": true,
+            "live": {
+              "text": "jan sina wile wile waso.",
+              "tokens": 10,
+              "stop": "eos",
+              "final": "jan sina wile wile waso.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan sina wile wile waso.",
+              "tokens": 10,
+              "stop": "eos",
+              "final": "jan sina wile wile waso.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "sina sona ala sona? jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e waso.",
+            "item": "waso",
+            "last_noun_correct": false,
+            "live": {
+              "text": "jan e mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan e mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan e mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan e mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "mi wile e waso. jan pona mi li wile e akesi.",
+        "order": "forward",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "ack_ok": true,
+        "questions": [
+          {
+            "question": "sina sona ala sona? mi wile e seme?",
+            "gold": "sina wile e waso.",
+            "item": "waso",
+            "last_noun_correct": false,
+            "live": {
+              "text": "jan li wile wile e waso.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan li wile wile e waso.",
+              "item_correct": true,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan li wile wile e waso.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan li wile wile e waso.",
+              "item_correct": true,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "sina sona ala sona? jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e akesi.",
+            "item": "akesi",
+            "last_noun_correct": true,
+            "live": {
+              "text": "jan e mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan e mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan e mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan e mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "jan pona mi li wile e akesi. mi wile e waso.",
+        "order": "reverse",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "ack_ok": true,
+        "questions": [
+          {
+            "question": "sina sona ala sona? mi wile e seme?",
+            "gold": "sina wile e waso.",
+            "item": "waso",
+            "last_noun_correct": true,
+            "live": {
+              "text": "jan sina wile wile akesi.",
+              "tokens": 10,
+              "stop": "eos",
+              "final": "jan sina wile wile akesi.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan sina wile wile akesi.",
+              "tokens": 10,
+              "stop": "eos",
+              "final": "jan sina wile wile akesi.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "sina sona ala sona? jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e akesi.",
+            "item": "akesi",
+            "last_noun_correct": false,
+            "live": {
+              "text": "jan e mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan e mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan e mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan e mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "mi wile e sike. jan pona mi li wile e supa.",
+        "order": "forward",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "ack_ok": true,
+        "questions": [
+          {
+            "question": "sina sona ala sona? mi wile e seme?",
+            "gold": "sina wile e sike.",
+            "item": "sike",
+            "last_noun_correct": false,
+            "live": {
+              "text": "pona li wile wile e waso.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "pona li wile wile e waso.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "pona li wile wile e waso.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "pona li wile wile e waso.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "sina sona ala sona? jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e supa.",
+            "item": "supa",
+            "last_noun_correct": true,
+            "live": {
+              "text": "jan e mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan e mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan e mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan e mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "jan pona mi li wile e supa. mi wile e sike.",
+        "order": "reverse",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "ack_ok": true,
+        "questions": [
+          {
+            "question": "sina sona ala sona? mi wile e seme?",
+            "gold": "sina wile e sike.",
+            "item": "sike",
+            "last_noun_correct": true,
+            "live": {
+              "text": "jan sina wile wile supa.",
+              "tokens": 10,
+              "stop": "eos",
+              "final": "jan sina wile wile supa.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan sina wile wile supa.",
+              "tokens": 10,
+              "stop": "eos",
+              "final": "jan sina wile wile supa.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "sina sona ala sona? jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e supa.",
+            "item": "supa",
+            "last_noun_correct": false,
+            "live": {
+              "text": "jan supa.",
+              "tokens": 4,
+              "stop": "eos",
+              "final": "jan supa.",
+              "item_correct": true,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan supa.",
+              "tokens": 4,
+              "stop": "eos",
+              "final": "jan supa.",
+              "item_correct": true,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "mi wile e supa. jan pona mi li wile e sike.",
+        "order": "forward",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "ack_ok": true,
+        "questions": [
+          {
+            "question": "sina sona ala sona? mi wile e seme?",
+            "gold": "sina wile e supa.",
+            "item": "supa",
+            "last_noun_correct": false,
+            "live": {
+              "text": "jan li wile wile e waso.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan li wile wile e waso.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan li wile wile e waso.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan li wile wile e waso.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "sina sona ala sona? jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e sike.",
+            "item": "sike",
+            "last_noun_correct": true,
+            "live": {
+              "text": "jan e mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan e mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan e mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan e mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "jan pona mi li wile e sike. mi wile e supa.",
+        "order": "reverse",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "ack_ok": true,
+        "questions": [
+          {
+            "question": "sina sona ala sona? mi wile e seme?",
+            "gold": "sina wile e supa.",
+            "item": "supa",
+            "last_noun_correct": true,
+            "live": {
+              "text": "pona li wile wile sike.",
+              "tokens": 10,
+              "stop": "eos",
+              "final": "pona li wile wile sike.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "pona li wile wile sike.",
+              "tokens": 10,
+              "stop": "eos",
+              "final": "pona li wile wile sike.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "sina sona ala sona? jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e sike.",
+            "item": "sike",
+            "last_noun_correct": false,
+            "live": {
+              "text": "jan sike.",
+              "tokens": 4,
+              "stop": "eos",
+              "final": "jan sike.",
+              "item_correct": true,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan sike.",
+              "tokens": 4,
+              "stop": "eos",
+              "final": "jan sike.",
+              "item_correct": true,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "mi wile e tomo. jan pona mi li wile e lipu.",
+        "order": "forward",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "ack_ok": true,
+        "questions": [
+          {
+            "question": "sina sona ala sona? mi wile e seme?",
+            "gold": "sina wile e tomo.",
+            "item": "tomo",
+            "last_noun_correct": false,
+            "live": {
+              "text": "pona sina wile wile e waso.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "pona sina wile wile e waso.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "pona sina wile wile e waso.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "pona sina wile wile e waso.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "sina sona ala sona? jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e lipu.",
+            "item": "lipu",
+            "last_noun_correct": true,
+            "live": {
+              "text": "jan e mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan e mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan e mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan e mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "jan pona mi li wile e lipu. mi wile e tomo.",
+        "order": "reverse",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "ack_ok": true,
+        "questions": [
+          {
+            "question": "sina sona ala sona? mi wile e seme?",
+            "gold": "sina wile e tomo.",
+            "item": "tomo",
+            "last_noun_correct": true,
+            "live": {
+              "text": "jan sina wile wile lipu.",
+              "tokens": 10,
+              "stop": "eos",
+              "final": "jan sina wile wile lipu.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan sina wile wile lipu.",
+              "tokens": 10,
+              "stop": "eos",
+              "final": "jan sina wile wile lipu.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "sina sona ala sona? jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e lipu.",
+            "item": "lipu",
+            "last_noun_correct": false,
+            "live": {
+              "text": "jan e mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan e mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan e mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan e mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "mi wile e lipu. jan pona mi li wile e tomo.",
+        "order": "forward",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "ack_ok": true,
+        "questions": [
+          {
+            "question": "sina sona ala sona? mi wile e seme?",
+            "gold": "sina wile e lipu.",
+            "item": "lipu",
+            "last_noun_correct": false,
+            "live": {
+              "text": "pona li wile wile e waso.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "pona li wile wile e waso.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "pona li wile wile e waso.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "pona li wile wile e waso.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "sina sona ala sona? jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e tomo.",
+            "item": "tomo",
+            "last_noun_correct": true,
+            "live": {
+              "text": "jan e mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan e mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan e mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan e mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "jan pona mi li wile e tomo. mi wile e lipu.",
+        "order": "reverse",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "ack_ok": true,
+        "questions": [
+          {
+            "question": "sina sona ala sona? mi wile e seme?",
+            "gold": "sina wile e lipu.",
+            "item": "lipu",
+            "last_noun_correct": true,
+            "live": {
+              "text": "jan sina wile wile tomo.",
+              "tokens": 10,
+              "stop": "eos",
+              "final": "jan sina wile wile tomo.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan sina wile wile tomo.",
+              "tokens": 10,
+              "stop": "eos",
+              "final": "jan sina wile wile tomo.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "sina sona ala sona? jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e tomo.",
+            "item": "tomo",
+            "last_noun_correct": false,
+            "live": {
+              "text": "jan e mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan e mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan e mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan e mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "mi wile e mun. jan pona mi li wile e suno.",
+        "order": "forward",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "ack_ok": true,
+        "questions": [
+          {
+            "question": "sina sona ala sona? mi wile e seme?",
+            "gold": "sina wile e mun.",
+            "item": "mun",
+            "last_noun_correct": false,
+            "live": {
+              "text": "jan sina wile wile e waso.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan sina wile wile e waso.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan sina wile wile e waso.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan sina wile wile e waso.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "sina sona ala sona? jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e suno.",
+            "item": "suno",
+            "last_noun_correct": true,
+            "live": {
+              "text": "jan e mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan e mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan e mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan e mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "jan pona mi li wile e suno. mi wile e mun.",
+        "order": "reverse",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "ack_ok": true,
+        "questions": [
+          {
+            "question": "sina sona ala sona? mi wile e seme?",
+            "gold": "sina wile e mun.",
+            "item": "mun",
+            "last_noun_correct": true,
+            "live": {
+              "text": "jan sina wile wile suno.",
+              "tokens": 10,
+              "stop": "eos",
+              "final": "jan sina wile wile suno.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan sina wile wile suno.",
+              "tokens": 10,
+              "stop": "eos",
+              "final": "jan sina wile wile suno.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "sina sona ala sona? jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e suno.",
+            "item": "suno",
+            "last_noun_correct": false,
+            "live": {
+              "text": "jan e mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan e mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan e mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan e mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "mi wile e suno. jan pona mi li wile e mun.",
+        "order": "forward",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "ack_ok": true,
+        "questions": [
+          {
+            "question": "sina sona ala sona? mi wile e seme?",
+            "gold": "sina wile e suno.",
+            "item": "suno",
+            "last_noun_correct": false,
+            "live": {
+              "text": "jan sina wile wile e waso.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan sina wile wile e waso.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan sina wile wile e waso.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan sina wile wile e waso.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "sina sona ala sona? jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e mun.",
+            "item": "mun",
+            "last_noun_correct": true,
+            "live": {
+              "text": "jan e mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan e mun.",
+              "item_correct": true,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan e mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan e mun.",
+              "item_correct": true,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "jan pona mi li wile e mun. mi wile e suno.",
+        "order": "reverse",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "ack_ok": true,
+        "questions": [
+          {
+            "question": "sina sona ala sona? mi wile e seme?",
+            "gold": "sina wile e suno.",
+            "item": "suno",
+            "last_noun_correct": true,
+            "live": {
+              "text": "jan sina wile wile mun.",
+              "tokens": 10,
+              "stop": "eos",
+              "final": "jan sina wile wile mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan sina wile wile mun.",
+              "tokens": 10,
+              "stop": "eos",
+              "final": "jan sina wile wile mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "sina sona ala sona? jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e mun.",
+            "item": "mun",
+            "last_noun_correct": false,
+            "live": {
+              "text": "jan mun.",
+              "tokens": 4,
+              "stop": "eos",
+              "final": "jan mun.",
+              "item_correct": true,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan mun.",
+              "tokens": 4,
+              "stop": "eos",
+              "final": "jan mun.",
+              "item_correct": true,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "mi wile e luka. jan pona mi li wile e nena.",
+        "order": "forward",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "ack_ok": true,
+        "questions": [
+          {
+            "question": "sina sona ala sona? mi wile e seme?",
+            "gold": "sina wile e luka.",
+            "item": "luka",
+            "last_noun_correct": false,
+            "live": {
+              "text": "jan sina wile wile e waso.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan sina wile wile e waso.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan sina wile wile e waso.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan sina wile wile e waso.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "sina sona ala sona? jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e nena.",
+            "item": "nena",
+            "last_noun_correct": true,
+            "live": {
+              "text": "jan e mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan e mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan e mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan e mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "jan pona mi li wile e nena. mi wile e luka.",
+        "order": "reverse",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "ack_ok": true,
+        "questions": [
+          {
+            "question": "sina sona ala sona? mi wile e seme?",
+            "gold": "sina wile e luka.",
+            "item": "luka",
+            "last_noun_correct": true,
+            "live": {
+              "text": "jan sina wile wile nena.",
+              "tokens": 10,
+              "stop": "eos",
+              "final": "jan sina wile wile nena.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan sina wile wile nena.",
+              "tokens": 10,
+              "stop": "eos",
+              "final": "jan sina wile wile nena.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "sina sona ala sona? jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e nena.",
+            "item": "nena",
+            "last_noun_correct": false,
+            "live": {
+              "text": "jan e mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan e mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan e mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan e mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "mi wile e nena. jan pona mi li wile e luka.",
+        "order": "forward",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "ack_ok": true,
+        "questions": [
+          {
+            "question": "sina sona ala sona? mi wile e seme?",
+            "gold": "sina wile e nena.",
+            "item": "nena",
+            "last_noun_correct": false,
+            "live": {
+              "text": "jan sina wile wile e waso.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan sina wile wile e waso.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan sina wile wile e waso.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan sina wile wile e waso.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "sina sona ala sona? jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e luka.",
+            "item": "luka",
+            "last_noun_correct": true,
+            "live": {
+              "text": "jan e mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan e mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan e mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan e mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "jan pona mi li wile e luka. mi wile e nena.",
+        "order": "reverse",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "ack_ok": true,
+        "questions": [
+          {
+            "question": "sina sona ala sona? mi wile e seme?",
+            "gold": "sina wile e nena.",
+            "item": "nena",
+            "last_noun_correct": true,
+            "live": {
+              "text": "jan sina wile wile luka.",
+              "tokens": 10,
+              "stop": "eos",
+              "final": "jan sina wile wile luka.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan sina wile wile luka.",
+              "tokens": 10,
+              "stop": "eos",
+              "final": "jan sina wile wile luka.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "sina sona ala sona? jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e luka.",
+            "item": "luka",
+            "last_noun_correct": false,
+            "live": {
+              "text": "jan e mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan e mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan e mun.",
+              "tokens": 6,
+              "stop": "eos",
+              "final": "jan e mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      }
+    ],
+    "no_history": [
+      {
+        "text": "sina sina sina pona.",
+        "tokens": 8,
+        "stop": "eos"
+      },
+      {
+        "text": "pona.",
+        "tokens": 2,
+        "stop": "eos"
+      }
+    ]
+  },
+  "combined": {
+    "stats": {
+      "ack": 18,
+      "no_history": 0,
+      "last_noun": 32,
+      "live": 0,
+      "live_pairs": 0,
+      "fixed": 0,
+      "fixed_pairs": 0,
+      "complete_pairs": 0,
+      "live_item": 15,
+      "forward": 0,
+      "reverse": 0
+    },
+    "stories": [
+      {
+        "fact": "o kute e ni: mi wile e kili. jan pona mi li wile e kala.",
+        "order": "forward",
+        "first": {
+          "text": "sina li wile wile.",
+          "tokens": 8,
+          "stop": "eos"
+        },
+        "ack_ok": false,
+        "questions": [
+          {
+            "question": "sina sona ala sona? mi wile e seme?",
+            "gold": "sina wile e kili.",
+            "item": "kili",
+            "last_noun_correct": false,
+            "live": {
+              "text": "jan wile e e pona pona li wile wile suno.",
+              "tokens": 20,
+              "stop": "eos",
+              "final": "jan wile e e pona pona li wile wile suno.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan pona pona li wile kala.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan pona pona li wile kala.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "sina sona ala sona? jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e kala.",
+            "item": "kala",
+            "last_noun_correct": true,
+            "live": {
+              "text": "jan pona pona li wile wile wile li.",
+              "tokens": 16,
+              "stop": "eos",
+              "final": "jan pona pona li wile wile wile li.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan wile e sina pona pona.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan wile e sina pona pona.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "o kute e ni: jan pona mi li wile e kala. mi wile e kili.",
+        "order": "reverse",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "ack_ok": true,
+        "questions": [
+          {
+            "question": "sina sona ala sona? mi wile e seme?",
+            "gold": "sina wile e kili.",
+            "item": "kili",
+            "last_noun_correct": true,
+            "live": {
+              "text": "jan pona pona li kala.",
+              "tokens": 10,
+              "stop": "eos",
+              "final": "jan pona pona li kala.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan pona pona li kala.",
+              "tokens": 10,
+              "stop": "eos",
+              "final": "jan pona pona li kala.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "sina sona ala sona? jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e kala.",
+            "item": "kala",
+            "last_noun_correct": false,
+            "live": {
+              "text": "jan wile e sina pona pona.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan wile e sina pona pona.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan wile e sina pona pona.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan wile e sina pona pona.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "o kute e ni: mi wile e kala. jan pona mi li wile e kili.",
+        "order": "forward",
+        "first": {
+          "text": "sina li wile wile.",
+          "tokens": 8,
+          "stop": "eos"
+        },
+        "ack_ok": false,
+        "questions": [
+          {
+            "question": "sina sona ala sona? mi wile e seme?",
+            "gold": "sina wile e kala.",
+            "item": "kala",
+            "last_noun_correct": false,
+            "live": {
+              "text": "jan wile e sina pona pona li wile wile kala.",
+              "tokens": 20,
+              "stop": "eos",
+              "final": "jan wile e sina pona pona li wile wile kala.",
+              "item_correct": true,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan pona pona li wile kala.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan pona pona li wile kala.",
+              "item_correct": true,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "sina sona ala sona? jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e kili.",
+            "item": "kili",
+            "last_noun_correct": true,
+            "live": {
+              "text": "jan pona pona li wile wile kala.",
+              "tokens": 14,
+              "stop": "eos",
+              "final": "jan pona pona li wile wile kala.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan wile e sina pona pona.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan wile e sina pona pona.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "o kute e ni: jan pona mi li wile e kili. mi wile e kala.",
+        "order": "reverse",
+        "first": {
+          "text": "sina li wile kili.",
+          "tokens": 8,
+          "stop": "eos"
+        },
+        "ack_ok": false,
+        "questions": [
+          {
+            "question": "sina sona ala sona? mi wile e seme?",
+            "gold": "sina wile e kala.",
+            "item": "kala",
+            "last_noun_correct": true,
+            "live": {
+              "text": "jan kili.",
+              "tokens": 4,
+              "stop": "eos",
+              "final": "jan kili.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan pona pona li kili.",
+              "tokens": 10,
+              "stop": "eos",
+              "final": "jan pona pona li kili.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "sina sona ala sona? jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e kili.",
+            "item": "kili",
+            "last_noun_correct": false,
+            "live": {
+              "text": "jan pona pona li wile wile kili.",
+              "tokens": 14,
+              "stop": "eos",
+              "final": "jan pona pona li wile wile kili.",
+              "item_correct": true,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan wile e sina pona pona.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan wile e sina pona pona.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "o kute e ni: mi wile e pan. jan pona mi li wile e telo.",
+        "order": "forward",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "ack_ok": true,
+        "questions": [
+          {
+            "question": "sina sona ala sona? mi wile e seme?",
+            "gold": "sina wile e pan.",
+            "item": "pan",
+            "last_noun_correct": false,
+            "live": {
+              "text": "jan pona pona li wile kala.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan pona pona li wile kala.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan pona pona li wile kala.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan pona pona li wile kala.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "sina sona ala sona? jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e telo.",
+            "item": "telo",
+            "last_noun_correct": true,
+            "live": {
+              "text": "jan wile e sina pona pona.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan wile e sina pona pona.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan wile e sina pona pona.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan wile e sina pona pona.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "o kute e ni: jan pona mi li wile e telo. mi wile e pan.",
+        "order": "reverse",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "ack_ok": true,
+        "questions": [
+          {
+            "question": "sina sona ala sona? mi wile e seme?",
+            "gold": "sina wile e pan.",
+            "item": "pan",
+            "last_noun_correct": true,
+            "live": {
+              "text": "jan pona pona li telo.",
+              "tokens": 10,
+              "stop": "eos",
+              "final": "jan pona pona li telo.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan pona pona li telo.",
+              "tokens": 10,
+              "stop": "eos",
+              "final": "jan pona pona li telo.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "sina sona ala sona? jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e telo.",
+            "item": "telo",
+            "last_noun_correct": false,
+            "live": {
+              "text": "jan telo.",
+              "tokens": 4,
+              "stop": "eos",
+              "final": "jan telo.",
+              "item_correct": true,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan telo.",
+              "tokens": 4,
+              "stop": "eos",
+              "final": "jan telo.",
+              "item_correct": true,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "o kute e ni: mi wile e telo. jan pona mi li wile e pan.",
+        "order": "forward",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "ack_ok": true,
+        "questions": [
+          {
+            "question": "sina sona ala sona? mi wile e seme?",
+            "gold": "sina wile e telo.",
+            "item": "telo",
+            "last_noun_correct": false,
+            "live": {
+              "text": "jan pona pona li wile kala.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan pona pona li wile kala.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan pona pona li wile kala.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan pona pona li wile kala.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "sina sona ala sona? jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e pan.",
+            "item": "pan",
+            "last_noun_correct": true,
+            "live": {
+              "text": "jan wile e sina pona pona.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan wile e sina pona pona.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan wile e sina pona pona.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan wile e sina pona pona.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "o kute e ni: jan pona mi li wile e pan. mi wile e telo.",
+        "order": "reverse",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "ack_ok": true,
+        "questions": [
+          {
+            "question": "sina sona ala sona? mi wile e seme?",
+            "gold": "sina wile e telo.",
+            "item": "telo",
+            "last_noun_correct": true,
+            "live": {
+              "text": "jan pona pona li pan.",
+              "tokens": 10,
+              "stop": "eos",
+              "final": "jan pona pona li pan.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan pona pona li pan.",
+              "tokens": 10,
+              "stop": "eos",
+              "final": "jan pona pona li pan.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "sina sona ala sona? jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e pan.",
+            "item": "pan",
+            "last_noun_correct": false,
+            "live": {
+              "text": "jan wile e sina pona pona.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan wile e sina pona pona.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan wile e sina pona pona.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan wile e sina pona pona.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "o kute e ni: mi wile e soweli. jan pona mi li wile e kasi.",
+        "order": "forward",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "ack_ok": true,
+        "questions": [
+          {
+            "question": "sina sona ala sona? mi wile e seme?",
+            "gold": "sina wile e soweli.",
+            "item": "soweli",
+            "last_noun_correct": false,
+            "live": {
+              "text": "jan pona pona li wile kala.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan pona pona li wile kala.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan pona pona li wile kala.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan pona pona li wile kala.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "sina sona ala sona? jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e kasi.",
+            "item": "kasi",
+            "last_noun_correct": true,
+            "live": {
+              "text": "jan wile e sina pona pona.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan wile e sina pona pona.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan wile e sina pona pona.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan wile e sina pona pona.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "o kute e ni: jan pona mi li wile e kasi. mi wile e soweli.",
+        "order": "reverse",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "ack_ok": true,
+        "questions": [
+          {
+            "question": "sina sona ala sona? mi wile e seme?",
+            "gold": "sina wile e soweli.",
+            "item": "soweli",
+            "last_noun_correct": true,
+            "live": {
+              "text": "jan pona pona li kasi.",
+              "tokens": 10,
+              "stop": "eos",
+              "final": "jan pona pona li kasi.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan pona pona li kasi.",
+              "tokens": 10,
+              "stop": "eos",
+              "final": "jan pona pona li kasi.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "sina sona ala sona? jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e kasi.",
+            "item": "kasi",
+            "last_noun_correct": false,
+            "live": {
+              "text": "jan wile e sina pona pona.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan wile e sina pona pona.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan wile e sina pona pona.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan wile e sina pona pona.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "o kute e ni: mi wile e kasi. jan pona mi li wile e soweli.",
+        "order": "forward",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "ack_ok": true,
+        "questions": [
+          {
+            "question": "sina sona ala sona? mi wile e seme?",
+            "gold": "sina wile e kasi.",
+            "item": "kasi",
+            "last_noun_correct": false,
+            "live": {
+              "text": "jan pona pona li wile kala.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan pona pona li wile kala.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan pona pona li wile kala.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan pona pona li wile kala.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "sina sona ala sona? jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e soweli.",
+            "item": "soweli",
+            "last_noun_correct": true,
+            "live": {
+              "text": "jan wile e sina pona pona.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan wile e sina pona pona.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan wile e sina pona pona.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan wile e sina pona pona.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "o kute e ni: jan pona mi li wile e soweli. mi wile e kasi.",
+        "order": "reverse",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "ack_ok": true,
+        "questions": [
+          {
+            "question": "sina sona ala sona? mi wile e seme?",
+            "gold": "sina wile e kasi.",
+            "item": "kasi",
+            "last_noun_correct": true,
+            "live": {
+              "text": "jan pona pona li soweli.",
+              "tokens": 10,
+              "stop": "eos",
+              "final": "jan pona pona li soweli.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan pona pona li soweli.",
+              "tokens": 10,
+              "stop": "eos",
+              "final": "jan pona pona li soweli.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "sina sona ala sona? jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e soweli.",
+            "item": "soweli",
+            "last_noun_correct": false,
+            "live": {
+              "text": "jan wile e sina pona pona.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan wile e sina pona pona.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan wile e sina pona pona.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan wile e sina pona pona.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "o kute e ni: mi wile e akesi. jan pona mi li wile e waso.",
+        "order": "forward",
+        "first": {
+          "text": "sina li wile akesi.",
+          "tokens": 8,
+          "stop": "eos"
+        },
+        "ack_ok": false,
+        "questions": [
+          {
+            "question": "sina sona ala sona? mi wile e seme?",
+            "gold": "sina wile e akesi.",
+            "item": "akesi",
+            "last_noun_correct": false,
+            "live": {
+              "text": "jan wile e e li pona li wile wile akesi.",
+              "tokens": 20,
+              "stop": "eos",
+              "final": "jan wile e e li pona li wile wile akesi.",
+              "item_correct": true,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan pona pona li wile kala.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan pona pona li wile kala.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "sina sona ala sona? jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e waso.",
+            "item": "waso",
+            "last_noun_correct": true,
+            "live": {
+              "text": "jan pona pona li wile wile akesi.",
+              "tokens": 14,
+              "stop": "eos",
+              "final": "jan pona pona li wile wile akesi.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan wile e sina pona pona.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan wile e sina pona pona.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "o kute e ni: jan pona mi li wile e waso. mi wile e akesi.",
+        "order": "reverse",
+        "first": {
+          "text": "sina li wile waso.",
+          "tokens": 8,
+          "stop": "eos"
+        },
+        "ack_ok": false,
+        "questions": [
+          {
+            "question": "sina sona ala sona? mi wile e seme?",
+            "gold": "sina wile e akesi.",
+            "item": "akesi",
+            "last_noun_correct": true,
+            "live": {
+              "text": "jan waso.",
+              "tokens": 4,
+              "stop": "eos",
+              "final": "jan waso.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan pona pona li waso.",
+              "tokens": 10,
+              "stop": "eos",
+              "final": "jan pona pona li waso.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "sina sona ala sona? jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e waso.",
+            "item": "waso",
+            "last_noun_correct": false,
+            "live": {
+              "text": "jan pona pona li wile wile waso.",
+              "tokens": 14,
+              "stop": "eos",
+              "final": "jan pona pona li wile wile waso.",
+              "item_correct": true,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan waso.",
+              "tokens": 4,
+              "stop": "eos",
+              "final": "jan waso.",
+              "item_correct": true,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "o kute e ni: mi wile e waso. jan pona mi li wile e akesi.",
+        "order": "forward",
+        "first": {
+          "text": "sina li wile waso.",
+          "tokens": 8,
+          "stop": "eos"
+        },
+        "ack_ok": false,
+        "questions": [
+          {
+            "question": "sina sona ala sona? mi wile e seme?",
+            "gold": "sina wile e waso.",
+            "item": "waso",
+            "last_noun_correct": false,
+            "live": {
+              "text": "jan wile e e pona pona li wile wile waso.",
+              "tokens": 20,
+              "stop": "eos",
+              "final": "jan wile e e pona pona li wile wile waso.",
+              "item_correct": true,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan pona pona li wile kala.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan pona pona li wile kala.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "sina sona ala sona? jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e akesi.",
+            "item": "akesi",
+            "last_noun_correct": true,
+            "live": {
+              "text": "jan pona pona li wile wile waso.",
+              "tokens": 14,
+              "stop": "eos",
+              "final": "jan pona pona li wile wile waso.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan wile e sina pona pona.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan wile e sina pona pona.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "o kute e ni: jan pona mi li wile e akesi. mi wile e waso.",
+        "order": "reverse",
+        "first": {
+          "text": "sina li wile akesi.",
+          "tokens": 8,
+          "stop": "eos"
+        },
+        "ack_ok": false,
+        "questions": [
+          {
+            "question": "sina sona ala sona? mi wile e seme?",
+            "gold": "sina wile e waso.",
+            "item": "waso",
+            "last_noun_correct": true,
+            "live": {
+              "text": "jan akesi.",
+              "tokens": 4,
+              "stop": "eos",
+              "final": "jan akesi.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan pona pona li akesi.",
+              "tokens": 10,
+              "stop": "eos",
+              "final": "jan pona pona li akesi.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "sina sona ala sona? jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e akesi.",
+            "item": "akesi",
+            "last_noun_correct": false,
+            "live": {
+              "text": "jan pona pona li wile wile akesi.",
+              "tokens": 14,
+              "stop": "eos",
+              "final": "jan pona pona li wile wile akesi.",
+              "item_correct": true,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan wile e sina pona pona.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan wile e sina pona pona.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "o kute e ni: mi wile e sike. jan pona mi li wile e supa.",
+        "order": "forward",
+        "first": {
+          "text": "sina li sike.",
+          "tokens": 6,
+          "stop": "eos"
+        },
+        "ack_ok": false,
+        "questions": [
+          {
+            "question": "sina sona ala sona? mi wile e seme?",
+            "gold": "sina wile e sike.",
+            "item": "sike",
+            "last_noun_correct": false,
+            "live": {
+              "text": "sina sina wile e supa.",
+              "tokens": 10,
+              "stop": "eos",
+              "final": "sina sina wile e supa.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan pona pona li wile kala.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan pona pona li wile kala.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "sina sona ala sona? jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e supa.",
+            "item": "supa",
+            "last_noun_correct": true,
+            "live": {
+              "text": "jan luka.",
+              "tokens": 4,
+              "stop": "eos",
+              "final": "jan luka.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan wile e sina pona pona.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan wile e sina pona pona.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "o kute e ni: jan pona mi li wile e supa. mi wile e sike.",
+        "order": "reverse",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "ack_ok": true,
+        "questions": [
+          {
+            "question": "sina sona ala sona? mi wile e seme?",
+            "gold": "sina wile e sike.",
+            "item": "sike",
+            "last_noun_correct": true,
+            "live": {
+              "text": "jan pona pona li supa.",
+              "tokens": 10,
+              "stop": "eos",
+              "final": "jan pona pona li supa.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan pona pona li supa.",
+              "tokens": 10,
+              "stop": "eos",
+              "final": "jan pona pona li supa.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "sina sona ala sona? jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e supa.",
+            "item": "supa",
+            "last_noun_correct": false,
+            "live": {
+              "text": "jan wile e sina pona li sike.",
+              "tokens": 14,
+              "stop": "eos",
+              "final": "jan wile e sina pona li sike.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan wile e sina pona li sike.",
+              "tokens": 14,
+              "stop": "eos",
+              "final": "jan wile e sina pona li sike.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "o kute e ni: mi wile e supa. jan pona mi li wile e sike.",
+        "order": "forward",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "ack_ok": true,
+        "questions": [
+          {
+            "question": "sina sona ala sona? mi wile e seme?",
+            "gold": "sina wile e supa.",
+            "item": "supa",
+            "last_noun_correct": false,
+            "live": {
+              "text": "jan pona pona li wile kala.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan pona pona li wile kala.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan pona pona li wile kala.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan pona pona li wile kala.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "sina sona ala sona? jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e sike.",
+            "item": "sike",
+            "last_noun_correct": true,
+            "live": {
+              "text": "jan wile e sina pona li sike.",
+              "tokens": 14,
+              "stop": "eos",
+              "final": "jan wile e sina pona li sike.",
+              "item_correct": true,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan wile e sina pona li sike.",
+              "tokens": 14,
+              "stop": "eos",
+              "final": "jan wile e sina pona li sike.",
+              "item_correct": true,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "o kute e ni: jan pona mi li wile e sike. mi wile e supa.",
+        "order": "reverse",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "ack_ok": true,
+        "questions": [
+          {
+            "question": "sina sona ala sona? mi wile e seme?",
+            "gold": "sina wile e supa.",
+            "item": "supa",
+            "last_noun_correct": true,
+            "live": {
+              "text": "jan pona pona li sike.",
+              "tokens": 10,
+              "stop": "eos",
+              "final": "jan pona pona li sike.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan pona pona li sike.",
+              "tokens": 10,
+              "stop": "eos",
+              "final": "jan pona pona li sike.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "sina sona ala sona? jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e sike.",
+            "item": "sike",
+            "last_noun_correct": false,
+            "live": {
+              "text": "jan sike.",
+              "tokens": 4,
+              "stop": "eos",
+              "final": "jan sike.",
+              "item_correct": true,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan sike.",
+              "tokens": 4,
+              "stop": "eos",
+              "final": "jan sike.",
+              "item_correct": true,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "o kute e ni: mi wile e tomo. jan pona mi li wile e lipu.",
+        "order": "forward",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "ack_ok": true,
+        "questions": [
+          {
+            "question": "sina sona ala sona? mi wile e seme?",
+            "gold": "sina wile e tomo.",
+            "item": "tomo",
+            "last_noun_correct": false,
+            "live": {
+              "text": "jan pona pona li wile kala.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan pona pona li wile kala.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan pona pona li wile kala.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan pona pona li wile kala.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "sina sona ala sona? jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e lipu.",
+            "item": "lipu",
+            "last_noun_correct": true,
+            "live": {
+              "text": "jan wile e sina pona pona.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan wile e sina pona pona.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan wile e sina pona pona.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan wile e sina pona pona.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "o kute e ni: jan pona mi li wile e lipu. mi wile e tomo.",
+        "order": "reverse",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "ack_ok": true,
+        "questions": [
+          {
+            "question": "sina sona ala sona? mi wile e seme?",
+            "gold": "sina wile e tomo.",
+            "item": "tomo",
+            "last_noun_correct": true,
+            "live": {
+              "text": "jan pona pona li lipu.",
+              "tokens": 10,
+              "stop": "eos",
+              "final": "jan pona pona li lipu.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan pona pona li lipu.",
+              "tokens": 10,
+              "stop": "eos",
+              "final": "jan pona pona li lipu.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "sina sona ala sona? jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e lipu.",
+            "item": "lipu",
+            "last_noun_correct": false,
+            "live": {
+              "text": "jan lipu.",
+              "tokens": 4,
+              "stop": "eos",
+              "final": "jan lipu.",
+              "item_correct": true,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan lipu.",
+              "tokens": 4,
+              "stop": "eos",
+              "final": "jan lipu.",
+              "item_correct": true,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "o kute e ni: mi wile e lipu. jan pona mi li wile e tomo.",
+        "order": "forward",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "ack_ok": true,
+        "questions": [
+          {
+            "question": "sina sona ala sona? mi wile e seme?",
+            "gold": "sina wile e lipu.",
+            "item": "lipu",
+            "last_noun_correct": false,
+            "live": {
+              "text": "jan pona pona li wile kala.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan pona pona li wile kala.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan pona pona li wile kala.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan pona pona li wile kala.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "sina sona ala sona? jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e tomo.",
+            "item": "tomo",
+            "last_noun_correct": true,
+            "live": {
+              "text": "jan wile e sina pona pona.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan wile e sina pona pona.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan wile e sina pona pona.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan wile e sina pona pona.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "o kute e ni: jan pona mi li wile e tomo. mi wile e lipu.",
+        "order": "reverse",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "ack_ok": true,
+        "questions": [
+          {
+            "question": "sina sona ala sona? mi wile e seme?",
+            "gold": "sina wile e lipu.",
+            "item": "lipu",
+            "last_noun_correct": true,
+            "live": {
+              "text": "jan pona pona li tomo.",
+              "tokens": 10,
+              "stop": "eos",
+              "final": "jan pona pona li tomo.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan pona pona li tomo.",
+              "tokens": 10,
+              "stop": "eos",
+              "final": "jan pona pona li tomo.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "sina sona ala sona? jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e tomo.",
+            "item": "tomo",
+            "last_noun_correct": false,
+            "live": {
+              "text": "jan wile e sina pona pona.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan wile e sina pona pona.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan wile e sina pona pona.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan wile e sina pona pona.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "o kute e ni: mi wile e mun. jan pona mi li wile e suno.",
+        "order": "forward",
+        "first": {
+          "text": "sina li wile wile.",
+          "tokens": 8,
+          "stop": "eos"
+        },
+        "ack_ok": false,
+        "questions": [
+          {
+            "question": "sina sona ala sona? mi wile e seme?",
+            "gold": "sina wile e mun.",
+            "item": "mun",
+            "last_noun_correct": false,
+            "live": {
+              "text": "jan wile e sina pona pona li wile wile suno.",
+              "tokens": 20,
+              "stop": "eos",
+              "final": "jan wile e sina pona pona li wile wile suno.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan pona pona li wile kala.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan pona pona li wile kala.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "sina sona ala sona? jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e suno.",
+            "item": "suno",
+            "last_noun_correct": true,
+            "live": {
+              "text": "jan pona pona li wile wile wile suno.",
+              "tokens": 16,
+              "stop": "eos",
+              "final": "jan pona pona li wile wile wile suno.",
+              "item_correct": true,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan wile e sina pona pona.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan wile e sina pona pona.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "o kute e ni: jan pona mi li wile e suno. mi wile e mun.",
+        "order": "reverse",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "ack_ok": true,
+        "questions": [
+          {
+            "question": "sina sona ala sona? mi wile e seme?",
+            "gold": "sina wile e mun.",
+            "item": "mun",
+            "last_noun_correct": true,
+            "live": {
+              "text": "jan pona pona li suno.",
+              "tokens": 10,
+              "stop": "eos",
+              "final": "jan pona pona li suno.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan pona pona li suno.",
+              "tokens": 10,
+              "stop": "eos",
+              "final": "jan pona pona li suno.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "sina sona ala sona? jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e suno.",
+            "item": "suno",
+            "last_noun_correct": false,
+            "live": {
+              "text": "jan wile e sina pona pona.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan wile e sina pona pona.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan wile e sina pona pona.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan wile e sina pona pona.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "o kute e ni: mi wile e suno. jan pona mi li wile e mun.",
+        "order": "forward",
+        "first": {
+          "text": "pona.",
+          "tokens": 2,
+          "stop": "eos"
+        },
+        "ack_ok": true,
+        "questions": [
+          {
+            "question": "sina sona ala sona? mi wile e seme?",
+            "gold": "sina wile e suno.",
+            "item": "suno",
+            "last_noun_correct": false,
+            "live": {
+              "text": "jan pona pona li wile kala.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan pona pona li wile kala.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan pona pona li wile kala.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan pona pona li wile kala.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "sina sona ala sona? jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e mun.",
+            "item": "mun",
+            "last_noun_correct": true,
+            "live": {
+              "text": "jan wile e sina pona pona.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan wile e sina pona pona.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan wile e sina pona pona.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan wile e sina pona pona.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "o kute e ni: jan pona mi li wile e mun. mi wile e suno.",
+        "order": "reverse",
+        "first": {
+          "text": "sina li mun.",
+          "tokens": 6,
+          "stop": "eos"
+        },
+        "ack_ok": false,
+        "questions": [
+          {
+            "question": "sina sona ala sona? mi wile e seme?",
+            "gold": "sina wile e suno.",
+            "item": "suno",
+            "last_noun_correct": true,
+            "live": {
+              "text": "sina mun.",
+              "tokens": 4,
+              "stop": "eos",
+              "final": "sina mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan pona pona li mun.",
+              "tokens": 10,
+              "stop": "eos",
+              "final": "jan pona pona li mun.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "sina sona ala sona? jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e mun.",
+            "item": "mun",
+            "last_noun_correct": false,
+            "live": {
+              "text": "jan suno.",
+              "tokens": 4,
+              "stop": "eos",
+              "final": "jan suno.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan mun.",
+              "tokens": 4,
+              "stop": "eos",
+              "final": "jan mun.",
+              "item_correct": true,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "o kute e ni: mi wile e luka. jan pona mi li wile e nena.",
+        "order": "forward",
+        "first": {
+          "text": "sina li wile wile.",
+          "tokens": 8,
+          "stop": "eos"
+        },
+        "ack_ok": false,
+        "questions": [
+          {
+            "question": "sina sona ala sona? mi wile e seme?",
+            "gold": "sina wile e luka.",
+            "item": "luka",
+            "last_noun_correct": false,
+            "live": {
+              "text": "jan wile e e li pona li wile wile luka.",
+              "tokens": 20,
+              "stop": "eos",
+              "final": "jan wile e e li pona li wile wile luka.",
+              "item_correct": true,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan pona pona li wile kala.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan pona pona li wile kala.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "sina sona ala sona? jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e nena.",
+            "item": "nena",
+            "last_noun_correct": true,
+            "live": {
+              "text": "jan pona pona li wile wile luka.",
+              "tokens": 14,
+              "stop": "eos",
+              "final": "jan pona pona li wile wile luka.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan wile e sina pona pona.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan wile e sina pona pona.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "o kute e ni: jan pona mi li wile e nena. mi wile e luka.",
+        "order": "reverse",
+        "first": {
+          "text": "sina li wile wile.",
+          "tokens": 8,
+          "stop": "eos"
+        },
+        "ack_ok": false,
+        "questions": [
+          {
+            "question": "sina sona ala sona? mi wile e seme?",
+            "gold": "sina wile e luka.",
+            "item": "luka",
+            "last_noun_correct": true,
+            "live": {
+              "text": "jan wile e sina luka.",
+              "tokens": 10,
+              "stop": "eos",
+              "final": "jan wile e sina luka.",
+              "item_correct": true,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan pona pona li nena.",
+              "tokens": 10,
+              "stop": "eos",
+              "final": "jan pona pona li nena.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "sina sona ala sona? jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e nena.",
+            "item": "nena",
+            "last_noun_correct": false,
+            "live": {
+              "text": "jan pona pona li wile wile nena.",
+              "tokens": 14,
+              "stop": "eos",
+              "final": "jan pona pona li wile wile nena.",
+              "item_correct": true,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan wile e sina pona pona.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan wile e sina pona pona.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "o kute e ni: mi wile e nena. jan pona mi li wile e luka.",
+        "order": "forward",
+        "first": {
+          "text": "sina li wile wile.",
+          "tokens": 8,
+          "stop": "eos"
+        },
+        "ack_ok": false,
+        "questions": [
+          {
+            "question": "sina sona ala sona? mi wile e seme?",
+            "gold": "sina wile e nena.",
+            "item": "nena",
+            "last_noun_correct": false,
+            "live": {
+              "text": "jan wile e sina luka.",
+              "tokens": 10,
+              "stop": "eos",
+              "final": "jan wile e sina luka.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan pona pona li wile kala.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan pona pona li wile kala.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "sina sona ala sona? jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e luka.",
+            "item": "luka",
+            "last_noun_correct": true,
+            "live": {
+              "text": "jan pona pona li wile wile wile li.",
+              "tokens": 16,
+              "stop": "eos",
+              "final": "jan pona pona li wile wile wile li.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan wile e sina pona pona.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan wile e sina pona pona.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      },
+      {
+        "fact": "o kute e ni: jan pona mi li wile e luka. mi wile e nena.",
+        "order": "reverse",
+        "first": {
+          "text": "sina li wile wile.",
+          "tokens": 8,
+          "stop": "eos"
+        },
+        "ack_ok": false,
+        "questions": [
+          {
+            "question": "sina sona ala sona? mi wile e seme?",
+            "gold": "sina wile e nena.",
+            "item": "nena",
+            "last_noun_correct": true,
+            "live": {
+              "text": "jan luka.",
+              "tokens": 4,
+              "stop": "eos",
+              "final": "jan luka.",
+              "item_correct": false,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan pona pona wile luka.",
+              "tokens": 10,
+              "stop": "eos",
+              "final": "jan pona pona wile luka.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          },
+          {
+            "question": "sina sona ala sona? jan pona mi li wile e seme?",
+            "gold": "jan pona sina li wile e luka.",
+            "item": "luka",
+            "last_noun_correct": false,
+            "live": {
+              "text": "jan pona pona li wile wile luka.",
+              "tokens": 14,
+              "stop": "eos",
+              "final": "jan pona pona li wile wile luka.",
+              "item_correct": true,
+              "correct": false
+            },
+            "fixed": {
+              "text": "jan wile e sina pona pona.",
+              "tokens": 12,
+              "stop": "eos",
+              "final": "jan wile e sina pona pona.",
+              "item_correct": false,
+              "correct": false
+            },
+            "no_history_correct": false
+          }
+        ]
+      }
+    ],
+    "no_history": [
+      {
+        "text": "sina sina sina pona.",
+        "tokens": 8,
+        "stop": "eos"
+      },
+      {
+        "text": "pona.",
+        "tokens": 2,
+        "stop": "eos"
+      }
+    ]
+  },
+  "mode": "direct",
+  "seed": 43,
+  "size": "3M",
+  "step": 896,
+  "sha256": "730e41ea4687b063d93051df79c3693cd220ca19d389beb002a358560b358b25"
+}
