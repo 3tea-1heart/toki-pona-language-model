@@ -52,15 +52,17 @@ def main():
     parser.add_argument("checkpoint", type=Path)
     parser.add_argument("--device", default="cpu", choices=["cpu","cuda"])
     parser.add_argument("--eval-out", type=Path)
-    parser.add_argument("--paraphrase", action="store_true", help="test two unseen role dialogue variants")
+    variants = parser.add_mutually_exclusive_group()
+    variants.add_argument("--paraphrase", action="store_true", help="run the two legacy 8-story tests")
+    variants.add_argument("--unseen", action="store_true", help="run the 32-story wording tests")
     parser.add_argument("--say", action="append")
     args = parser.parse_args()
     torch.set_num_threads(4)
     state = torch.load(args.checkpoint, map_location="cpu")
     if state.get("mode") not in ("dialogue", "recall", *PAIR_MODES):
         parser.error("use a local chat checkpoint")
-    if args.paraphrase and (not args.eval_out or state["mode"] not in PAIR_MODES):
-        parser.error("--paraphrase requires --eval-out and a direct or quote checkpoint")
+    if (args.paraphrase or args.unseen) and (not args.eval_out or state["mode"] not in PAIR_MODES):
+        parser.error("wording probes require --eval-out and a two-person checkpoint")
     net = Model(state["size"]).to(args.device).eval()
     net.load_state_dict(state["net"])
 
@@ -69,9 +71,10 @@ def main():
 
     if args.eval_out:
         if state["mode"] in PAIR_MODES:
-            from role_probe import evaluate_roles
-            if args.paraphrase:
-                result = {key:evaluate_roles(say, state["mode"], key) for key in ("greeting", "question")}
+            from role_probe import LEGACY, UNSEEN, evaluate_roles
+            if args.paraphrase or args.unseen:
+                keys = LEGACY if args.paraphrase else UNSEEN
+                result = {key:evaluate_roles(say, state["mode"], key) for key in keys}
                 print({key:r["stats"]["complete_pairs"] for key,r in result.items()})
             else:
                 result = evaluate_roles(say, state["mode"])

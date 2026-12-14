@@ -6,6 +6,13 @@ from dialogue import ACK, HELD, QUESTIONS, evidence, pair_curriculum, reply, sce
 from recall_probe import nouns
 
 
+# (statement prefix, question prefix). Only the two legacy stress tests
+# subsample histories. All other conditions use the same 32 crossed cases.
+LEGACY = {"greeting": ("toki! ", ""), "question": ("", "tenpo ni la ")}
+UNSEEN = {"listen": ("o kute e ni: ", ""), "know": ("", "sina sona ala sona? "),
+          "combined": ("o kute e ni: ", "sina sona ala sona? ")}
+
+
 def score_answer(response, who, item, fact, quoted):
     text = response["text"].strip()
     match = re.fullmatch(r'sina toki e ni: "([^"]+)" (.+)', text) if quoted else None
@@ -25,19 +32,18 @@ def evaluate_roles(say, mode, variant="original"):
     quoted = mode == "quote"
     trained = {doc.splitlines()[0] for doc in pair_curriculum(mode)}
     results = []
-    questions_for_test = QUESTIONS
-    if variant == "question":
-        questions_for_test = tuple("tenpo ni la " + q for q in QUESTIONS)
+    statement_prefix, question_prefix = {"original": ("", ""), **LEGACY, **UNSEEN}[variant]
+    questions_for_test = tuple(question_prefix + q for q in QUESTIONS)
     no_history = [say([question]) for question in questions_for_test]
     cases = itertools.product(HELD, (False, True), ("forward", "reverse"))
-    if variant != "original":
+    if variant in LEGACY:
         cases = ((pair, bool(i % 2), ("forward", "reverse")[(i // 2) % 2])
                  for i, pair in enumerate(HELD))
     for (a, b), reverse_items, order in cases:
         x, y = (b, a) if reverse_items else (a, b)
         fact = scene(x, y, order)
-        assert fact not in trained
-        statement = "toki! " + fact if variant == "greeting" else fact
+        statement = statement_prefix + fact
+        assert fact not in trained and statement not in trained
         first = say([statement])
         ack = first["text"].strip()
         ack_ok = first["stop"] == "eos" and ack == ACK

@@ -10,6 +10,75 @@ from transfer_pairs import pairs, lessons, question_lessons
 
 
 class Basics(unittest.TestCase):
+    def test_varied_training_matches_control(self):
+        from collections import Counter, defaultdict
+        from dialogue import QUESTION_PREFIXES, STATEMENT_PREFIXES, pair_curriculum
+        from role_probe import LEGACY, UNSEEN
+        from tokenizer import PAD
+        direct = pair_curriculum("direct")
+        varied = pair_curriculum("varied")
+        self.assertEqual(len(direct), len(varied))
+        self.assertEqual(varied, pair_curriculum("varied"))
+        held = {p for prefixes in (*LEGACY.values(), *UNSEEN.values()) for p in prefixes if p}
+        confirmations, questions = defaultdict(Counter), defaultdict(Counter)
+        counts = Counter()
+        targets = 0
+        for i, (base, new) in enumerate(zip(direct, varied)):
+            before, after = base.splitlines(), new.splitlines()
+            self.assertEqual(len(after), len(before))
+            self.assertTrue(after[0].endswith(before[0]))
+            self.assertEqual(after[-1], before[-1])
+            self.assertFalse(any(p in new for p in held))
+            statement = after[0][:-len(before[0])]
+            counts[statement] += 1
+            if len(after) == 2:
+                confirmations[before[0]][statement] += 1
+            else:
+                self.assertEqual(after[1], before[1])
+                self.assertTrue(after[2].endswith(before[2]))
+                question = after[2][:-len(before[2])]
+                questions[before[0], before[2]][question] += 1
+                if i % 2:
+                    self.assertEqual(paired, (after[0], question))
+                else:
+                    paired = (after[0], question)
+            ids = example(new)
+            self.assertLessEqual(len(ids)-1, 128)
+            output = prediction_targets(ids[None], "qa-answer")
+            targets += int((output != PAD).sum())
+        self.assertEqual(targets, 69888)
+        self.assertEqual(counts, {s:1792 for s in STATEMENT_PREFIXES})
+        self.assertEqual(len(confirmations), 448)
+        self.assertEqual(len(questions), 896)
+        for group in confirmations.values():
+            self.assertEqual(group, Counter(STATEMENT_PREFIXES))
+        for group in questions.values():
+            self.assertEqual(group, Counter(QUESTION_PREFIXES))
+
+    def test_wording_probes_use_identical_stories(self):
+        from dialogue import ACK
+        from role_probe import LEGACY, UNSEEN, evaluate_roles
+        def dummy(lines):
+            return dict(text=ACK, tokens=2, stop="eos")
+        def base_rows(key, prefixes):
+            result = evaluate_roles(dummy, "varied", key)
+            rows = []
+            for row in result["stories"]:
+                self.assertTrue(row["fact"].startswith(prefixes[0]))
+                for question in row["questions"]:
+                    self.assertTrue(question["question"].startswith(prefixes[1]))
+                    rows.append((row["fact"][len(prefixes[0]):], question["question"][len(prefixes[1]):],
+                                 question["gold"]))
+            return rows
+        original = base_rows("original", ("", ""))
+        self.assertEqual(len(set(original)), 64)
+        for key, prefixes in UNSEEN.items():
+            self.assertEqual(base_rows(key, prefixes), original)
+        for key, prefixes in LEGACY.items():
+            legacy = base_rows(key, prefixes)
+            self.assertEqual(len(legacy), 16)
+            self.assertTrue(set(legacy) < set(original))
+
     def test_free_quote_scoring(self):
         from role_probe import score_answer
         fact = "mi wile e kili. jan pona mi li wile e kala."

@@ -100,7 +100,43 @@ def recall_curriculum():
     return rows
 
 
-PAIR_MODES = ("direct", "quote")
+PAIR_MODES = ("direct", "quote", "varied")
+STATEMENT_PREFIXES = ("", "o kute. ", "mi toki e ni: ", "o kute pona. ")
+QUESTION_PREFIXES = ("", "o toki. ", "mi wile sona e ni: ", "o pana e sona. ",
+                     "sina ken toki tawa mi. ", "o weka ala e sona ni. ")
+
+
+def varied_curriculum(rows):
+    """Change only user wording. Each pair has the same context and question cue."""
+    rng = random.Random(732)
+    schedules = {}
+    extras = []
+    varied = []
+    for row in rows:
+        lines = row.splitlines()
+        fact = lines[0]
+        if fact not in schedules:
+            # Every story gets four different confirmations and six question
+            # pairs. Distribute two extra prefixes per story without replacement
+            # across consecutive stories, so each prefix is equally frequent.
+            acks = rng.sample(STATEMENT_PREFIXES, 4)
+            if not extras:
+                extras = rng.sample(STATEMENT_PREFIXES, 4)
+            statements = rng.sample(STATEMENT_PREFIXES, 4) + [extras.pop(), extras.pop()]
+            rng.shuffle(statements)
+            schedules[fact] = acks, statements, rng.sample(QUESTION_PREFIXES, 6)
+        acks, statements, questions = schedules[fact]
+        if len(lines) == 2:
+            lines[0] = acks.pop() + fact
+        else:
+            lines[0] = statements[-1] + fact
+            second = lines[2] == QUESTIONS[1]
+            lines[2] = questions[-1] + lines[2]
+            if second:
+                statements.pop()
+                questions.pop()
+        varied.append("\n".join(lines))
+    return varied
 
 
 def evidence(who, item):
@@ -112,6 +148,8 @@ def pair_curriculum(mode):
     """Two passes of balanced confirmations and paired questions, in the same order."""
     if mode not in PAIR_MODES:
         raise ValueError(mode)
+    if mode == "varied":
+        return varied_curriculum(pair_curriculum("direct"))
     stories = []
     for x, y in itertools.permutations(ITEMS, 2):
         if (x, y) in HELD or (y, x) in HELD:
