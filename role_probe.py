@@ -13,6 +13,7 @@ UNSEEN = {"listen": ("o kute e ni: ", ""), "know": ("", "sina sona ala sona? "),
           "combined": ("o kute e ni: ", "sina sona ala sona? ")}
 TRANSFER = {"my_words": ("o kute e toki mi. ", ""),
             "can_tell": ("", "sina ken ala ken pana e sona? ")}
+INTERNAL = tuple(q.replace("e seme?", "e ijo seme?") for q in QUESTIONS)
 
 
 def score_answer(response, who, item, fact, quoted):
@@ -34,8 +35,9 @@ def evaluate_roles(say, mode, variant="original"):
     quoted = mode == "quote"
     trained = {doc.splitlines()[0] for doc in pair_curriculum(mode)}
     results = []
-    statement_prefix, question_prefix = {"original": ("", ""), **LEGACY, **UNSEEN, **TRANSFER}[variant]
-    questions_for_test = tuple(question_prefix + q for q in QUESTIONS)
+    statement_prefix, question_prefix = {"original": ("", ""), "internal": ("", ""),
+                                         **LEGACY, **UNSEEN, **TRANSFER}[variant]
+    questions_for_test = INTERNAL if variant == "internal" else tuple(question_prefix + q for q in QUESTIONS)
     no_history = [say([question]) for question in questions_for_test]
     cases = itertools.product(HELD, (False, True), ("forward", "reverse"))
     if variant in LEGACY:

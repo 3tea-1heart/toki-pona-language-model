@@ -2,6 +2,7 @@
 import argparse
 import hashlib
 import json
+from functools import lru_cache
 from pathlib import Path
 
 import torch
@@ -56,31 +57,49 @@ def main():
     variants.add_argument("--paraphrase", action="store_true", help="run the two legacy 8-story tests")
     variants.add_argument("--unseen", action="store_true", help="run the 32-story wording tests")
     variants.add_argument("--transfer", action="store_true", help="run the two new A4 wording tests")
+    variants.add_argument("--internal", action="store_true", help="insert ijo inside the questions")
+    variants.add_argument("--panel", action="store_true", help="all paired A3-A5 probes")
+    parser.add_argument("--pointer", action="store_true", help="enable experimental item copying on guided weights")
     parser.add_argument("--say", action="append")
     args = parser.parse_args()
     torch.set_num_threads(4)
     state = torch.load(args.checkpoint, map_location="cpu")
     if state.get("mode") not in ("dialogue", "recall", *PAIR_MODES):
         parser.error("use a local chat checkpoint")
-    if (args.paraphrase or args.unseen or args.transfer) and (not args.eval_out or state["mode"] not in PAIR_MODES):
+    if args.pointer and state["mode"] != "guided":
+        parser.error("--pointer needs a guided checkpoint")
+    if (args.paraphrase or args.unseen or args.transfer or args.panel or args.internal) and (
+            not args.eval_out or state["mode"] not in PAIR_MODES):
         parser.error("wording probes require --eval-out and a two-person checkpoint")
     net = Model(state["size"]).to(args.device).eval()
     net.load_state_dict(state["net"])
 
+    @lru_cache(maxsize=512 if args.eval_out else 0)
+    def respond(text):
+        return generate(net, text, args.device, 56 if state["mode"] in PAIR_MODES else 32,
+                        pointer=args.pointer)
+
     def say(lines):
-        return generate(net, prompt(lines), args.device, 56 if state["mode"] in PAIR_MODES else 32)
+        return respond(prompt(lines))
 
     if args.eval_out:
         if state["mode"] in PAIR_MODES:
             from role_probe import LEGACY, TRANSFER, UNSEEN, evaluate_roles
-            if args.paraphrase or args.unseen or args.transfer:
-                keys = LEGACY if args.paraphrase else TRANSFER if args.transfer else UNSEEN
+            if args.paraphrase or args.unseen or args.transfer or args.panel or args.internal:
+                if args.panel:
+                    keys = ("original", *LEGACY, *UNSEEN, *TRANSFER, "internal")
+                elif args.internal:
+                    keys = ("internal",)
+                else:
+                    keys = LEGACY if args.paraphrase else TRANSFER if args.transfer else UNSEEN
                 result = {key:evaluate_roles(say, state["mode"], key) for key in keys}
                 print({key:r["stats"]["complete_pairs"] for key,r in result.items()})
             else:
                 result = evaluate_roles(say, state["mode"])
                 print(result["stats"])
             result.update(mode=state["mode"], seed=state["seed"])
+            if args.pointer or args.internal or args.panel:
+                result["pointer"] = args.pointer
         elif state["mode"] == "recall":
             from recall_probe import evaluate_recall
             result = evaluate_recall(say)

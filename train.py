@@ -127,8 +127,20 @@ def evaluate(net, rows, device):
     return total/count
 
 
+def pointer_logits(logits, context, scores, item_ids):
+    """Route only the item vocabulary's mass through the learned attention head."""
+    attention = scores.softmax(-1)
+    mass = torch.zeros_like(logits).scatter_add_(0, context, attention)[item_ids]
+    prior = logits[item_ids]
+    # Attention to non-items retains the original relative item probabilities.
+    mixed = mass + (1 - mass.sum()).clamp_min(0) * prior.softmax(-1)
+    output = logits.clone()
+    output[item_ids] = mixed.log() + prior.logsumexp(0)
+    return output
+
+
 @torch.no_grad()
-def generate(net, prompt, device, limit=32, names="char", reverse_slots=False):
+def generate(net, prompt, device, limit=32, names="char", reverse_slots=False, pointer=False):
     entities = person_names(prompt) if names == "bound" else []
     if reverse_slots:
         entities.reverse()
@@ -137,11 +149,20 @@ def generate(net, prompt, device, limit=32, names="char", reverse_slots=False):
         raise ValueError("prompt exceeds smoke context")
     output = []
     stop = "length"
+    if pointer:
+        from dialogue import ITEMS
+        item_ids = torch.tensor([TO_ID[x] for x in ITEMS], device=device)
     for _ in range(limit):
         if len(ids) > CONTEXT:
             stop = "context"
             break
-        logits = net(torch.tensor([ids], device=device))[0, -1]
+        context = torch.tensor([ids], device=device)
+        if pointer:
+            query = torch.tensor([[0, len(ids)-1]], device=device)
+            output_logits, scores = net(context, query)
+            logits = pointer_logits(output_logits[0, -1], context[0], scores[0], item_ids)
+        else:
+            logits = net(context)[0, -1]
         logits[[PAD, BOS] + list(range(END_NAME + 1, ENTITY_BASE))] = -torch.inf
         logits[ENTITY_BASE+len(entities):BYTE_BASE] = -torch.inf
         logits[WORD_BASE+len(WORDS):] = -torch.inf

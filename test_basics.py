@@ -10,6 +10,25 @@ from transfer_pairs import pairs, lessons, question_lessons
 
 
 class Basics(unittest.TestCase):
+    def test_pointer_preserves_non_item_mass_and_sums_duplicates(self):
+        from train import pointer_logits
+        values = torch.tensor([0.1, 0.3, 0.6])
+        context = torch.tensor([2, 1, 1, 0])
+        scores = torch.tensor([0.1, 0.2, 0.3, 0.4]).log()
+        items = torch.tensor([1, 2])
+        copied = pointer_logits(values.log(), context, scores, items)
+        # Item mass .9, copy weights .5 and .1, remaining .4 follows prior.
+        self.assertTrue(torch.allclose(copied.softmax(-1), torch.tensor([0.1, 0.57, 0.33])))
+        untouched = pointer_logits(values.log(), torch.zeros_like(context), scores, items)
+        self.assertTrue(torch.allclose(untouched, values.log()))
+
+    def test_internal_questions_are_held_out(self):
+        from role_probe import INTERNAL
+        from dialogue import pair_curriculum
+        self.assertEqual(INTERNAL, ("mi wile e ijo seme?", "jan pona mi li wile e ijo seme?"))
+        for doc in pair_curriculum("guided"):
+            self.assertNotIn("ijo", doc.split())
+
     def test_guidance_is_training_only_and_causal(self):
         from dialogue import pair_curriculum
         from train import copy_links

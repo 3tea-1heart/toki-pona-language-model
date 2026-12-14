@@ -1,0 +1,141 @@
+{
+  "device": "cuda",
+  "records": [
+    {
+      "mode": "varied",
+      "seed": 41,
+      "step": 896,
+      "sha256": "89cb433a95c6333e0f4cec876d7342bb76cc574d15399af470c13a74453c0858",
+      "correct": 336,
+      "total": 5376,
+      "item_nll": 2.784108814739046,
+      "guesses": {
+        "supa": 5376
+      },
+      "head_top1_source": 0
+    },
+    {
+      "mode": "varied",
+      "seed": 42,
+      "step": 896,
+      "sha256": "137069eb18b5dab87c3ffe12126060eb3f04d94c2f3ac4b3b11758b7d8c872b1",
+      "correct": 3875,
+      "total": 5376,
+      "item_nll": 1.1940652745820226,
+      "guesses": {
+        "nena": 327,
+        "kasi": 386,
+        "waso": 301,
+        "lipu": 299,
+        "kili": 450,
+        "suno": 320,
+        "supa": 340,
+        "kala": 338,
+        "mun": 305,
+        "luka": 260,
+        "pan": 345,
+        "telo": 331,
+        "tomo": 319,
+        "akesi": 348,
+        "sike": 319,
+        "soweli": 388
+      },
+      "head_top1_source": 22
+    },
+    {
+      "mode": "varied",
+      "seed": 43,
+      "step": 896,
+      "sha256": "df6564e0ebd63c13f459dad02d8429c9bdb02dacec75ed0bfa291e7f49b78c69",
+      "correct": 3818,
+      "total": 5376,
+      "item_nll": 1.364947608893826,
+      "guesses": {
+        "nena": 329,
+        "kasi": 345,
+        "waso": 314,
+        "lipu": 321,
+        "suno": 372,
+        "supa": 395,
+        "kala": 343,
+        "mun": 264,
+        "luka": 337,
+        "pan": 396,
+        "telo": 196,
+        "tomo": 371,
+        "kili": 348,
+        "akesi": 383,
+        "sike": 356,
+        "soweli": 305,
+        "other": 1
+      },
+      "head_top1_source": 0
+    },
+    {
+      "mode": "guided",
+      "seed": 41,
+      "step": 896,
+      "sha256": "9f3563f3021ced4fea674bf74050a7eec2dcd4de58c83fed442dc8e0898ff044",
+      "correct": 336,
+      "total": 5376,
+      "item_nll": 2.7602025057588304,
+      "guesses": {
+        "supa": 5292,
+        "kasi": 84
+      },
+      "head_top1_source": 5376
+    },
+    {
+      "mode": "guided",
+      "seed": 42,
+      "step": 896,
+      "sha256": "4b8d092792f8c6411140907eab5cabeb3ddb11c927383ab44f0d622b9178c82e",
+      "correct": 1767,
+      "total": 5376,
+      "item_nll": 1.7657781541347504,
+      "guesses": {
+        "supa": 2371,
+        "kala": 648,
+        "kasi": 420,
+        "lipu": 492,
+        "soweli": 441,
+        "mun": 618,
+        "telo": 346,
+        "akesi": 39,
+        "sike": 1
+      },
+      "head_top1_source": 5375
+    },
+    {
+      "mode": "guided",
+      "seed": 43,
+      "step": 896,
+      "sha256": "fa03aed38ec2d8f566ba1a866cc179b9485a81e4149eaf454467a939eab57eec",
+      "correct": 4287,
+      "total": 5376,
+      "item_nll": 0.6921989779387202,
+      "guesses": {
+        "supa": 474,
+        "nena": 448,
+        "pan": 409,
+        "mun": 672,
+        "waso": 263,
+        "lipu": 336,
+        "soweli": 556,
+        "suno": 336,
+        "kala": 336,
+        "luka": 264,
+        "telo": 336,
+        "tomo": 336,
+        "kili": 116,
+        "akesi": 336,
+        "sike": 158
+      },
+      "head_top1_source": 5376
+    }
+  ],
+  "allocated_peak_MiB": 58.416015625,
+  "reserved_peak_MiB": 76.0,
+  "wddm_dedicated_sample_peak_MiB": 158.6875,
+  "wddm_samples": 83
+}
